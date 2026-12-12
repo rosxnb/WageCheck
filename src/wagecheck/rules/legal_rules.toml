@@ -1,0 +1,447 @@
+# Legal rules that are not a rate. The engine cites these by id next to the rate rows.
+#
+# strength     statute, regulation, court, or guidance (an agency's reading, usually not binding)
+# read_via     direct, browser, or search-excerpt (only an excerpt was seen, page not opened)
+# reviewed_by  stays empty until a person has read the source and agrees
+
+[[rule]]
+id = "flsa-floor"
+topic = "How the layers combine"
+conclusion = "Federal law is a floor. A higher state or city rate still applies."
+quote = "No provision of this chapter or of any order thereunder shall excuse noncompliance with any Federal or State law or municipal ordinance establishing a minimum wage higher than the minimum wage established under this chapter"
+source = "29 U.S.C. 218(a)"
+url = "https://www.govinfo.gov/link/uscode/29/218?link-type=html"
+strength = "statute"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "All California checks"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-most-protective"
+topic = "How the layers combine"
+conclusion = "In California the worker gets the highest of the federal, state and local rates."
+quote = "when there are conflicting requirements in the laws, the employer must follow the stricter standard; that is, the one that is the most beneficial to the employee"
+source = "California DIR, Minimum Wage FAQ, question 3"
+url = "https://www.dir.ca.gov/dlse/faq_minimumwage.htm"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: the highest applicable rate is required"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-lower-wage-unlawful"
+topic = "How the layers combine"
+conclusion = "Paying less than the state or local minimum is unlawful in California."
+quote = "the payment of a lower wage than the minimum so fixed is unlawful"
+source = "California Labor Code 1197"
+url = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1197."
+strength = "statute"
+checked = 2026-12-15
+read_via = "browser"
+used_by = "Every California violation"
+reviewed_by = ""
+
+[[rule]]
+id = "flsa-no-waiver"
+topic = "How the layers combine"
+conclusion = "A worker or union cannot agree to less than the federal minimum."
+quote = "The Fair Labor Standards Act provides minimum standards that may be exceeded, but cannot be waived or reduced."
+source = "29 CFR 541.4"
+url = "https://www.ecfr.gov/current/title-29/section-541.4"
+strength = "regulation"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Background: an agreement to lower pay never changes a verdict"
+reviewed_by = ""
+
+[[rule]]
+id = "sf-union-waiver"
+topic = "How the layers combine"
+conclusion = "A union contract can waive San Francisco's rate, if it says so clearly. The state rate cannot be waived."
+quote = "cannot be waived by an employee except through a bona fide collective bargaining agreement"
+source = "San Francisco OLSE, Minimum Wage Ordinance FAQ (2018), question 10"
+url = "https://media.api.sf.gov/documents/287._MWO_2019_FAQs_-_English_12V_update_0.pdf"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "The union contract assumption on every city violation"
+reviewed_by = ""
+
+[[rule]]
+id = "tx-adopts-federal-rate"
+topic = "Texas"
+conclusion = "Texas has no rate of its own. It adopts the federal one."
+quote = "an employer shall pay to each employee the federal minimum wage under Section 6, Fair Labor Standards Act of 1938 (29 U.S.C. Section 206)"
+source = "Texas Labor Code 62.051"
+url = "https://tcss.legis.texas.gov/resources/LA/htm/LA.62.htm"
+strength = "statute"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Texas checks: the answer is the same whether or not federal law covers the employer"
+reviewed_by = ""
+
+[[rule]]
+id = "tx-yields-to-federal"
+topic = "Texas"
+conclusion = "The Texas chapter does not apply to people the federal act covers, so a typical violation cites federal law."
+quote = "do not apply to a person covered by the Fair Labor Standards Act of 1938"
+source = "Texas Labor Code 62.151"
+url = "https://tcss.legis.texas.gov/resources/LA/htm/LA.62.htm"
+strength = "statute"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Texas checks"
+reviewed_by = ""
+
+[[rule]]
+id = "tx-no-city-rates"
+topic = "Texas"
+conclusion = "Texas cities cannot set their own minimum wage for private employers, except in public contracts."
+quote = "the minimum wage provided by this chapter supersedes a wage established in an ordinance, order, or charter provision governing wages in private employment, other than wages under a public contract"
+source = "Texas Labor Code 62.0515(a)"
+url = "https://tcss.legis.texas.gov/resources/LA/htm/LA.62.htm"
+strength = "statute"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Texas checks never ask for a city"
+reviewed_by = ""
+
+[[rule]]
+id = "salary-must-meet-hourly-rate"
+topic = "Salaries"
+conclusion = "A salary must work out to at least the hourly minimum."
+quote = "whatever the basis on which the workers are paid, whether it be monthly, weekly, or on a piecework basis, they must receive at least the equivalent of the minimum hourly rate"
+source = "29 CFR 776.5"
+url = "https://www.ecfr.gov/current/title-29/section-776.5"
+strength = "regulation"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Every salaried check"
+reviewed_by = ""
+
+[[rule]]
+id = "salary-to-weekly"
+topic = "Salaries"
+conclusion = "Monthly pay becomes weekly pay by multiplying by 12 and dividing by 52, not by dividing by 4. Semimonthly uses 24 and 52."
+quote = "A monthly salary is subject to translation to its equivalent weekly wage by multiplying by 12 (the number of months) and dividing by 52 (the number of weeks)."
+source = "29 CFR 778.113(b)"
+url = "https://www.ecfr.gov/current/title-29/section-778.113"
+strength = "regulation"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: PERIODS_PER_YEAR"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-salary-covers-regular-hours"
+topic = "Salaries"
+conclusion = "A California nonexempt salary pays only for non-overtime hours, so it cannot be spread over more than 40 a week."
+quote = "Payment of a fixed salary to a nonexempt employee shall be deemed to provide compensation only for the employee’s regular, nonovertime hours, notwithstanding any private agreement to the contrary."
+source = "California Labor Code 515(d)(2)"
+url = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=515."
+strength = "statute"
+checked = 2026-12-15
+read_via = "browser"
+used_by = "engine: California salaries over 40 hours"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-no-borrowing"
+topic = "Salaries"
+conclusion = "California does not let pay promised for some hours cover hours the contract leaves unpaid, even if the average is high enough."
+quote = "The court reasoned that an employer who promises to compensate particular hours worked at a particular rate cannot borrow some of that compensation and apply it to other compensable hours"
+source = "Oman v. Delta Air Lines (Cal. 2020) S248726, discussing Armenta v. Osmose (2005)"
+url = "https://courts.ca.gov/opinions/archive/S248726.PDF"
+strength = "court"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "The 'salary covers all hours' assumption in California"
+reviewed_by = ""
+
+[[rule]]
+id = "flsa-tipped"
+topic = "Tips"
+conclusion = "Federal law allows tips to count toward the minimum for workers who regularly get more than $30 a month in tips."
+quote = "any employee engaged in an occupation in which he customarily and regularly receives more than $30 a month in tips"
+source = "29 U.S.C. 203(t), with the credit itself in 203(m)(2)"
+url = "https://www.govinfo.gov/link/uscode/29/203?link-type=html"
+strength = "statute"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Outside California, a tipped worker below the rate is escalated"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-no-tip-credit"
+topic = "Tips"
+conclusion = "Tips never count toward the minimum wage in California."
+quote = "An employer may not use an employee's tips as a credit toward its obligation to pay the minimum wage per hour."
+source = "California DIR, Minimum Wage FAQ, question 8"
+url = "https://www.dir.ca.gov/dlse/faq_minimumwage.htm"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "California checks never ask about tips"
+reviewed_by = ""
+
+[[rule]]
+id = "flsa-youth-wage"
+topic = "Lower lawful rates"
+conclusion = "Federal law allows $4.25 an hour for workers under 20 in their first 90 days."
+quote = "during the first 90 consecutive calendar days after such employee is initially employed by such employer, a wage which is not less than $4.25 an hour"
+source = "29 U.S.C. 206(g)(1)"
+url = "https://www.govinfo.gov/link/uscode/29/206?link-type=html"
+strength = "statute"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Assumption on every federal violation"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-learners"
+topic = "Lower lawful rates"
+conclusion = "California allows 85% of the minimum for learners during their first 160 hours."
+quote = "may be paid not less than 85 percent of the minimum wage rounded to the nearest nickel during their first 160 hours of employment"
+source = "California DIR, Minimum Wage FAQ, question 4"
+url = "https://www.dir.ca.gov/dlse/faq_minimumwage.htm"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Assumption on every California violation"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-fast-food-chain-size"
+topic = "Fast food"
+conclusion = "The $20 rate covers limited-service restaurants in a chain of MORE than 60 locations nationally. The DIR FAQ says 'at least 60'. The statute wins, so exactly 60 is not enough."
+quote = "a set of limited-service restaurants consisting of more than 60 establishments nationally"
+source = "California Labor Code 1474(a)"
+url = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1474."
+strength = "statute"
+checked = 2026-12-15
+read_via = "browser"
+used_by = "PayFacts.fast_food_chain_over_60"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-fast-food-exemptions"
+topic = "Fast food"
+conclusion = "Some restaurants in such chains are exempt: in-house bakeries selling bread, and those in grocery stores, airports, hotels, large event centers, theme parks, museums and casinos. The employer must prove the exemption."
+quote = "Your employer will carry the burden of showing they are not covered by the new law."
+source = "California DIR, Fast Food Minimum Wage FAQ"
+url = "https://www.dir.ca.gov/dlse/Fast-Food-Minimum-Wage-FAQ.htm"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Assumption on every fast food violation"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-fast-food-local-rate"
+topic = "Fast food"
+conclusion = "A higher general city rate also applies to fast food workers."
+quote = "The fast food restaurant establishment then must pay the higher local minimum wage."
+source = "California DIR, Fast Food Minimum Wage FAQ"
+url = "https://www.dir.ca.gov/dlse/Fast-Food-Minimum-Wage-FAQ.htm"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Emeryville ($20.34) beats the fast food rate ($20.00)"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-health-care-coverage"
+topic = "Health care"
+conclusion = "Only workers providing care or support services at a covered facility get the higher rate, and the rate depends on the type of facility."
+quote = "Only the health care workers providing services for covered health care facilities are entitled to the increased minimum wage."
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 4"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "PayFacts.health_facility"
+reviewed_by = ""
+
+[[rule]]
+id = "ca-agriculture-coverage"
+topic = "Agriculture"
+conclusion = "The higher farm rate covers workers hired from outside the state under an approved job order, and California residents doing the same work beside them."
+quote = "who performs the same, or substantially similar, work during the same time period as an approved agricultural employee employed by the same employer in the same county"
+source = "California DIR, Minimum Wage page (AB 2646)"
+url = "https://www.dir.ca.gov/dlse/minimum_wage.htm"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "PayFacts.agricultural_job_order"
+reviewed_by = ""
+
+[[rule]]
+id = "sf-two-hours"
+topic = "City coverage"
+conclusion = "San Francisco's rate applies to anyone who works at least two hours in the city in a week."
+quote = "In a particular week performs at least two (2) hours of work for an Employer within the geographic boundaries of the City"
+source = "San Francisco Labor and Employment Code 1.3"
+url = "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_laboremployment/0-0-0-6"
+strength = "statute"
+checked = 2026-12-15
+read_via = "browser"
+used_by = "engine: CITY_HOURS_TEST"
+reviewed_by = ""
+
+[[rule]]
+id = "sf-hours-inside-city"
+topic = "City coverage"
+conclusion = "The city rate is owed for hours worked inside the city, not for the whole week."
+quote = "Employers shall pay Employees no less than the Minimum Wage for each hour worked within the geographic boundaries of the City."
+source = "San Francisco Labor and Employment Code 1.4(a)"
+url = "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_laboremployment/0-0-0-6"
+strength = "statute"
+checked = 2026-12-15
+read_via = "browser"
+used_by = "engine: hours worked outside the city are not judged by the city rate"
+reviewed_by = ""
+
+[[rule]]
+id = "la-two-hours"
+topic = "City coverage"
+conclusion = "Los Angeles uses a two-hour test. The memo does not say 'per week'."
+quote = "those who perform at least two hours of work within the geographic boundaries of the City for an Employer"
+source = "Los Angeles Bureau of Contract Administration, minimum wage memo, 30 January 2026"
+url = "https://wagesla.lacity.gov/sites/g/files/wph1941/files/2026-04/2026%20MWR%20Increase%20Memo%2001-30-26%20ADA%20Final.pdf"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: CITY_HOURS_TEST"
+reviewed_by = ""
+
+[[rule]]
+id = "sd-two-hours"
+topic = "City coverage"
+conclusion = "San Diego uses the same two-hour weekly test."
+quote = "employees who perform at least two (2) hours of work in one work week within the geographic boundaries of the City of San Diego"
+source = "City of San Diego, official minimum wage notice, 2027"
+url = "https://www.sandiego.gov/sites/default/files/2026-09/2027-minimum-wage-notice-5-languages-sept-2026.pdf"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: CITY_HOURS_TEST"
+reviewed_by = ""
+
+[[rule]]
+id = "oakland-two-hours"
+topic = "City coverage"
+conclusion = "Oakland uses the same two-hour weekly test."
+quote = "applies employers with employees who work 2 or more hours in a week"
+source = "City of Oakland, Minimum Wage, Sick Leave, and Other Labor Laws page"
+url = "https://www.oaklandca.gov/Government/Departments/Workplace-Employment-Standards/Oakland-Minimum-Wage-Sick-Leave-and-Other-Labor-Laws"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "browser"
+used_by = "engine: CITY_HOURS_TEST"
+reviewed_by = ""
+
+[[rule]]
+id = "berkeley-two-hours"
+topic = "City coverage"
+conclusion = "Berkeley uses a two-hour test. Its page does not say 'per week'."
+quote = "The minimum wage standard applies to all employees who work at least two hours in the geographical limits of Berkeley"
+source = "City of Berkeley, Workforce Standards and Enforcement page"
+url = "https://berkeleyca.gov/doing-business/operating-berkeley/employer-requirements/workforce-standards-and-enforcement"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: CITY_HOURS_TEST"
+reviewed_by = ""
+
+[[rule]]
+id = "emeryville-two-hours"
+topic = "City coverage"
+conclusion = "Emeryville uses the same two-hour weekly test."
+quote = "who performs at least two hours of work in a calendar week within the geographic boundaries of the City of Emeryville"
+source = "City of Emeryville, 2026 official notice"
+url = "https://www.emeryville.org/files/assets/city/v/1/2026-business-official-notice-english.pdf"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: CITY_HOURS_TEST"
+reviewed_by = ""
+
+[[rule]]
+id = "san-jose-two-hours"
+topic = "City coverage"
+conclusion = "San José uses the same two-hour weekly test."
+quote = "You qualify if you work 2 or more hours per week."
+source = "City of San José, official minimum wage notice, 2024"
+url = "https://sanjoseca.gov/home/showpublisheddocument/106162/638337448022600000"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: CITY_HOURS_TEST"
+reviewed_by = ""
+
+[[rule]]
+id = "san-jose-employers"
+topic = "City coverage"
+conclusion = "San José's rate binds employers that pay its business tax or have a facility in the city."
+quote = "employers who are subject to the San Jose Business License Tax or who maintain a facility in San Jose"
+source = "City of San José, official minimum wage notice, 2022"
+url = "https://sanjoseca.gov/home/showpublisheddocument/80936/637768050476030000"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Assumption on San José violations"
+reviewed_by = ""
+
+[[rule]]
+id = "sd-hospitality"
+topic = "City coverage"
+conclusion = "San Diego has separate, higher rates for large hotels, event centers and amusement parks. Los Angeles and Oakland have separate hotel rates too. These are not in our table, so hospitality work there is escalated."
+quote = "Hotels & Amusement Parks: $19.00/hour"
+source = "City of San Diego, Hospitality Minimum Wage Ordinance fact sheet"
+url = "https://www.sandiego.gov/sites/default/files/2026-08/hmwo-fact-sheet-employer.pdf"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: HOSPITALITY_RATE_CITIES"
+reviewed_by = ""
+
+[[rule]]
+id = "exempt-duties-test"
+topic = "Escalated questions"
+conclusion = "Whether a worker is exempt depends on their duties as well as salary, so an employer's claim does not settle it."
+quote = "primarily engaged in the duties that meet the test of the exemption"
+source = "California Labor Code 515(a)"
+url = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=515."
+strength = "statute"
+checked = 2026-12-15
+read_via = "browser"
+used_by = "engine: claimed exempt workers are escalated"
+reviewed_by = ""
+
+[[rule]]
+id = "contractor-fact-specific"
+topic = "Escalated questions"
+conclusion = "Whether someone is an employee or a contractor is a legal question about how they actually work."
+quote = "A fact-specific inquiry determines whether a person is an employee or an independent contractor."
+source = "San Francisco OLSE, Minimum Wage Ordinance FAQ (2018), question 9"
+url = "https://media.api.sf.gov/documents/287._MWO_2019_FAQs_-_English_12V_update_0.pdf"
+strength = "guidance"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "engine: contractors are escalated"
+reviewed_by = ""
+
+[[rule]]
+id = "flsa-coverage"
+topic = "Escalated questions"
+conclusion = "Federal law covers workers in interstate commerce and businesses with at least $500,000 in annual sales. Documents rarely show this, so it is stated as an assumption."
+quote = "is an enterprise whose annual gross volume of sales made or business done is not less than $500,000"
+source = "29 U.S.C. 203(s)(1)(A)(ii)"
+url = "https://www.govinfo.gov/link/uscode/29/203?link-type=html"
+strength = "statute"
+checked = 2026-12-15
+read_via = "direct"
+used_by = "Assumption on federal violations outside Texas and California"
+reviewed_by = ""

@@ -1,0 +1,40 @@
+[project]
+name = "wagecheck"
+version = "0.1.0"
+description = "US minimum wage checks that cite their sources and abstain when unsure"
+readme = "README.md"
+authors = [
+    { name = "Roshan Bharati" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.1",
+    "httpx>=0.29.0",
+    "pydantic>=2.11",
+    "pypdf>=7.4.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+wagecheck = "wagecheck.cli:main"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.173.3",
+    "pyright>=1.1.414",
+    "pytest>=8.4",
+    "ruff>=0.12",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]  # so tests can import eval, which is not part of the package
+
+[tool.ruff]
+line-length = 100

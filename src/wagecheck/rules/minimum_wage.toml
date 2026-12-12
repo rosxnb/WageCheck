@@ -1,0 +1,449 @@
+# Minimum wage rates, one row per jurisdiction and effective date.
+#
+# jurisdiction   US, US-CA, US-CA-<city>, or US-CA/<industry rate>
+# effective      first day the rate applies
+# known_through  last day we can vouch for this rate. After it the engine must not assume
+#                the rate still holds. Omit only when a later row supersedes this one.
+# quote          the words in the source that state the rate
+# checked        the day the quote was read at the source
+# read_via       direct (a script can fetch it) or browser (the site refuses scripts)
+# reviewed_by    stays empty until a person has read the source and agrees with the row
+#
+# Texas has no row on purpose. Its statute adopts the federal rate (Labor Code 62.051) and does
+# not apply at all to people the federal act covers (62.151).
+
+[[rate]]
+id = "us-2009-07-24"
+jurisdiction = "US"
+rate = "7.25"
+effective = 2009-07-24
+known_through = 2026-12-15 # no scheduled change, so this is the day the source was checked
+source = "29 U.S.C. 206(a)(1)(C)"
+url = "https://www.govinfo.gov/link/uscode/29/206?link-type=html"
+quote = "$7.25 an hour, beginning 24 months after that 60th day"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-2025-01-01"
+jurisdiction = "US-CA"
+rate = "16.50"
+effective = 2025-01-01
+source = "California DIR, Minimum Wage FAQ, question 1"
+url = "https://www.dir.ca.gov/dlse/faq_minimumwage.htm"
+quote = "January 1, 2025 $16.50/hour $16.50/hour"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-2026-01-01"
+jurisdiction = "US-CA"
+rate = "16.90"
+effective = 2026-01-01
+source = "California DIR, Minimum Wage FAQ, question 1"
+url = "https://www.dir.ca.gov/dlse/faq_minimumwage.htm"
+quote = "January 1, 2026 $16.90/hour $16.90/hour"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-2027-01-01"
+jurisdiction = "US-CA"
+rate = "17.40"
+effective = 2027-01-01
+known_through = 2027-12-31 # Labor Code 1182.12(c) changes the rate each January 1
+source = "California DIR, News Release 2026-66"
+url = "https://www.dir.ca.gov/DIRNews/2026/2026-66.html"
+quote = "Beginning January 1, 2027, California’s statewide minimum wage will increase to $17.40 per hour"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-fast-food-2024-04-01"
+jurisdiction = "US-CA/fast-food"
+rate = "20.00"
+effective = 2024-04-01
+known_through = 2026-12-15 # the Fast Food Council may raise it, so this is the day it was checked
+source = "California Labor Code 1475(d)(2)(A)"
+url = "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=1475."
+quote = "The hourly minimum wage for fast food restaurant employees shall be twenty dollars ($20) per hour, effective April 1, 2024."
+checked = 2026-12-15
+read_via = "browser"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-large-system-2024-10-16"
+jurisdiction = "US-CA/health-large-system"
+rate = "23.00"
+effective = 2024-10-16
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "10/16/24 to 6/30/25: $23"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-large-system-2025-07-01"
+jurisdiction = "US-CA/health-large-system"
+rate = "24.00"
+effective = 2025-07-01
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/25 to 6/30/26: $24"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-large-system-2026-07-01"
+jurisdiction = "US-CA/health-large-system"
+rate = "25.00"
+effective = 2026-07-01
+known_through = 2027-12-31
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/26 to 12/31/27: $25"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-dialysis-2024-10-16"
+jurisdiction = "US-CA/health-dialysis"
+rate = "23.00"
+effective = 2024-10-16
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "10/16/24 to 6/30/25: $23"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-dialysis-2025-07-01"
+jurisdiction = "US-CA/health-dialysis"
+rate = "24.00"
+effective = 2025-07-01
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/25 to 6/30/26: $24"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-dialysis-2026-07-01"
+jurisdiction = "US-CA/health-dialysis"
+rate = "25.00"
+effective = 2026-07-01
+known_through = 2027-12-31
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/26 to 12/31/27: $25"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-safety-net-2024-10-16"
+jurisdiction = "US-CA/health-safety-net"
+rate = "18.00"
+effective = 2024-10-16
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "10/16/24 to 6/30/25: $18"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-safety-net-2025-07-01"
+jurisdiction = "US-CA/health-safety-net"
+rate = "18.63"
+effective = 2025-07-01
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/25 to 6/30/26: $18.63"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-safety-net-2026-07-01"
+jurisdiction = "US-CA/health-safety-net"
+rate = "19.28"
+effective = 2026-07-01
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/26 to 6/30/27: $19.28"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-safety-net-2027-07-01"
+jurisdiction = "US-CA/health-safety-net"
+rate = "19.95"
+effective = 2027-07-01
+known_through = 2028-06-30
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/27 to 6/30/28: $19.95"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-community-clinic-2024-10-16"
+jurisdiction = "US-CA/health-community-clinic"
+rate = "21.00"
+effective = 2024-10-16
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "10/16/24 to 6/30/26: $21"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-community-clinic-2026-07-01"
+jurisdiction = "US-CA/health-community-clinic"
+rate = "22.00"
+effective = 2026-07-01
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/26 to 6/30/27: $22"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-community-clinic-2027-07-01"
+jurisdiction = "US-CA/health-community-clinic"
+rate = "25.00"
+effective = 2027-07-01
+known_through = 2028-12-31
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/27 to 12/31/28: $25"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-other-covered-2024-10-16"
+jurisdiction = "US-CA/health-other-covered"
+rate = "21.00"
+effective = 2024-10-16
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "10/16/24 to 6/30/26: $21"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-health-other-covered-2026-07-01"
+jurisdiction = "US-CA/health-other-covered"
+rate = "23.00"
+effective = 2026-07-01
+known_through = 2028-06-30
+source = "California DIR, Health Care Worker Minimum Wage FAQ, question 12 (Labor Code 1182.14)"
+url = "https://www.dir.ca.gov/dlse/Health-Care-Worker-Minimum-Wage-FAQ.htm"
+quote = "7/1/26 to 6/30/28: $23"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-agriculture-2027-01-01"
+jurisdiction = "US-CA/agriculture"
+rate = "20.40"
+effective = 2027-01-01
+known_through = 2027-12-31 # adjusted each January
+source = "California DIR, Minimum Wage page (AB 2646)"
+url = "https://www.dir.ca.gov/dlse/minimum_wage.htm"
+quote = "Starting January 1, 2027, approved agricultural employees and corresponding employees must be paid $20.40 per hour."
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-sf-2025-07-01"
+jurisdiction = "US-CA-SF"
+rate = "19.18"
+effective = 2025-07-01
+source = "San Francisco OLSE, official Minimum Wage Ordinance notice, 2025"
+url = "https://media.api.sf.gov/documents/July2025_Minimum_Wage_Poster_rSo1dsU.pdf"
+quote = "Beginning July 1, 2025, employers must pay all employees who work in San Francisco (including temporary and part-time employees) at least $19.18 per hour."
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-sf-2026-07-01"
+jurisdiction = "US-CA-SF"
+rate = "19.61"
+effective = 2026-07-01
+known_through = 2027-06-30
+source = "San Francisco OLSE, official Minimum Wage Ordinance notice, 2026"
+url = "https://media.api.sf.gov/documents/2025_MWO_poster_June2025_DLZ5u8Y.pdf"
+quote = "Beginning July 1, 2026, employers must pay all employees who work in San Francisco (including temporary and part-time employees) at least $19.61 per hour."
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-la-2025-07-01"
+jurisdiction = "US-CA-LA"
+rate = "17.87"
+effective = 2025-07-01
+source = "Los Angeles Office of Wage Standards, official notice, 2026"
+url = "https://wagesla.lacity.gov/sites/g/files/wph1941/files/2026-04/MWO-Notice-2026%208x11%20-%20English%20ADA260304.pdf"
+quote = "7/1/2025 $17.87"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-la-2026-07-01"
+jurisdiction = "US-CA-LA"
+rate = "18.42"
+effective = 2026-07-01
+known_through = 2027-06-30 # adjusted each July
+source = "Los Angeles Office of Wage Standards, official notice, 2026"
+url = "https://wagesla.lacity.gov/sites/g/files/wph1941/files/2026-04/MWO-Notice-2026%208x11%20-%20English%20ADA260304.pdf"
+quote = "7/1/2026 $18.42"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-sd-2025-01-01"
+jurisdiction = "US-CA-SD"
+rate = "17.25"
+effective = 2025-01-01
+source = "City of San Diego, Earned Sick Leave and Minimum Wage Ordinance page"
+url = "https://www.sandiego.gov/compliance/labor-standards-enforcement/earned-sick-leave-minimum-wage-ordinance"
+quote = "January 1, 2025 $17.25"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-sd-2026-01-01"
+jurisdiction = "US-CA-SD"
+rate = "17.75"
+effective = 2026-01-01
+source = "City of San Diego, Earned Sick Leave and Minimum Wage Ordinance page"
+url = "https://www.sandiego.gov/compliance/labor-standards-enforcement/earned-sick-leave-minimum-wage-ordinance"
+quote = "January 1, 2026 $17.75"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-sd-2027-01-01"
+jurisdiction = "US-CA-SD"
+rate = "18.35"
+effective = 2027-01-01
+known_through = 2027-12-31 # adjusted each January
+source = "City of San Diego, official minimum wage notice, 2027"
+url = "https://www.sandiego.gov/sites/default/files/2026-09/2027-minimum-wage-notice-5-languages-sept-2026.pdf"
+quote = "must be paid wages of not less than $18.35 per hour for all hours worked within the City's geographic boundaries"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-sj-2025-01-01"
+jurisdiction = "US-CA-SJ"
+rate = "17.95"
+effective = 2025-01-01
+source = "City of San José, Minimum Wage Ordinance page"
+url = "https://www.sanjoseca.gov/your-government/departments-offices/public-works/labor-compliance/minimum-wage-ordinance"
+quote = "January 1, 2025 to December 31, 2025 $17.95"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-sj-2026-01-01"
+jurisdiction = "US-CA-SJ"
+rate = "18.45"
+effective = 2026-01-01
+source = "City of San José, Minimum Wage Ordinance page"
+url = "https://www.sanjoseca.gov/your-government/departments-offices/public-works/labor-compliance/minimum-wage-ordinance"
+quote = "Starting January 1, 2027, the City of Santa Jose’s minimum wage will increase from $18.45 (2026 minimum wage rate) to $19.00 per hour."
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-sj-2027-01-01"
+jurisdiction = "US-CA-SJ"
+rate = "19.00"
+effective = 2027-01-01
+known_through = 2027-12-31 # adjusted each January
+source = "City of San José, Minimum Wage Ordinance page"
+url = "https://www.sanjoseca.gov/your-government/departments-offices/public-works/labor-compliance/minimum-wage-ordinance"
+quote = "Starting January 1, 2027, the City of Santa Jose’s minimum wage will increase from $18.45 (2026 minimum wage rate) to $19.00 per hour."
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-oakland-2026-01-01"
+jurisdiction = "US-CA-OAK"
+rate = "17.34"
+effective = 2026-01-01
+known_through = 2026-12-31 # no 2027 rate found on 2026-12-15
+source = "City of Oakland, Minimum Wage, Sick Leave, and Other Labor Laws page"
+url = "https://www.oaklandca.gov/Government/Departments/Workplace-Employment-Standards/Oakland-Minimum-Wage-Sick-Leave-and-Other-Labor-Laws"
+quote = "City Minimum Wage Effective January 1, 2026: $17.34 per hour."
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-berkeley-2026-07-01"
+jurisdiction = "US-CA-BER"
+rate = "19.61"
+effective = 2026-07-01
+known_through = 2027-06-30
+source = "City of Berkeley, Workforce Standards and Enforcement page"
+url = "https://berkeleyca.gov/doing-business/operating-berkeley/employer-requirements/workforce-standards-and-enforcement"
+quote = "$19.61/hour: Effective July 1, 2026"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-emeryville-2025-07-01"
+jurisdiction = "US-CA-EMV"
+rate = "19.90"
+effective = 2025-07-01
+source = "City of Emeryville, Minimum Wage Ordinance page"
+url = "https://www.emeryville.org/Services/Business/Permits-Regulations/Minimum-Wage-Ordinance"
+quote = "July 1, 2025 $19.90 (CPI) (all businesses)"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
+
+[[rate]]
+id = "us-ca-emeryville-2026-07-01"
+jurisdiction = "US-CA-EMV"
+rate = "20.34"
+effective = 2026-07-01
+known_through = 2027-06-30
+source = "City of Emeryville, Minimum Wage Ordinance page"
+url = "https://www.emeryville.org/Services/Business/Permits-Regulations/Minimum-Wage-Ordinance"
+quote = "July 1, 2026 $20.34 (CPI) (all businesses)"
+checked = 2026-12-15
+read_via = "direct"
+reviewed_by = ""
