@@ -1,8 +1,12 @@
 # Reading list
 
-Primary sources for minimum wage in the US, California, San Francisco and Texas. Read in order. Parts 1 to 4 are enough to write the engine (about 4 hours). Part 5 covers what the engine escalates, and Part 6 is for interviews.
+Primary sources for minimum wage in the US, California, San Francisco and Texas.
+Read in order. Parts 1 to 4 are to write the engine. Part 5 covers what the engine
+escalates, and Part 6 is for design decisions.
 
-The exact quotes used by the engine are in [LEGAL_REFERENCE.md](LEGAL_REFERENCE.md), and the conclusions are in [RESEARCH_LOG.md](RESEARCH_LOG.md). This list is for learning the area in order.
+The exact quotes used by the engine are in [LEGAL_REFERENCE.md](LEGAL_REFERENCE.md),
+and the conclusions are in [RESEARCH_LOG.md](RESEARCH_LOG.md). This list is for learning
+the area in order.
 
 **Opened** means the relevant text was read at the official source between 12 and 15 Dec 2026, some of it in a browser. **Not opened** means nothing about it has been checked. Links marked † are standard addresses for the section and were not tested.
 
