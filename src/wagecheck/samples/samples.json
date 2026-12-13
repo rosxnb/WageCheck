@@ -1,0 +1,350 @@
+[
+  {
+    "id": "city-rate",
+    "title": "Offer letter, San Francisco",
+    "shows": "Pay meets the state rate but not the city's",
+    "text": "Harbor & Finch Books\n1440 Larkin Street, San Francisco, CA\n\nNovember 2, 2026\n\nDear Priya,\n\nWe are delighted to offer you the position of Bookseller at Harbor & Finch Books, an independent bookstore. Your first day will be November 16, 2026.\n\nYou will work 32 hours per week, all of them at our San Francisco, California store. Your rate of pay will be $18.75 per hour. This is a non-exempt position, so you will be paid overtime when you earn it.\n\nAfter 90 days you will be eligible for a $250 bonus and our book discount.\n\nWarm regards,\nElena Finch",
+    "model": "gemini/gemini-3.1-flash-lite",
+    "answer": {
+      "work_date": {
+        "value": "2026-11-16",
+        "quote": "Your first day will be November 16, 2026."
+      },
+      "state": {
+        "value": "CA",
+        "quote": "San Francisco, CA"
+      },
+      "city": {
+        "value": "San Francisco",
+        "quote": "San Francisco, California"
+      },
+      "works_only_in_city": {
+        "value": "yes",
+        "quote": "all of them at our San Francisco, California store"
+      },
+      "hours_in_city": {
+        "value": "32",
+        "quote": "32 hours per week"
+      },
+      "hours": {
+        "value": "32",
+        "quote": "32 hours per week"
+      },
+      "hours_unit": {
+        "value": "week",
+        "quote": "per week"
+      },
+      "days_per_week": null,
+      "pay_amount": {
+        "value": "18.75",
+        "quote": "$18.75"
+      },
+      "pay_unit": {
+        "value": "hour",
+        "quote": "per hour"
+      },
+      "classification": {
+        "value": "nonexempt",
+        "quote": "non-exempt"
+      },
+      "tipped": null,
+      "industry": {
+        "value": "other",
+        "quote": "independent bookstore"
+      },
+      "chain_locations": null,
+      "health_facility": null,
+      "agricultural_job_order": null
+    }
+  },
+  {
+    "id": "monthly-salary",
+    "title": "Email, monthly salary",
+    "shows": "A salary that looks fine until it is converted correctly",
+    "text": "Subject: Front desk role\n\nHi Marcus,\n\nGreat to meet you on Thursday! We'd like you to run the front desk at Lindqvist Dental Supply, our wholesale office in San Francisco, California. You'd start on December 1, 2026.\n\nIt's a salary of $3,380 a month for a 40 hours per week schedule, always on site in San Francisco. The job is nonexempt. Four weeks at 40 hours works out to more than $21 an hour, so you're well above minimum wage.\n\nLet me know by Friday!\nAnna",
+    "model": "gemini/gemini-3.1-flash-lite",
+    "answer": {
+      "work_date": {
+        "value": "2026-12-01",
+        "quote": "start on December 1, 2026"
+      },
+      "state": {
+        "value": "CA",
+        "quote": "California"
+      },
+      "city": {
+        "value": "San Francisco",
+        "quote": "San Francisco"
+      },
+      "works_only_in_city": {
+        "value": "yes",
+        "quote": "always on site in San Francisco"
+      },
+      "hours_in_city": {
+        "value": "40",
+        "quote": "40 hours per week"
+      },
+      "hours": {
+        "value": "40",
+        "quote": "40 hours per week"
+      },
+      "hours_unit": {
+        "value": "week",
+        "quote": "per week"
+      },
+      "days_per_week": null,
+      "pay_amount": {
+        "value": "3,380",
+        "quote": "$3,380"
+      },
+      "pay_unit": {
+        "value": "month",
+        "quote": "a month"
+      },
+      "classification": {
+        "value": "nonexempt",
+        "quote": "nonexempt"
+      },
+      "tipped": null,
+      "industry": {
+        "value": "other",
+        "quote": "wholesale office"
+      },
+      "chain_locations": null,
+      "health_facility": null,
+      "agricultural_job_order": null
+    }
+  },
+  {
+    "id": "fast-food",
+    "title": "Hiring form, fast food chain",
+    "shows": "California's separate fast food rate",
+    "text": "NEW HIRE FORM\nEmployee: Tomas Reyes\nTitle: Crew Member\nEmployer: Copper Griddle, a counter-service burger chain with 340 locations nationwide\nFirst day of work: 12/01/2026\nWork location: Fresno, California (this restaurant only)\nHours: 25 hours per week\nBase pay: $18.50 per hour\nFLSA status: Nonexempt",
+    "model": "gemini/gemini-3.1-flash-lite",
+    "answer": {
+      "work_date": {
+        "value": "2026-12-01",
+        "quote": "12/01/2026"
+      },
+      "state": {
+        "value": "CA",
+        "quote": "California"
+      },
+      "city": {
+        "value": "Fresno",
+        "quote": "Fresno"
+      },
+      "works_only_in_city": {
+        "value": "yes",
+        "quote": "this restaurant only"
+      },
+      "hours_in_city": null,
+      "hours": {
+        "value": "25",
+        "quote": "25 hours"
+      },
+      "hours_unit": {
+        "value": "week",
+        "quote": "per week"
+      },
+      "days_per_week": null,
+      "pay_amount": {
+        "value": "18.50",
+        "quote": "$18.50"
+      },
+      "pay_unit": {
+        "value": "hour",
+        "quote": "per hour"
+      },
+      "classification": {
+        "value": "nonexempt",
+        "quote": "Nonexempt"
+      },
+      "tipped": null,
+      "industry": {
+        "value": "fast_food",
+        "quote": "counter-service burger chain"
+      },
+      "chain_locations": {
+        "value": "340",
+        "quote": "340 locations"
+      },
+      "health_facility": null,
+      "agricultural_job_order": null
+    }
+  },
+  {
+    "id": "missing-facts",
+    "title": "Short note, facts missing",
+    "shows": "The answer depends on things the note does not say",
+    "text": "Hi Jo, welcome aboard! Starting January 11, 2027 you'll be paid $19.75 an hour, 30 hours per week, at our San Francisco, CA location. All shifts are there. You are non-exempt. See you Monday!",
+    "model": "gemini/gemini-3.1-flash-lite",
+    "answer": {
+      "work_date": {
+        "value": "2027-01-11",
+        "quote": "January 11, 2027"
+      },
+      "state": {
+        "value": "CA",
+        "quote": "CA"
+      },
+      "city": {
+        "value": "San Francisco",
+        "quote": "San Francisco"
+      },
+      "works_only_in_city": {
+        "value": "yes",
+        "quote": "All shifts are there."
+      },
+      "hours_in_city": null,
+      "hours": {
+        "value": "30",
+        "quote": "30 hours"
+      },
+      "hours_unit": {
+        "value": "week",
+        "quote": "per week"
+      },
+      "days_per_week": null,
+      "pay_amount": {
+        "value": "19.75",
+        "quote": "$19.75"
+      },
+      "pay_unit": {
+        "value": "hour",
+        "quote": "an hour"
+      },
+      "classification": {
+        "value": "nonexempt",
+        "quote": "non-exempt"
+      },
+      "tipped": null,
+      "industry": {
+        "value": "not_stated",
+        "quote": "not_stated"
+      },
+      "chain_locations": null,
+      "health_facility": null,
+      "agricultural_job_order": null
+    }
+  },
+  {
+    "id": "other-city",
+    "title": "Offer letter, Palo Alto",
+    "shows": "A city whose rate we have not researched",
+    "text": "Dear Wen,\n\nOrchard Lane Accounting, a bookkeeping firm, is pleased to offer you the role of Office Assistant from November 16, 2026.\n\nYou will work 40 hours per week, entirely at our Palo Alto, California office, at $18.00 per hour. The position is non-exempt.\n\nSincerely,\nHarold Voss",
+    "model": "gemini/gemini-3.1-flash-lite",
+    "answer": {
+      "work_date": {
+        "value": "2026-11-16",
+        "quote": "November 16, 2026"
+      },
+      "state": {
+        "value": "CA",
+        "quote": "California"
+      },
+      "city": {
+        "value": "Palo Alto",
+        "quote": "Palo Alto"
+      },
+      "works_only_in_city": {
+        "value": "yes",
+        "quote": "entirely at our Palo Alto, California office"
+      },
+      "hours_in_city": {
+        "value": "40",
+        "quote": "40 hours per week"
+      },
+      "hours": {
+        "value": "40",
+        "quote": "40"
+      },
+      "hours_unit": {
+        "value": "week",
+        "quote": "week"
+      },
+      "days_per_week": null,
+      "pay_amount": {
+        "value": "18.00",
+        "quote": "$18.00"
+      },
+      "pay_unit": {
+        "value": "hour",
+        "quote": "hour"
+      },
+      "classification": {
+        "value": "nonexempt",
+        "quote": "non-exempt"
+      },
+      "tipped": null,
+      "industry": {
+        "value": "other",
+        "quote": "bookkeeping firm"
+      },
+      "chain_locations": null,
+      "health_facility": null,
+      "agricultural_job_order": null
+    }
+  },
+  {
+    "id": "pass",
+    "title": "Offer letter, Houston",
+    "shows": "A clear pass under federal law",
+    "text": "Dear Andre,\n\nWe are pleased to offer you the position of Warehouse Associate with Bluebonnet Freight, a trucking company, starting November 30, 2026.\n\nYou will work 40 hours per week at our Houston, Texas warehouse at $17.25 per hour. The position is non-exempt and does not receive tips.\n\nRegards,\nPeople Team",
+    "model": "gemini/gemini-3.1-flash-lite",
+    "answer": {
+      "work_date": {
+        "value": "2026-11-30",
+        "quote": "November 30, 2026"
+      },
+      "state": {
+        "value": "TX",
+        "quote": "Texas"
+      },
+      "city": {
+        "value": "Houston",
+        "quote": "Houston"
+      },
+      "works_only_in_city": {
+        "value": "yes",
+        "quote": "You will work 40 hours per week at our Houston, Texas warehouse"
+      },
+      "hours_in_city": {
+        "value": "40",
+        "quote": "40 hours per week"
+      },
+      "hours": {
+        "value": "40",
+        "quote": "40"
+      },
+      "hours_unit": {
+        "value": "week",
+        "quote": "week"
+      },
+      "days_per_week": null,
+      "pay_amount": {
+        "value": "17.25",
+        "quote": "$17.25"
+      },
+      "pay_unit": {
+        "value": "hour",
+        "quote": "per hour"
+      },
+      "classification": {
+        "value": "nonexempt",
+        "quote": "non-exempt"
+      },
+      "tipped": {
+        "value": "no",
+        "quote": "does not receive tips"
+      },
+      "industry": {
+        "value": "other",
+        "quote": "trucking company"
+      },
+      "chain_locations": null,
+      "health_facility": null,
+      "agricultural_job_order": null
+    }
+  }
+]
