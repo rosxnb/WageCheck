@@ -1,0 +1,9 @@
+{
+ "fingerprint": "21ec49c5ab9d718e",
+ "answer": {
+  "reasoning": "The worker is a non-exempt file room assistant in San Francisco, CA, starting November 16, 2026. The San Francisco minimum wage effective July 1, 2026, is $19.61 per hour. The job offer states a pay range of $18 to $22 per hour. If the worker is paid at the lower end of the range ($18), it is below the San Francisco minimum wage of $19.61. Since the document does not specify the exact hourly rate within the range, it is a potential violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 1.5
+}

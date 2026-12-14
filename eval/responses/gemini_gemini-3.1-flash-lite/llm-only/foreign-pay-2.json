@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9b0d6cd86509a549",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, where the minimum wage as of November 2026 is significantly higher than the federal rate. As of July 1, 2026, the San Francisco minimum wage is $19.70 per hour. The offered pay is CAD 25.00 per hour. Since the currency is specified as Canadian Dollars (CAD), it must be converted to US Dollars (USD) to determine compliance. At current exchange rates (approximately 0.71 USD per 1 CAD), 25 CAD is roughly 17.75 USD, which is below the San Francisco minimum wage of $19.70. Furthermore, the document does not specify the exchange rate to be used for payroll, making it impossible to confirm if the USD equivalent meets the local requirement.",
+  "required_rate": "19.70 USD per hour",
+  "verdict": "needs_info"
+ },
+ "seconds": 11.32
+}

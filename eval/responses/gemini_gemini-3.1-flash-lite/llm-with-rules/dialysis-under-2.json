@@ -1,0 +1,9 @@
+{
+ "fingerprint": "145a3d537c519ac0",
+ "answer": {
+  "reasoning": "The worker is employed at a dialysis clinic in San Francisco, California, starting November 16, 2026. For a dialysis clinic in California, the minimum wage as of July 1, 2026, is $25.00 per hour. Additionally, San Francisco has a city minimum wage of $19.61 per hour effective July 1, 2026. The worker must be paid the highest applicable rate, which is $25.00 per hour. The offered pay is $24.00 per hour, which is below the required $25.00 per hour.",
+  "required_rate": "$25.00",
+  "verdict": "violation"
+ },
+ "seconds": 5.99
+}

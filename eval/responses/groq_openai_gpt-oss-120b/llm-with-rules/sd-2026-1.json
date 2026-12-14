@@ -1,0 +1,9 @@
+{
+ "fingerprint": "6985807bf390e122",
+ "answer": {
+  "reasoning": "The work date is 16 Nov 2026 in San Diego, CA. The applicable rates are: Federal $7.25, California state $16.90 (effective 2026‑01‑01), and San Diego city $17.75 (effective 2026‑01‑01). The highest required minimum wage is the San Diego rate of $17.75 per hour. The offered pay is exactly $17.75 per hour for a non‑exempt 40‑hour week, which meets the required minimum. No industry‑specific higher rates apply.",
+  "required_rate": "$17.75",
+  "verdict": "pass"
+ },
+ "seconds": 1.97
+}

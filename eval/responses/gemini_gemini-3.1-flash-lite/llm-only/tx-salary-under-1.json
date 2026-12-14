@@ -1,0 +1,9 @@
+{
+ "fingerprint": "3323ce8219760b99",
+ "answer": {
+  "reasoning": "The employee works 45 hours per week for a weekly salary of $300. This results in an hourly rate of approximately $6.67 per hour ($300 / 45 hours). The federal minimum wage is $7.25 per hour, and Texas follows the federal minimum wage. Since $6.67 is below the federal minimum wage of $7.25, the pay is a violation.",
+  "required_rate": "$7.25 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 2.2
+}

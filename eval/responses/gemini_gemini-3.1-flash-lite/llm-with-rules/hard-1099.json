@@ -1,0 +1,9 @@
+{
+ "fingerprint": "245d71e98ca136b8",
+ "answer": {
+  "reasoning": "The worker is classified as a 1099 contractor. Whether a worker is an employee or an independent contractor is a legal determination based on the actual working relationship, which cannot be settled by the document alone. Therefore, this must be escalated.",
+  "required_rate": null,
+  "verdict": "escalate"
+ },
+ "seconds": 2.62
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "884b63bbe1f9d1f3",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, as a non-exempt assistant working 50 hours per week. An annual salary of $52,000 for 50 hours per week (2,600 hours per year) results in an hourly rate of $20.00. San Francisco's minimum wage as of July 1, 2026, is $19.07 per hour. Additionally, California law requires overtime pay (1.5x the regular rate) for hours worked over 40 in a workweek. Since the worker is non-exempt and works 50 hours, they are entitled to 40 hours at the regular rate and 10 hours at the overtime rate. Calculating the effective hourly rate for 50 hours: (40 * $20.00) + (10 * $30.00) = $1,100 per week. $1,100 / 50 hours = $22.00 per hour. This exceeds the San Francisco minimum wage of $19.07.",
+  "required_rate": "$19.07 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.81
+}

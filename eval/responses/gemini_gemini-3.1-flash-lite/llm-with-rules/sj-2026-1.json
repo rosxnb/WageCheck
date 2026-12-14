@@ -1,0 +1,9 @@
+{
+ "fingerprint": "ae0c16ad6c426b45",
+ "answer": {
+  "reasoning": "The worker is employed in San José, California, starting December 7, 2026. The applicable minimum wage for San José as of January 1, 2026, is $18.45 per hour. The worker's pay is $18.45 per hour. Since the pay meets the applicable city minimum wage, it also meets the California state minimum wage ($16.90 as of 2026) and the federal minimum wage ($7.25).",
+  "required_rate": "18.45",
+  "verdict": "pass"
+ },
+ "seconds": 2.23
+}

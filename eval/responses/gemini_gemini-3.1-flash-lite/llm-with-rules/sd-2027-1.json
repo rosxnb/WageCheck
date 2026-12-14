@@ -1,0 +1,9 @@
+{
+ "fingerprint": "3a59d3b046c3bf6e",
+ "answer": {
+  "reasoning": "The worker is employed in San Diego, California, starting January 11, 2027. The applicable minimum wage for San Diego on that date is $18.35 per hour. The offer letter states a pay rate of $17.75 per hour. Since $17.75 is less than the required $18.35, the pay is a violation of the local minimum wage.",
+  "required_rate": "$18.35",
+  "verdict": "violation"
+ },
+ "seconds": 1.4
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "f00691d148c27c51",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The pay is $1,690 semimonthly. To calculate the hourly rate for a non-exempt employee, we convert the semimonthly pay to a weekly rate: ($1,690 * 24) / 52 = $780 per week. Since the worker works 40 hours per week (8 hours a day, 5 days a week), the hourly rate is $780 / 40 = $19.50. The applicable minimum wage in San Francisco as of July 1, 2026, is $19.61 per hour. Since $19.50 is less than $19.61, the pay is a violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 1.76
+}

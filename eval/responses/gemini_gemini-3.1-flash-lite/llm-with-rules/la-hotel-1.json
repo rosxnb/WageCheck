@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d840c106b6013b3f",
+ "answer": {
+  "reasoning": "Mei Tanaka works in Los Angeles, California. As of 11/16/2026, the Los Angeles minimum wage is $18.42 per hour (effective 07/01/2026). The California state minimum wage is $16.90 per hour (effective 01/01/2026). The worker is paid $20.00 per hour, which exceeds both the state and city minimums. However, the employer is a 320-room hotel in Los Angeles. Los Angeles has specific, higher minimum wage requirements for hotel workers that are not included in the provided rate table. Therefore, the case must be escalated to determine if the hotel-specific rate applies and if the pay meets that requirement.",
+  "required_rate": "escalated",
+  "verdict": "escalate"
+ },
+ "seconds": 4.06
+}

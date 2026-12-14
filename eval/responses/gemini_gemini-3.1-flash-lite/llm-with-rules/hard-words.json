@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1f8c89fa8d2bfe63",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage for San Francisco on that date is $19.18 (effective July 1, 2025, through June 30, 2026) or $19.61 (effective July 1, 2026, through June 30, 2027). Since the start date is November 16, 2026, the applicable rate is $19.61. The worker's pay is $19.40 per hour. Because $19.40 is less than the required $19.61, this is a violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 1.98
+}

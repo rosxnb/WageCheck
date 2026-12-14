@@ -1,0 +1,9 @@
+{
+ "fingerprint": "95b5436d6cc24159",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, as a non-exempt employee. As of November 16, 2026, the San Francisco minimum wage is $18.67 per hour (based on the scheduled inflation-adjusted increases). The offered pay is $20.00 per hour. The parking fee deduction of $6.00 per day (half of $12.00) for an 8-hour shift reduces the effective hourly rate by $0.75 ($6.00 / 8 hours). $20.00 - $0.75 = $19.25 per hour. Since $19.25 is greater than the San Francisco minimum wage of $18.67, the pay meets the requirement.",
+  "required_rate": "18.67",
+  "verdict": "pass"
+ },
+ "seconds": 1.72
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "20da11ec13789acf",
+ "answer": {
+  "reasoning": "The work date is after 2026-07-01, so the applicable minimum wages are: Federal $7.25, California state $16.90 (effective 2026-01-01), and San Francisco city $19.61 (effective 2026-07-01). The highest applicable rate is the San Francisco rate of $19.61 per hour. The employee’s monthly salary of $3,420 converts to a weekly pay of $3,420 × 12 ÷ 52 ≈ $789.23. Dividing by the 40‑hour work week gives an hourly rate of $789.23 ÷ 40 ≈ $19.73, which is above $19.61. Because the employee is non‑exempt, the salary can only be applied to the 40 regular hours, which it is. Therefore the pay meets all applicable minimum wages.",
+  "required_rate": "$19.61 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 2.33
+}

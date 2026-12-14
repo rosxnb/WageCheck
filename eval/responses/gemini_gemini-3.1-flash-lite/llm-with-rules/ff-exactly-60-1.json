@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b881f4bfba9b1052",
+ "answer": {
+  "reasoning": "The worker is employed at a counter-service restaurant in a chain with 60 locations. The California fast food minimum wage of $20.00 applies to chains with MORE than 60 locations. Since this chain has exactly 60 locations, the fast food rate does not apply. The applicable rate is the San Francisco city minimum wage. For the period starting November 16, 2026, the San Francisco minimum wage is $19.61 per hour. The worker's pay of $19.75 per hour exceeds the $19.61 requirement.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 3.1
+}

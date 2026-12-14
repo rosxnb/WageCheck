@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c26f058200d44124",
+ "answer": {
+  "reasoning": "Luis Ortega is a nonexempt employee in California starting on 11/16/2026. The California state minimum wage effective 01/01/2026 is $16.90 per hour. His base pay of $17.50 per hour exceeds the state minimum wage. The document does not specify the city where he will work, but since $17.50 is higher than the state rate and the highest city rate in the provided list for 2026 is $20.34 (Emeryville), it is possible he could be working in a city with a higher rate. However, without knowing the specific city, we cannot confirm if he meets all local requirements. Given the information provided, the pay meets the state minimum, but we lack the city location to confirm if a higher local rate applies.",
+  "required_rate": "16.90",
+  "verdict": "needs_info"
+ },
+ "seconds": 4.18
+}

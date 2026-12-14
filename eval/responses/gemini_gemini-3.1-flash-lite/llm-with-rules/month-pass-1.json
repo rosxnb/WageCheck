@@ -1,0 +1,9 @@
+{
+ "fingerprint": "20da11ec13789acf",
+ "answer": {
+  "reasoning": "Mei Tanaka is a nonexempt employee in San Francisco. Her monthly salary of $3,420 is converted to a weekly rate by multiplying by 12 and dividing by 52, resulting in $789.23 per week. For a 40-hour work week, this equates to an hourly rate of $19.73. The San Francisco minimum wage effective July 1, 2026, is $19.61 per hour. Since $19.73 is greater than $19.61, her pay meets the minimum wage requirement.",
+  "required_rate": "$19.61",
+  "verdict": "pass"
+ },
+ "seconds": 5.44
+}

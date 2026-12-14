@@ -1,0 +1,9 @@
+{
+ "fingerprint": "6d45125ff607cbc1",
+ "answer": {
+  "reasoning": "The employee works in South San Francisco, California. As of January 1, 2026, the minimum wage in South San Francisco is $18.33 per hour. The employee's base pay is $19.75 per hour, which exceeds the local minimum wage requirement.",
+  "required_rate": "$18.33/hr",
+  "verdict": "pass"
+ },
+ "seconds": 3.85
+}

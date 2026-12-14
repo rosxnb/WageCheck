@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d1a8b9910e223dd3",
+ "answer": {
+  "reasoning": "Luis Ortega is a nonexempt employee in San Francisco, California. His annual salary of $52,000 for 50 hours per week must be evaluated against the applicable minimum wage. For a nonexempt employee in California, the salary covers only the first 40 hours per week (the regular rate). $52,000 divided by 52 weeks equals $1,000 per week. $1,000 divided by 40 hours equals $25.00 per hour. The San Francisco minimum wage effective July 1, 2026, is $19.61 per hour. Since $25.00 is greater than the San Francisco rate of $19.61 and the California state rate of $16.90, the pay meets the minimum wage requirements.",
+  "required_rate": "$19.61",
+  "verdict": "pass"
+ },
+ "seconds": 2.05
+}

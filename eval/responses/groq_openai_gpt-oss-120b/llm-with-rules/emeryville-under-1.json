@@ -1,0 +1,9 @@
+{
+ "fingerprint": "4686b7990204cecd",
+ "answer": {
+  "reasoning": "The job starts on 2026-11-16 in Emeryville, CA. The applicable minimum wages are: Federal $7.25, California state $16.90 (effective 2026-01-01), and Emeryville city $20.34 (effective 2026-07-01). The highest applicable rate is the Emeryville city minimum of $20.34 per hour. The offered pay is $20.00 per hour, which is below $20.34, so the wage violates the minimum wage requirements.",
+  "required_rate": "$20.34 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 1.33
+}

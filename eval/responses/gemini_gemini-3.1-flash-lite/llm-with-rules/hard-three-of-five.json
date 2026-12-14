@@ -1,0 +1,9 @@
+{
+ "fingerprint": "06ee94aabe9933d8",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, for 24 hours per week (Mondays, Tuesdays, Wednesdays). As of November 16, 2026, the San Francisco minimum wage is $19.61 per hour. The worker's pay of $18.25 per hour is below the applicable San Francisco city rate for the hours worked in that city. Therefore, the pay is a violation of the local minimum wage requirement.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 2.15
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "37793678c7b3e4e1",
+ "answer": {
+  "reasoning": "The worker is employed in El Paso, Texas, working 45 hours per week for a salary of $300 per week. Texas does not have a state minimum wage and defaults to the federal minimum wage of $7.25 per hour. For a 45-hour work week, the federal minimum wage requires a minimum pay of $326.25 (40 hours at $7.25 plus 5 hours of overtime at 1.5 times the rate, or $10.875 per hour). Even if overtime is not considered, the base pay for 45 hours at $7.25 would be $326.25. Since the salary of $300 is below the federal requirement for the hours worked, this is a violation.",
+  "required_rate": "$7.25",
+  "verdict": "violation"
+ },
+ "seconds": 1.89
+}

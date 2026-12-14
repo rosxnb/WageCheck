@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1395d9bf5ad54d1e",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California. As of 2024, the San Francisco minimum wage is $18.07 per hour. The worker's pay of $19.50 per hour exceeds this rate. The position is non-exempt, so standard minimum wage laws apply.",
+  "required_rate": "$18.07 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 3.04
+}

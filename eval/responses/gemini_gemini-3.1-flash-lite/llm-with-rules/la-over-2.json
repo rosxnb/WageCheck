@@ -1,0 +1,9 @@
+{
+ "fingerprint": "375aa4e0f6de31aa",
+ "answer": {
+  "reasoning": "The worker is employed in Los Angeles, California, starting November 16, 2026. The applicable minimum wage for Los Angeles as of July 1, 2026, is $18.42 per hour. The California state minimum wage as of January 1, 2026, is $16.90 per hour. The worker's pay is $18.50 per hour. Since $18.50 is greater than both the Los Angeles rate ($18.42) and the California state rate ($16.90), the pay meets the minimum wage requirements.",
+  "required_rate": "18.42",
+  "verdict": "pass"
+ },
+ "seconds": 1.2
+}

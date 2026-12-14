@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c2a82fa01d9475b9",
+ "answer": {
+  "reasoning": "The employee works in Texas, which follows the federal minimum wage of $7.25 per hour. The weekly salary is $300 for a 45‑hour work week, giving an hourly rate of $300 ÷ 45 = $6.67 per hour, which is below the $7.25 federal floor. No tip credit or youth/learner exemptions apply. Therefore the pay violates the minimum wage requirement.",
+  "required_rate": "$7.25 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 0.92
+}

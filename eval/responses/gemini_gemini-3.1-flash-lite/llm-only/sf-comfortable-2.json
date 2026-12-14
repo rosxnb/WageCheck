@@ -1,0 +1,9 @@
+{
+ "fingerprint": "a0a5fbf9f3f957ab",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. As of July 1, 2024, the San Francisco minimum wage is $18.67 per hour. While the rate is adjusted annually on July 1 based on the Consumer Price Index, the current rate of $18.67 is significantly lower than the offered $22.00 per hour. Even with potential future increases, the offered rate is well above the current mandate, and it is highly unlikely that the San Francisco minimum wage will exceed $22.00 by November 2026.",
+  "required_rate": "18.67",
+  "verdict": "pass"
+ },
+ "seconds": 2.09
+}

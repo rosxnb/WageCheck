@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b7647c3e2977dfc4",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, as a non-exempt restaurant employee. As of November 2026, the San Francisco minimum wage is significantly higher than the federal minimum wage. While the San Francisco minimum wage is adjusted annually based on the Consumer Price Index, it is projected to be well above $17.00 per hour by November 2026 (the 2024 rate is $18.07). Furthermore, California law does not allow tips to be credited toward the minimum wage. Since the base pay of $17.00 is below the current and projected San Francisco minimum wage, this constitutes a violation.",
+  "required_rate": "San Francisco minimum wage (projected to exceed $18.07)",
+  "verdict": "violation"
+ },
+ "seconds": 1.81
+}

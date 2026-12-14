@@ -1,0 +1,55 @@
+{
+ "fingerprint": "1b565d2ae1f1789b",
+ "answer": {
+  "work_date": {
+   "value": "2027-01-11",
+   "quote": "11 January 2027"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "California"
+  },
+  "city": {
+   "value": "San Jose",
+   "quote": "San Jose"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "You'd be at our San Jose, California place the whole time."
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "8",
+   "quote": "8 hours a day"
+  },
+  "hours_unit": {
+   "value": "day",
+   "quote": "day"
+  },
+  "days_per_week": {
+   "value": "5",
+   "quote": "5 days a week"
+  },
+  "pay_amount": {
+   "value": "18.60",
+   "quote": "$18.60"
+  },
+  "pay_unit": {
+   "value": "hour",
+   "quote": "hour"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 6.02
+}

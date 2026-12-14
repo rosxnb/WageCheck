@@ -1,0 +1,9 @@
+{
+ "fingerprint": "a7bca29b9d50c731",
+ "answer": {
+  "reasoning": "The worker is employed at a law office in Springfield. The document does not specify the state where Springfield is located. Without knowing the state, it is impossible to determine if the $12.00 hourly rate meets the applicable state minimum wage (if any) or the federal minimum wage of $7.25. Therefore, more information is needed.",
+  "required_rate": "needs_info",
+  "verdict": "needs_info"
+ },
+ "seconds": 6.3
+}

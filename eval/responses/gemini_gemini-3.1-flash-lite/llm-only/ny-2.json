@@ -1,0 +1,9 @@
+{
+ "fingerprint": "64edc6d47150dd72",
+ "answer": {
+  "reasoning": "The employee works in Albany, NY. As of 2026, the New York State minimum wage is $15.00 per hour. Since the employee's base pay is $15.00 per hour, it meets the state requirement. There are no higher local or industry-specific rates applicable to this role in Albany that exceed the state rate for 2026.",
+  "required_rate": "$15.00/hr",
+  "verdict": "pass"
+ },
+ "seconds": 3.41
+}

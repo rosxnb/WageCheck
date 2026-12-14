@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c272576cf4351ecf",
+ "answer": {
+  "reasoning": "The employee earns $42,000 per year for a 40‑hour work week, which equals $42,000 ÷ (52 weeks × 40 hours) ≈ $20.19 per hour. This hourly rate is well above the federal minimum wage of $7.25, the California minimum wage (which will be at least $15.00 in 2026), and the San Francisco city minimum wage (which will be above $16.00 in 2026). No industry‑specific minimum applies to a law office. Therefore the pay meets every applicable minimum wage.",
+  "required_rate": "$20.19 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.66
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "8c4c0b7b46cf6491",
+ "answer": {
+  "reasoning": "The worker is employed at a fast food restaurant (Copper Griddle) in San Francisco, California, starting November 16, 2026. The chain has 1,200 locations, which exceeds the 60-location threshold for the California fast food minimum wage. As of November 2026, the California fast food minimum wage is $20.00 per hour. Additionally, the San Francisco city minimum wage as of July 1, 2026, is $19.61 per hour. Under California law, the worker is entitled to the highest applicable rate, which is the $20.00 fast food rate. The offered pay of $19.75 is below this required rate.",
+  "required_rate": "$20.00",
+  "verdict": "violation"
+ },
+ "seconds": 4.34
+}

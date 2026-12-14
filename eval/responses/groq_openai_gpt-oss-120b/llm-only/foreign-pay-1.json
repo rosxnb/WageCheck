@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9473f5333cb38c08",
+ "answer": {
+  "reasoning": "The employee works in San Francisco, CA as a nonexempt worker, so federal, California state, and San Francisco city minimum wages all apply. The document lists pay in CAD (CAD 25.00/hr) but does not provide an exchange rate to convert to USD, which is required to compare to the applicable minimum wages. Additionally, the exact minimum wage rates for San Francisco and California on the work date (11/16/2026) are not provided in the document and are not known with certainty. Because these missing facts prevent a definitive determination, the appropriate response is needs_info.",
+  "required_rate": null,
+  "verdict": "needs_info"
+ },
+ "seconds": 1.73
+}

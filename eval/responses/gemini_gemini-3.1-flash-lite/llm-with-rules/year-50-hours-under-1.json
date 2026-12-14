@@ -1,0 +1,9 @@
+{
+ "fingerprint": "fcfca430465b4a9f",
+ "answer": {
+  "reasoning": "Mei Tanaka is a nonexempt employee in San Francisco. Her annual salary of $40,000 for 50 hours per week must be evaluated against the minimum wage. In California, a nonexempt salary only covers non-overtime hours (up to 40 per week). Therefore, the $40,000 must be divided by 52 weeks and then by 40 hours to determine the hourly rate for non-overtime work. $40,000 / 52 = $769.23 per week. $769.23 / 40 hours = $19.23 per hour. The San Francisco minimum wage effective 2026-07-01 is $19.61 per hour. Since $19.23 is less than $19.61, the pay is a violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 2.05
+}

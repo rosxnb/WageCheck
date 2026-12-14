@@ -1,0 +1,9 @@
+{
+ "fingerprint": "190eb65bf5d67210",
+ "answer": {
+  "reasoning": "The worker is employed in California starting November 16, 2026. As of January 1, 2026, the California state minimum wage is $16.50 per hour for all employers regardless of size. The offered pay of $16.00 per hour is below the state-mandated minimum wage.",
+  "required_rate": "$16.50",
+  "verdict": "violation"
+ },
+ "seconds": 5.29
+}

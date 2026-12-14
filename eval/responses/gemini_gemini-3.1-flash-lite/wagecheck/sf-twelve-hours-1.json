@@ -1,0 +1,58 @@
+{
+ "fingerprint": "e47610ef858de37b",
+ "answer": {
+  "work_date": {
+   "value": "2026-11-16",
+   "quote": "16 November 2026"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "California"
+  },
+  "city": {
+   "value": "San Francisco",
+   "quote": "San Francisco"
+  },
+  "works_only_in_city": {
+   "value": "no",
+   "quote": "12 hours will be worked in San Francisco, California, and the rest at our sites in other California towns"
+  },
+  "hours_in_city": {
+   "value": "12",
+   "quote": "12 hours"
+  },
+  "hours": {
+   "value": "8",
+   "quote": "8 hours a day"
+  },
+  "hours_unit": {
+   "value": "day",
+   "quote": "8 hours a day"
+  },
+  "days_per_week": {
+   "value": "5",
+   "quote": "5 days a week"
+  },
+  "pay_amount": {
+   "value": "18.00",
+   "quote": "$18.00"
+  },
+  "pay_unit": {
+   "value": "hour",
+   "quote": "an hour"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 5.34
+}

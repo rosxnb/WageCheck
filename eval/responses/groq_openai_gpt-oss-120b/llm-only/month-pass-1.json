@@ -1,0 +1,9 @@
+{
+ "fingerprint": "6d25a829bac675b8",
+ "answer": {
+  "reasoning": "The employee earns $3,420 per month for a 40‑hour work week. This equals about $3,420 ÷ (40 hrs × 52 weeks ÷ 12 months) ≈ $19.73 per hour. On 11/16/2026 the applicable minimum wages are: Federal $7.25/hr, California state $16.50‑$17.00/hr (depending on employer size), and San Francisco city $18.49/hr. $19.73/hr exceeds all of these rates, and there is no industry‑specific minimum that is higher. Therefore the pay meets every applicable minimum wage.",
+  "required_rate": "$19.73 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 2.74
+}

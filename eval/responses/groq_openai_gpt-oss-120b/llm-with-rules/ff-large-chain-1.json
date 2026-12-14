@@ -1,0 +1,9 @@
+{
+ "fingerprint": "8c4c0b7b46cf6491",
+ "answer": {
+  "reasoning": "The work starts on 16 November 2026 in San Francisco, CA. Federal minimum is $7.25. California state minimum is $16.90 (effective 2026‑01‑01). San Francisco city minimum is $19.61 (effective 2026‑07‑01). Because the employer is a counter‑service burger restaurant in a chain with 1,200 locations, the California fast‑food minimum wage of $20.00 (effective 2024‑04‑01) applies and is not exempt. The highest applicable rate is $20.00 per hour. The offered pay of $19.75/hr is below this, so it violates the minimum‑wage law.",
+  "required_rate": "$20.00",
+  "verdict": "violation"
+ },
+ "seconds": 2.18
+}

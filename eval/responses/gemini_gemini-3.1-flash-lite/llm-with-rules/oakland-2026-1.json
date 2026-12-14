@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9a74b7fc0487dac9",
+ "answer": {
+  "reasoning": "The worker is employed in Oakland, California, starting November 16, 2026. The applicable minimum wage for Oakland in 2026 is $17.34 per hour. The offered pay is $17.34 per hour. Since the offered pay meets the Oakland city minimum wage, which is higher than the California state minimum wage ($16.90 for 2026) and the federal minimum wage ($7.25), the pay meets the requirement.",
+  "required_rate": "17.34",
+  "verdict": "pass"
+ },
+ "seconds": 2.18
+}

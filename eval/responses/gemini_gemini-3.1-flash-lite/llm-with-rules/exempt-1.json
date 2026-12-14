@@ -1,0 +1,9 @@
+{
+ "fingerprint": "ed5bdd7238654a08",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, at a salary of $95,000 per year for a 40-hour work week. The annual salary of $95,000 divided by 2,080 hours (52 weeks * 40 hours) results in an hourly rate of approximately $45.67. The applicable minimum wage in San Francisco as of November 2026 is $19.61 per hour. The employer claims the position is exempt. Whether a worker is exempt depends on their specific job duties under federal and state law, which is not provided in the document. Therefore, the status of the exemption must be escalated.",
+  "required_rate": "19.61",
+  "verdict": "escalate"
+ },
+ "seconds": 4.06
+}

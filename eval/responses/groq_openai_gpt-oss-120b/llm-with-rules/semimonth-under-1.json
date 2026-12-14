@@ -1,0 +1,9 @@
+{
+ "fingerprint": "f00691d148c27c51",
+ "answer": {
+  "reasoning": "The employee works 40 hours per week (8 h × 5 d). Salary is $1,690 twice a month → $3,380/month. Weekly pay = $3,380 × 12 / 52 = $780. Hourly rate = $780 / 40 = $19.50. On 16 Nov 2026 the applicable minimum wages are: Federal $7.25, California state $16.90 (effective 2026‑01‑01), San Francisco $19.61 (effective 2026‑07‑01). The highest applicable rate is $19.61 per hour. The employee’s $19.50/hr is below this, so the pay violates the minimum wage law.",
+  "required_rate": "$19.61 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 1.76
+}

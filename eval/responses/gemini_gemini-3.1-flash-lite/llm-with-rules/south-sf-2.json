@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9942cbea1d89ffc4",
+ "answer": {
+  "reasoning": "The worker is employed in South San Francisco, California, starting November 16, 2026. The applicable state minimum wage for California in 2026 is $16.90 per hour. South San Francisco is not listed as having a specific city minimum wage in the provided data, so the state rate applies. The offered pay is $19.75 per hour, which exceeds the state minimum wage of $16.90.",
+  "required_rate": "16.90",
+  "verdict": "pass"
+ },
+ "seconds": 3.46
+}

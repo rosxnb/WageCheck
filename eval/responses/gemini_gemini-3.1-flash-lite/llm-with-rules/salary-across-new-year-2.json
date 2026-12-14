@@ -1,0 +1,9 @@
+{
+ "fingerprint": "489f6ed94f47869c",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Diego, California, working 40 hours per week for a salary of $720 per week. This equates to an hourly rate of $18.00 ($720 / 40 hours). As of December 30, 2026, the applicable minimum wage in San Diego is $17.75 per hour (effective January 1, 2026, through December 31, 2026). Since $18.00 is greater than the San Diego minimum wage of $17.75 and the California state minimum wage of $16.90 (effective January 1, 2026), the pay meets the requirements.",
+  "required_rate": "17.75",
+  "verdict": "pass"
+ },
+ "seconds": 2.78
+}

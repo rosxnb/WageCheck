@@ -1,0 +1,9 @@
+{
+ "fingerprint": "5f5f93d411202a15",
+ "answer": {
+  "reasoning": "The worker is classified as 'exempt' in the offer letter. Under the Fair Labor Standards Act (FLSA) and California law, exempt status depends on specific duties and salary thresholds. Because the determination of whether a worker is truly exempt requires a legal analysis of their job duties (which are not provided), this case must be escalated to determine if the exemption is valid and if the salary meets the applicable threshold for that specific exemption.",
+  "required_rate": "escalate",
+  "verdict": "escalate"
+ },
+ "seconds": 1.5
+}

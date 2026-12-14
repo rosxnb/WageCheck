@@ -1,0 +1,9 @@
+{
+ "fingerprint": "32b17e4fdd8bf71d",
+ "answer": {
+  "reasoning": "The worker is employed in San Jose, California, starting January 11, 2027. As of January 1, 2027, the San Jose minimum wage is $18.55 per hour. The offered pay is $18.60 per hour, which meets the city's minimum wage requirement. Federal and California state minimum wages are lower than the San Jose rate.",
+  "required_rate": "$18.55",
+  "verdict": "pass"
+ },
+ "seconds": 1.52
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b03a381faa5a427c",
+ "answer": {
+  "reasoning": "Luis Ortega works as an assistant at a community clinic in Fresno, California. As of his start date of 11/16/2026, the applicable California state minimum wage is $16.90. The California health care minimum wage for 'community and rural clinics' is $22.00 as of 07/01/2026. Since the worker is employed at a community clinic, the industry-specific rate of $22.00 applies. His base pay of $21.50/hr is below the required $22.00/hr.",
+  "required_rate": "$22.00",
+  "verdict": "violation"
+ },
+ "seconds": 5.19
+}

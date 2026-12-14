@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0634906ad1c447e5",
+ "answer": {
+  "reasoning": "The worker is employed by Mesa Health in San Diego, California, starting November 16, 2026. The pay is $21.00 per hour. California health care facility rates for 2026 depend on the specific type of facility (e.g., dialysis, community clinic, or other). The document does not specify the type of health care facility, which is necessary to determine the applicable California health care minimum wage. Additionally, San Diego's minimum wage for 2026 is $17.75. Since the document does not specify the facility type, it is impossible to determine if the $21.00 rate meets the specific California health care industry requirement.",
+  "required_rate": "needs_info",
+  "verdict": "needs_info"
+ },
+ "seconds": 2.99
+}

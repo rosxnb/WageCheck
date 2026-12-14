@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b2f08a1077213b72",
+ "answer": {
+  "reasoning": "The worker is employed at a counter-service restaurant in San Francisco, California, starting November 16, 2026. The California state minimum wage for 2026 is $16.90. The San Francisco city minimum wage for the period of July 1, 2026, to June 30, 2027, is $19.61. The worker is paid $19.75 per hour. Since $19.75 is greater than both the state rate ($16.90) and the city rate ($19.61), the pay meets the minimum wage requirements.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 3.33
+}

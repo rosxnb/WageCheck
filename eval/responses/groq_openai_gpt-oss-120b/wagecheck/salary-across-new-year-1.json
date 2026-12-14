@@ -1,0 +1,55 @@
+{
+ "fingerprint": "17fc042cf0a4f8f2",
+ "answer": {
+  "work_date": {
+   "value": "2026-12-30",
+   "quote": "start on 30 December 2026"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "San Diego, California"
+  },
+  "city": {
+   "value": "San Diego",
+   "quote": "San Diego, California"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "You'd be at our San Diego, California place the whole time."
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "8 hours a day",
+   "quote": "8 hours a day"
+  },
+  "hours_unit": {
+   "value": "day",
+   "quote": "8 hours a day"
+  },
+  "days_per_week": {
+   "value": "5 days a week",
+   "quote": "5 days a week"
+  },
+  "pay_amount": {
+   "value": "$720",
+   "quote": "Pay is $720 a week"
+  },
+  "pay_unit": {
+   "value": "week",
+   "quote": "Pay is $720 a week"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt position"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "Halden & Pike, a law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 3.15
+}

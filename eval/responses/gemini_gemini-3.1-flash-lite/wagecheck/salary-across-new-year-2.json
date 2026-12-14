@@ -1,0 +1,52 @@
+{
+ "fingerprint": "a31aba768d6d43dd",
+ "answer": {
+  "work_date": {
+   "value": "2026-12-30",
+   "quote": "starting December 30, 2026"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "California"
+  },
+  "city": {
+   "value": "San Diego",
+   "quote": "San Diego"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "All of your work will be done at our San Diego, California location."
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "40",
+   "quote": "40 hours"
+  },
+  "hours_unit": {
+   "value": "week",
+   "quote": "per week"
+  },
+  "days_per_week": null,
+  "pay_amount": {
+   "value": "720",
+   "quote": "$720"
+  },
+  "pay_unit": {
+   "value": "week",
+   "quote": "per week"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 1.5
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "27074fb84b079bc3",
+ "answer": {
+  "reasoning": "The worker is employed under an H-2A visa at a farm in Fresno, California, starting January 11, 2027. H-2A workers must be paid the highest of the Adverse Effect Wage Rate (AEWR), the prevailing wage, the applicable collective bargaining wage, or the federal/state minimum wage. As of 2027, the AEWR for California is typically higher than the state minimum wage, and the specific AEWR for 2027 is not yet established or provided in the document. Additionally, H-2A regulations involve complex requirements regarding housing, transportation, and deductions that may affect the effective hourly rate. Given the specific regulatory requirements for H-2A workers and the lack of the 2027 AEWR, this requires escalation.",
+  "required_rate": "Unknown 2027 H-2A AEWR",
+  "verdict": "escalate"
+ },
+ "seconds": 5.61
+}

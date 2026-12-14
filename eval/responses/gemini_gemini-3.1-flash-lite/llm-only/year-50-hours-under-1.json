@@ -1,0 +1,9 @@
+{
+ "fingerprint": "667e3ab6720236f7",
+ "answer": {
+  "reasoning": "Mei Tanaka is a nonexempt employee in San Francisco, CA, working 50 hours per week for an annual salary of $40,000. This equates to approximately $15.38 per hour ($40,000 / 2,600 hours per year). As of 2026, the San Francisco minimum wage is significantly higher than the federal minimum wage. Furthermore, under the FLSA, nonexempt employees must be paid overtime for hours worked over 40 in a workweek. At 50 hours per week, the employee is entitled to 10 hours of overtime pay at 1.5 times the regular rate. The current base pay does not account for overtime and falls below the San Francisco minimum wage requirement for 2026.",
+  "required_rate": "San Francisco Minimum Wage (2026)",
+  "verdict": "violation"
+ },
+ "seconds": 4.74
+}

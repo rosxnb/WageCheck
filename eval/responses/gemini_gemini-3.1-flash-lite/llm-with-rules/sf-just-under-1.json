@@ -1,0 +1,9 @@
+{
+ "fingerprint": "2aa8cb54fa8cb024",
+ "answer": {
+  "reasoning": "Mei Tanaka works in San Francisco, California. As of 11/16/2026, the applicable San Francisco minimum wage is $19.61 per hour (effective 07/01/2026). The California state minimum wage for 2026 is $16.90 per hour. The worker's base pay is $19.50 per hour. Since $19.50 is less than the San Francisco minimum wage of $19.61, the pay is a violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 2.8
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "79ac06fea473e9fb",
+ "answer": {
+  "reasoning": "The job is in Dallas, Texas, which follows the federal minimum wage of $7.25 per hour. Texas has no separate state or city minimum. The employee is non‑exempt and receives tips, so the federal tip credit could apply, allowing a cash wage as low as $2.13 per hour provided the employee’s tips bring total earnings to at least $7.25 per hour and the employee regularly receives more than $30 in tips per month. The document does not state how much tip income the worker will receive, so we cannot determine whether the tip credit is permissible. Because the required tip amount is missing, we cannot conclude whether the $2.13 hourly rate complies with the minimum wage.",
+  "required_rate": "$7.25 (federal)",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.38
+}

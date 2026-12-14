@@ -1,0 +1,9 @@
+{
+ "fingerprint": "4b5d0b2e1b4babe5",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Francisco, California, starting November 16, 2026. For a non-exempt employee in California, a salary must be divided by no more than 40 hours per week to determine the hourly rate. $45,000 divided by 52 weeks is approximately $865.38 per week. $865.38 divided by 40 hours is $21.63 per hour. The San Francisco minimum wage effective July 1, 2026, is $19.61 per hour. Since $21.63 is greater than $19.61, the pay meets the minimum wage requirement.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 3.02
+}

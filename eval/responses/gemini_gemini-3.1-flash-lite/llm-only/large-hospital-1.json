@@ -1,0 +1,9 @@
+{
+ "fingerprint": "f5a213010b561b98",
+ "answer": {
+  "reasoning": "The employee works in Los Angeles, CA. As of 2026, the Los Angeles city minimum wage for large employers (26+ employees) is $17.28 per hour, and the California state minimum wage is $16.50 per hour. The employee's base pay is $26.00 per hour, which exceeds both the city and state minimum wage requirements.",
+  "required_rate": "$17.28/hr",
+  "verdict": "pass"
+ },
+ "seconds": 1.29
+}

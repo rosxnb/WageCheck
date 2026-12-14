@@ -1,0 +1,9 @@
+{
+ "fingerprint": "cc54897f2d1c6141",
+ "answer": {
+  "reasoning": "The employee works 40 hours per week (8 hours × 5 days) for a weekly salary of $720, which equals an hourly rate of $18.00. On the start date (30 Dec 2026) the applicable minimum wages are: • Federal: $7.25/hr – satisfied. • California state: $17.00/hr for employers with 26+ employees or $16.50/hr for smaller firms. Either way $18.00 > required. • San Diego city: $16.50/hr for large employers or $15.50/hr for small employers as of July 2026. Again $18.00 > required. • No industry‑specific higher minimum applies to law offices. Since $18.00/hr exceeds the highest possible applicable minimum wage, the pay complies with all minimum‑wage laws.",
+  "required_rate": "$17.00 per hour (state large‑employer rate)",
+  "verdict": "pass"
+ },
+ "seconds": 2.74
+}

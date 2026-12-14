@@ -1,0 +1,9 @@
+{
+ "fingerprint": "8d5231f4e5f18dc5",
+ "answer": {
+  "reasoning": "The worker is employed at a counter-service burger restaurant in a chain with 340 locations nationwide, which qualifies as a fast food establishment under California law (more than 60 locations). The applicable California fast food minimum wage as of November 16, 2026, is $20.00 per hour. The offered pay is $18.00 per hour, which is below the required $20.00 per hour rate.",
+  "required_rate": "$20.00",
+  "verdict": "violation"
+ },
+ "seconds": 7.38
+}

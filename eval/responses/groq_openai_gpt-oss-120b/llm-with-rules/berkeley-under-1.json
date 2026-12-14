@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0ced2ad79f24208f",
+ "answer": {
+  "reasoning": "The work date is 11/16/2026, so California state minimum wage is $16.90/hr (effective 2026-01-01). Berkeley’s city minimum wage applies because the employee works on‑site in Berkeley and meets the two‑hour weekly test. Berkeley’s rate is $19.61/hr effective 2026-07-01. The employee’s base pay is $19.25/hr, which is below the applicable Berkeley minimum. No lower lawful rate (e.g., youth or learner) applies. Therefore the wage violates the minimum‑wage law.",
+  "required_rate": "$19.61/hr",
+  "verdict": "violation"
+ },
+ "seconds": 1.41
+}

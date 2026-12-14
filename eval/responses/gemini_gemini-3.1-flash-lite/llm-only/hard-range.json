@@ -1,0 +1,9 @@
+{
+ "fingerprint": "93f8d08c64b3e1f6",
+ "answer": {
+  "reasoning": "The job is located in San Francisco, CA, with a start date of November 16, 2026. As of July 1, 2026, the San Francisco minimum wage is $19.70 per hour. The job posting offers a range starting at $19.00 per hour. Since the minimum of the offered range ($19.00) is below the San Francisco minimum wage ($19.70), the offer constitutes a violation.",
+  "required_rate": "$19.70 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 2.84
+}

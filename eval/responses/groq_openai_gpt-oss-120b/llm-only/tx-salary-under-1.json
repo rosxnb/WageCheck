@@ -1,0 +1,9 @@
+{
+ "fingerprint": "3323ce8219760b99",
+ "answer": {
+  "reasoning": "The employee works 45 hours per week for a weekly salary of $300, which equals an hourly rate of $300/45 = $6.67 per hour. The applicable minimum wages on the work date (11/16/2026) are: federal minimum wage $7.25/hr, Texas state minimum wage $7.25/hr (mirrors federal), and El Paso has no higher local minimum. No industry-specific higher rate applies to a law office. Since $6.67 is below the required $7.25 per hour, the pay violates minimum wage laws.",
+  "required_rate": "$7.25 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 2.05
+}

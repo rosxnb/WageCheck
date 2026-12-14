@@ -1,0 +1,9 @@
+{
+ "fingerprint": "4576ce02841f64f2",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, as a non-exempt support associate. As of November 16, 2026, the San Francisco minimum wage is $18.67 per hour (adjusted annually for inflation). The offered pay of $20.00 per hour exceeds the San Francisco city minimum wage, which is higher than both the California state and federal minimum wage rates.",
+  "required_rate": "$18.67 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.76
+}

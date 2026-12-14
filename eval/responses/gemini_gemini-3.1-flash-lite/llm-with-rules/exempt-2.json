@@ -1,0 +1,9 @@
+{
+ "fingerprint": "44f60dd6d5fa9d01",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The San Francisco minimum wage effective July 1, 2026, is $19.61 per hour. The worker's annual salary of $95,000 for a 40-hour work week equates to approximately $45.67 per hour ($95,000 / 52 weeks / 40 hours). While this exceeds the San Francisco minimum wage, the employer has classified the position as 'exempt'. Whether a position is truly exempt from minimum wage and overtime requirements depends on a complex analysis of job duties and legal standards that cannot be determined from the document provided. Therefore, the status of the exemption must be escalated.",
+  "required_rate": "19.61",
+  "verdict": "escalate"
+ },
+ "seconds": 4.88
+}

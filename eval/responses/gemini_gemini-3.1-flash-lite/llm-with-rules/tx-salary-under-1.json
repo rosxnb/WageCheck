@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c2a82fa01d9475b9",
+ "answer": {
+  "reasoning": "Mei Tanaka works in El Paso, Texas. Texas has no state minimum wage and adopts the federal minimum wage of $7.25 per hour. The worker is paid a $300 weekly salary for 45 hours of work. Under the FLSA, a nonexempt employee must be paid at least the minimum wage for all hours worked. $300 divided by 45 hours equals approximately $6.67 per hour. This is below the federal minimum wage of $7.25 per hour.",
+  "required_rate": "$7.25",
+  "verdict": "violation"
+ },
+ "seconds": 2.34
+}

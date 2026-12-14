@@ -1,0 +1,9 @@
+{
+ "fingerprint": "a828b6e26c728e09",
+ "answer": {
+  "reasoning": "The worker is paid $1,750 twice a month, totaling $3,500 per month. Based on a 40-hour work week (173.33 hours per month), the hourly rate is approximately $20.19. As of November 16, 2026, the San Francisco minimum wage is $18.67 per hour (adjusted annually for inflation). Since $20.19 is greater than $18.67, the pay meets the minimum wage requirement.",
+  "required_rate": "$18.67 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 9.11
+}

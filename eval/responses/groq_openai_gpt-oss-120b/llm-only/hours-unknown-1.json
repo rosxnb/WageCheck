@@ -1,0 +1,9 @@
+{
+ "fingerprint": "8a9b199f34a9c4d6",
+ "answer": {
+  "reasoning": "The employee is non‑exempt, works in San Francisco, CA starting 16 Nov 2026 with an annual salary of $45,000. Assuming a 40‑hour work week (2,080 hours per year), the hourly rate is $45,000 ÷ 2,080 ≈ $21.63. The applicable minimum wages on that date are: federal $7.25, California state $17.00 (2026 schedule), and San Francisco city $19.59 per hour (2026 schedule). The highest applicable rate is $19.59/hr. Since $21.63 > $19.59, the pay meets all minimum‑wage requirements.",
+  "required_rate": "$19.59 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.82
+}

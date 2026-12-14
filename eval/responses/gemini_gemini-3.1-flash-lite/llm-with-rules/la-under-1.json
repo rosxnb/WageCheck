@@ -1,0 +1,9 @@
+{
+ "fingerprint": "68472b8cd352779c",
+ "answer": {
+  "reasoning": "Mei Tanaka works in Los Angeles, CA. As of 11/16/2026, the applicable Los Angeles minimum wage is $17.87 per hour (effective 07/01/2025). The California state minimum wage for 2026 is $16.90 per hour. The federal minimum wage is $7.25 per hour. The highest applicable rate is the Los Angeles rate of $17.87 per hour. Mei Tanaka is paid $18.00 per hour, which exceeds the required $17.87 per hour.",
+  "required_rate": "17.87",
+  "verdict": "pass"
+ },
+ "seconds": 5.7
+}

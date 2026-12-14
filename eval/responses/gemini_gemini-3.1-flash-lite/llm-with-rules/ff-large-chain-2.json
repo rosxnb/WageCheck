@@ -1,0 +1,9 @@
+{
+ "fingerprint": "42461af8a30cad29",
+ "answer": {
+  "reasoning": "The worker is employed at a counter-service restaurant in a chain with 1,200 locations, which qualifies as a fast food establishment under California law. The applicable minimum wage is the higher of the California fast food rate ($20.00) or the San Francisco city rate ($19.61 as of July 2026). Since $20.00 is higher than $19.75, the offered pay is below the required minimum wage.",
+  "required_rate": "$20.00",
+  "verdict": "violation"
+ },
+ "seconds": 1.14
+}

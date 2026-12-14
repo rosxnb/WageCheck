@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d6a0e5eb7c619e16",
+ "answer": {
+  "reasoning": "Mei Tanaka works in San Jose, California. As of January 11, 2027, the applicable minimum wage for San Jose is $19.00 per hour. The employee's base pay is $18.60 per hour. Since $18.60 is less than the required $19.00, the pay is a violation of the local minimum wage.",
+  "required_rate": "$19.00",
+  "verdict": "violation"
+ },
+ "seconds": 2.37
+}

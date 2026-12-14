@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0762742145f82c69",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The salary is $40,500 per year. For a 40-hour work week (8 hours/day, 5 days/week), the weekly pay is $40,500 / 52 = $778.85. The hourly rate is $778.85 / 40 = $19.47. The applicable minimum wage in San Francisco as of July 1, 2026, is $19.61 per hour. Since $19.47 is less than $19.61, the pay is a violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 2.62
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "da0292b47992d9cc",
+ "answer": {
+  "reasoning": "The employee works in San Francisco, California. As of 11/16/2026, the San Francisco minimum wage is $19.18 per hour (effective 07/01/2025). The employee's pay is listed as 'CAD 25.00 per hour'. Assuming the currency is Canadian Dollars (CAD), the current exchange rate is not provided, and it is unclear if the employer is paying the equivalent of $25.00 USD or $25.00 CAD. If it is CAD, it may fall below the required $19.18 USD. Because the currency is ambiguous and the conversion rate is not provided, it is impossible to determine if the pay meets the local minimum wage.",
+  "required_rate": "19.18",
+  "verdict": "needs_info"
+ },
+ "seconds": 6.46
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "f2ccc20ed901466a",
+ "answer": {
+  "reasoning": "Luis Ortega works in San Francisco, CA. As of 11/16/2026, the San Francisco minimum wage is $19.61 per hour (effective 07/01/2026). The California state minimum wage for 2026 is $16.90 per hour. The federal minimum wage is $7.25 per hour. The highest applicable rate is the San Francisco rate of $19.61 per hour. Since Luis is paid exactly $19.61 per hour, his pay meets the minimum wage requirement.",
+  "required_rate": "$19.61",
+  "verdict": "pass"
+ },
+ "seconds": 1.88
+}

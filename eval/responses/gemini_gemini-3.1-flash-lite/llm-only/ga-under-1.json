@@ -1,0 +1,9 @@
+{
+ "fingerprint": "faca4840ea35f596",
+ "answer": {
+  "reasoning": "The employee works in Atlanta, Georgia. As of November 2026, Georgia's state minimum wage is $5.15 per hour, but the federal minimum wage under the Fair Labor Standards Act (FLSA) is $7.25 per hour. Since the federal rate is higher and applies to most employees, it serves as the applicable minimum wage. The employee's base pay of $6.00 per hour is below the federal minimum wage of $7.25 per hour.",
+  "required_rate": "$7.25/hr",
+  "verdict": "violation"
+ },
+ "seconds": 1.34
+}

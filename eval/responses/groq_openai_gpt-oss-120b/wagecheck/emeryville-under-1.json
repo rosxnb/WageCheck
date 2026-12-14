@@ -1,0 +1,55 @@
+{
+ "fingerprint": "8eb18c496ea4a557",
+ "answer": {
+  "work_date": {
+   "value": "2026-11-16",
+   "quote": "start on 16 November 2026"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "Emeryville, California"
+  },
+  "city": {
+   "value": "Emeryville",
+   "quote": "Emeryville, California"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "You'd be at our Emeryville, California place the whole time."
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "8 hours a day",
+   "quote": "It's 8 hours a day"
+  },
+  "hours_unit": {
+   "value": "day",
+   "quote": "It's 8 hours a day"
+  },
+  "days_per_week": {
+   "value": "5 days a week",
+   "quote": "5 days a week"
+  },
+  "pay_amount": {
+   "value": "$20.00 an hour",
+   "quote": "Pay is $20.00 an hour"
+  },
+  "pay_unit": {
+   "value": "hour",
+   "quote": "Pay is $20.00 an hour"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 3.12
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "57fbc111b9f7cc10",
+ "answer": {
+  "reasoning": "The worker is classified as an independent contractor. Under US labor law, minimum wage requirements generally apply to employees, not independent contractors. Because the worker's status as an independent contractor is explicitly stated in the offer letter, this case requires a legal determination regarding the validity of that classification (misclassification risk) before a minimum wage violation can be confirmed. Therefore, the case must be escalated.",
+  "required_rate": null,
+  "verdict": "escalate"
+ },
+ "seconds": 3.43
+}

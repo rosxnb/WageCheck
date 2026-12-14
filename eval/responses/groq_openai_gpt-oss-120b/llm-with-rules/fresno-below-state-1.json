@@ -1,0 +1,9 @@
+{
+ "fingerprint": "7dfb582a255cfbca",
+ "answer": {
+  "reasoning": "The job is in Fresno, California, which has no specific city minimum wage in the provided list. Therefore the applicable minimum wage is the higher of the federal and California state rates. On the work date (16 November 2026) the California state minimum wage is $16.90 per hour (effective from 2026-01-01). The offered pay is $16.50 per hour, which is below the state minimum. Hence the wage violates the applicable minimum wage law.",
+  "required_rate": "$16.90",
+  "verdict": "violation"
+ },
+ "seconds": 1.62
+}

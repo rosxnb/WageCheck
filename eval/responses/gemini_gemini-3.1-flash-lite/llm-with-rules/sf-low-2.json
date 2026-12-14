@@ -1,0 +1,9 @@
+{
+ "fingerprint": "2dbaee4fbe4286e4",
+ "answer": {
+  "reasoning": "Luis Ortega works in San Francisco, California. As of his start date of 11/16/2026, the applicable minimum wage for San Francisco is $19.18 per hour (effective 07/01/2025 through 06/30/2026). His base pay is $17.50 per hour, which is below the required city minimum wage.",
+  "required_rate": "$19.18",
+  "verdict": "violation"
+ },
+ "seconds": 2.11
+}

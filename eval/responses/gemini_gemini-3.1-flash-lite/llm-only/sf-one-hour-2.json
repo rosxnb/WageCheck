@@ -1,0 +1,9 @@
+{
+ "fingerprint": "76e572db13513be2",
+ "answer": {
+  "reasoning": "The employee works in San Francisco, CA, which has a city-specific minimum wage. As of 2026, the San Francisco minimum wage is $19.07 per hour (adjusted annually for inflation). The employee's base pay is $18.00 per hour. Since the employee performs work in San Francisco, they are entitled to the San Francisco minimum wage for those hours. Because $18.00 is less than $19.07, the pay is a violation.",
+  "required_rate": "$19.07/hr",
+  "verdict": "violation"
+ },
+ "seconds": 1.28
+}

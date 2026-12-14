@@ -1,0 +1,55 @@
+{
+ "fingerprint": "9b6df925f222676d",
+ "answer": {
+  "work_date": {
+   "value": "2026-11-16",
+   "quote": "16 November 2026"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "California"
+  },
+  "city": {
+   "value": "South San Francisco",
+   "quote": "South San Francisco"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "You'd be at our South San Francisco, California place the whole time."
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "8",
+   "quote": "8 hours a day"
+  },
+  "hours_unit": {
+   "value": "day",
+   "quote": "day"
+  },
+  "days_per_week": {
+   "value": "5",
+   "quote": "5 days a week"
+  },
+  "pay_amount": {
+   "value": "19.75",
+   "quote": "$19.75"
+  },
+  "pay_unit": {
+   "value": "hour",
+   "quote": "hour"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 3.7
+}

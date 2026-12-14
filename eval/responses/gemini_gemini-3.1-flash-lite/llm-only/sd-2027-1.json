@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1ac648f5ee7a17fe",
+ "answer": {
+  "reasoning": "The worker is employed in San Diego, California, starting January 11, 2027. As of January 1, 2025, the San Diego city minimum wage is $17.60 per hour. Since the worker's pay is $17.75 per hour, it meets the city's minimum wage requirement, which is higher than both the California state and federal minimum wage rates.",
+  "required_rate": "$17.60 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.73
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "15991a9a0e373ee6",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Francisco, California, working 50 hours per week for an annual salary of $52,000. In California, a non-exempt salary only covers non-overtime hours (up to 40 hours per week). Therefore, the $52,000 salary must be evaluated against the 40-hour work week. $52,000 divided by 52 weeks equals $1,000 per week. $1,000 divided by 40 hours equals $25.00 per hour. The San Francisco minimum wage effective July 1, 2026, is $19.61 per hour. Since $25.00 is greater than $19.61, the pay meets the minimum wage requirement for the base 40 hours. Overtime pay for the additional 10 hours per week is a separate legal requirement, but the base hourly rate meets the minimum wage threshold.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 1.8
+}

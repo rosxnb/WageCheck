@@ -1,0 +1,9 @@
+{
+ "fingerprint": "27074fb84b079bc3",
+ "answer": {
+  "reasoning": "The work is scheduled to start on 11 January 2027 in Fresno, California, for a non‑exempt H‑2A agricultural position. To determine compliance we must compare the offered $19.00 hourly rate to all applicable minimum wages on that future date: the federal minimum wage, California state minimum wage (which increases annually and may differ by employer size), Fresno city minimum wage (if any), and the H‑2A Adverse Effect Wage Rate (AEWR) for 2027. The document does not provide the 2027 rates for any of these jurisdictions, and those rates are not known with certainty at this time. Without those specific wage figures we cannot confirm whether $19.00 meets or falls below the applicable minimums. Therefore, additional information about the 2027 minimum wage rates is required.",
+  "required_rate": null,
+  "verdict": "needs_info"
+ },
+ "seconds": 2.13
+}

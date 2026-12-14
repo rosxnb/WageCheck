@@ -1,0 +1,9 @@
+{
+ "fingerprint": "5176f124f026ffee",
+ "answer": {
+  "reasoning": "Luis Ortega works in San Francisco, CA, and is classified as nonexempt. His annual salary of $52,000 for 50 hours per week results in an hourly rate of $20.00 ($52,000 / 52 weeks / 50 hours). As of 2026, the San Francisco minimum wage is $18.67 per hour (adjusted annually for inflation). Since $20.00 is greater than $18.67, the base pay meets the minimum wage requirement. However, because he is nonexempt and works 50 hours per week, he is entitled to overtime pay at 1.5 times his regular rate for hours over 40. His regular rate is $20.00/hour. Total weekly pay should be (40 * $20.00) + (10 * $30.00) = $1,100. His current weekly pay is $1,000 ($52,000 / 52). Because the base salary does not account for the required overtime premium for the 10 hours of overtime worked weekly, the compensation structure results in a violation of wage laws.",
+  "required_rate": "$18.67 per hour plus overtime premium",
+  "verdict": "violation"
+ },
+ "seconds": 2.5
+}

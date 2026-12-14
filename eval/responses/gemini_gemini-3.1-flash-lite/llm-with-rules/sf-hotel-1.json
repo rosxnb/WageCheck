@@ -1,0 +1,9 @@
+{
+ "fingerprint": "64051cc6d1e969e3",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage for San Francisco on that date is $19.61 per hour (effective July 1, 2026). The California state minimum wage for 2026 is $16.90 per hour. The worker's pay of $20.00 per hour exceeds both the state and city minimum wage requirements. As a non-exempt employee, the hourly rate is sufficient.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 3.71
+}

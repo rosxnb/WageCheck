@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b3433c05c7846f15",
+ "answer": {
+  "reasoning": "The employee works in Oakland, CA. As of 2027, Oakland's minimum wage is adjusted annually based on the Consumer Price Index. While the exact 2027 rate is not explicitly provided in the prompt's knowledge base, Oakland's minimum wage has consistently been significantly higher than $17.45/hr (e.g., it was $16.50 in 2024 and increases annually). Given the trend, $17.45/hr is highly likely to be below the 2027 Oakland minimum wage. However, because the specific 2027 rate is not provided in the document or known with absolute certainty for that future date, 'needs_info' is the most appropriate classification to confirm the specific legal requirement for that year.",
+  "required_rate": "needs_info",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.3
+}

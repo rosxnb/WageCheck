@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c751d5a693bf25b4",
+ "answer": {
+  "reasoning": "The worker is employed at a community clinic in California. As of November 16, 2026, the California state minimum wage is $16.90. The specific rate for California health care workers in community and rural clinics is $22.00 per hour starting July 1, 2026. The worker's pay of $21.50 per hour is below the applicable $22.00 rate for this facility type.",
+  "required_rate": "$22.00",
+  "verdict": "violation"
+ },
+ "seconds": 1.55
+}

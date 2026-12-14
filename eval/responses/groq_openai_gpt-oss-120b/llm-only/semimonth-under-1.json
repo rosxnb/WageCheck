@@ -1,0 +1,9 @@
+{
+ "fingerprint": "a3a5bf7bb4fe2bf1",
+ "answer": {
+  "reasoning": "The employee works 40 hours per week (8 h × 5 days). Over a month this is about 173.33 hours (40 h × 52 weeks ÷ 12 months). The pay is $1,690 twice a month, i.e., $3,380 per month. Hourly rate = $3,380 ÷ 173.33 ≈ $19.50. Federal minimum ($7.25) and California state minimum (≈$17.00 in 2026) are lower, but San Francisco’s city minimum wage in 2026 is about $20.35 per hour. The calculated hourly wage ($19.50) is below the applicable city minimum, so the pay violates the minimum‑wage law.",
+  "required_rate": "$20.35 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 2.24
+}

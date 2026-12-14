@@ -1,0 +1,9 @@
+{
+ "fingerprint": "459564f2c949f131",
+ "answer": {
+  "reasoning": "The employee works in Los Angeles, CA. As of 2026, the Los Angeles city minimum wage for employers with 26 or more employees is $17.28/hr, and for employers with 25 or fewer employees, it is $17.28/hr (adjusted annually for inflation). The document does not specify the size of the employer (Halden & Pike), but even at the highest applicable city rate, the $18.00/hr pay exceeds the requirement.",
+  "required_rate": "$17.28/hr",
+  "verdict": "pass"
+ },
+ "seconds": 3.29
+}

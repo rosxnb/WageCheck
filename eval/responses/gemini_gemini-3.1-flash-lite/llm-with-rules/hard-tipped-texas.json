@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9c4da7ca37b297ed",
+ "answer": {
+  "reasoning": "The worker is employed in Houston, Texas. Texas does not have a state minimum wage and adopts the federal minimum wage of $7.25 per hour. The employer is paying $8.00 per hour, which exceeds the federal minimum wage. Tips are allowed to count toward the federal minimum wage, but even without considering tips, the base hourly rate of $8.00 satisfies the federal requirement.",
+  "required_rate": "7.25",
+  "verdict": "pass"
+ },
+ "seconds": 6.85
+}

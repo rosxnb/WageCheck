@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9e7fca54c1892b20",
+ "answer": {
+  "reasoning": "The worker is employed at a fast food restaurant in a chain with more than 60 locations (340), making them subject to the California fast food minimum wage of $20.00. Additionally, the worker is employed in San Francisco, which has a minimum wage of $19.61 as of July 1, 2026. The worker's pay of $20.50 per hour exceeds both the California fast food rate and the San Francisco city rate.",
+  "required_rate": "20.00",
+  "verdict": "pass"
+ },
+ "seconds": 1.26
+}

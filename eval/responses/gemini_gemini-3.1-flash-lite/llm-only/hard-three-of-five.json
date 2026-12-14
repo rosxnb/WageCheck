@@ -1,0 +1,9 @@
+{
+ "fingerprint": "ef13f76897b6d713",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco and Daly City, California. As of November 16, 2026, the San Francisco minimum wage is $18.67 per hour (based on the annual inflation adjustment schedule). The worker's pay of $18.25 per hour is below the San Francisco rate. Since the worker performs work in San Francisco, the employer must pay at least the San Francisco rate for those hours.",
+  "required_rate": "$18.67",
+  "verdict": "violation"
+ },
+ "seconds": 1.15
+}

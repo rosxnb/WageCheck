@@ -1,0 +1,58 @@
+{
+ "fingerprint": "7cfef933fa117ce5",
+ "answer": {
+  "work_date": {
+   "value": "2027-01-11",
+   "quote": "11 January 2027"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "California"
+  },
+  "city": {
+   "value": "Fresno",
+   "quote": "Fresno"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "You'd be at our Fresno, California place the whole time."
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "8",
+   "quote": "8 hours a day"
+  },
+  "hours_unit": {
+   "value": "day",
+   "quote": "day"
+  },
+  "days_per_week": {
+   "value": "5",
+   "quote": "5 days a week"
+  },
+  "pay_amount": {
+   "value": "19.00",
+   "quote": "$19.00"
+  },
+  "pay_unit": {
+   "value": "hour",
+   "quote": "hour"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "agriculture",
+   "quote": "vegetable farm"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": {
+   "value": "yes",
+   "quote": "This job is under our approved H-2A job order."
+  }
+ },
+ "seconds": 1.62
+}

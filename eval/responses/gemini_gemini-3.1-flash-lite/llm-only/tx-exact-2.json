@@ -1,0 +1,9 @@
+{
+ "fingerprint": "bfecff0a48ffdcc0",
+ "answer": {
+  "reasoning": "The employee works in Houston, Texas. Texas follows the federal minimum wage of $7.25 per hour. Houston does not have a local minimum wage ordinance that exceeds the federal rate. As of November 16, 2026, the federal minimum wage remains $7.25 per hour. Since the employee's base pay is $7.25 per hour, it meets the applicable minimum wage requirement.",
+  "required_rate": "$7.25/hr",
+  "verdict": "pass"
+ },
+ "seconds": 1.16
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "821b4a0dfa761b8e",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, as a non-exempt reception assistant. As of November 16, 2026, the San Francisco minimum wage is significantly higher than the federal minimum wage. While the exact 2026 rate for San Francisco is subject to annual inflation adjustments based on the Consumer Price Index, the rate has been well above $18.00 per hour for several years. The offered pay of $17.00 per hour is below the current and projected San Francisco minimum wage.",
+  "required_rate": "San Francisco Minimum Wage (exceeds $17.00/hr)",
+  "verdict": "violation"
+ },
+ "seconds": 3.84
+}

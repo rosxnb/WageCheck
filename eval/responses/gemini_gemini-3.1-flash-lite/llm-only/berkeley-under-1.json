@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1225d84b21c7e4ca",
+ "answer": {
+  "reasoning": "The employee works in Berkeley, CA. As of 2026, Berkeley's minimum wage is adjusted annually based on the Consumer Price Index. While the 2026 rate is not explicitly provided in the prompt, Berkeley's minimum wage has been significantly higher than $19.25/hr for several years (e.g., it was $18.67/hr in 2024). Given the upward trend, it is highly probable that the 2026 rate exceeds $19.25/hr. However, without the specific 2026 official rate for Berkeley, I cannot definitively confirm a violation, though it is likely.",
+  "required_rate": "Berkeley, CA 2026 minimum wage",
+  "verdict": "needs_info"
+ },
+ "seconds": 3.09
+}

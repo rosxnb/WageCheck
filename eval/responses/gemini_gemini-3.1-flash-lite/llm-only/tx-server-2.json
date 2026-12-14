@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c324062e3d654c83",
+ "answer": {
+  "reasoning": "The worker is employed as a tipped employee in Dallas, Texas. Under the Fair Labor Standards Act (FLSA), the federal minimum cash wage for tipped employees is $2.13 per hour, provided the employer claims a tip credit and the total pay (cash wage plus tips) meets the federal minimum wage of $7.25 per hour. Texas law follows the federal minimum wage of $7.25 per hour. Dallas does not have a local minimum wage ordinance that supersedes state or federal law. While the cash wage of $2.13 meets the federal requirement for tipped employees, the document does not state whether the employer will ensure the worker's total hourly earnings (including tips) reach the $7.25 per hour threshold, nor does it confirm if the employer is properly applying the tip credit. Therefore, it is unclear if the total compensation will meet the legal requirement.",
+  "required_rate": "$7.25 per hour (total compensation)",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.55
+}

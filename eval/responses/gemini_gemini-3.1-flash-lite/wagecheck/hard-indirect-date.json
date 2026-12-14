@@ -1,0 +1,55 @@
+{
+ "fingerprint": "03ab5b9953853e6a",
+ "answer": {
+  "work_date": {
+   "value": "2026-07-06",
+   "quote": "Monday after the Independence Day weekend"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "California"
+  },
+  "city": {
+   "value": "San Francisco",
+   "quote": "San Francisco"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "working only at our San Francisco, California office"
+  },
+  "hours_in_city": {
+   "value": "40",
+   "quote": "40 hours per week"
+  },
+  "hours": {
+   "value": "40",
+   "quote": "40 hours"
+  },
+  "hours_unit": {
+   "value": "week",
+   "quote": "per week"
+  },
+  "days_per_week": null,
+  "pay_amount": {
+   "value": "19.50",
+   "quote": "$19.50"
+  },
+  "pay_unit": {
+   "value": "hour",
+   "quote": "per hour"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 2.13
+}

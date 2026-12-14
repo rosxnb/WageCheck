@@ -1,0 +1,9 @@
+{
+ "fingerprint": "cc81475249c36dd5",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California. As of November 16, 2026, the applicable San Francisco minimum wage is $19.61 per hour (effective July 1, 2026). The worker's new pay rate is $19.10 per hour. Since $19.10 is less than the required $19.61, the pay is a violation.",
+  "required_rate": "19.61",
+  "verdict": "violation"
+ },
+ "seconds": 4.37
+}

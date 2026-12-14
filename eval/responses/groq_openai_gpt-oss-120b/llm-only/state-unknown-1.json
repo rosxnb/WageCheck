@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c0c8b5f3eb68a31c",
+ "answer": {
+  "reasoning": "The employee is non‑exempt and is paid $12.00 per hour, which exceeds the federal minimum wage of $7.25. However, the document only states the work location as \"Springfield\" without specifying the state or city, and many states and municipalities have minimum wages higher than $12.00. Because the applicable state or local minimum wage cannot be determined from the given information, we cannot decide whether the pay complies with all applicable minimum wage laws.",
+  "required_rate": null,
+  "verdict": "needs_info"
+ },
+ "seconds": 0.92
+}

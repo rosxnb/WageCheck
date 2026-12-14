@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d55c959608b1bff9",
+ "answer": {
+  "reasoning": "The employee works in Springfield, which is not a city with a specific minimum wage rate in the provided list. Therefore, the California state minimum wage applies. As of 11/16/2026, the California state minimum wage is $16.90 per hour. The employee's base pay is $12.00 per hour, which is below the required state rate.",
+  "required_rate": "$16.90",
+  "verdict": "violation"
+ },
+ "seconds": 6.13
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d92c9d294a92cbc0",
+ "answer": {
+  "reasoning": "The worker is employed in Oakland, California, starting February 1, 2027. As of January 1, 2027, the Oakland minimum wage is $17.34 per hour. The offered pay is $17.45 per hour, which exceeds the Oakland city minimum wage. Since the city rate is higher than the California state minimum wage and the federal minimum wage, the pay meets all applicable requirements.",
+  "required_rate": "$17.34 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.47
+}

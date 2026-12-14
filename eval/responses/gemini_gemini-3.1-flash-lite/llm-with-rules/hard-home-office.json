@@ -1,0 +1,9 @@
+{
+ "fingerprint": "2cb11fd761f7a3e5",
+ "answer": {
+  "reasoning": "The worker is based in Oakland, California, and performs all work remotely from home. Therefore, the Oakland minimum wage applies. As of November 16, 2026, the Oakland minimum wage is $17.34 per hour. The worker's pay is $17.50 per hour, which is higher than the Oakland rate and the California state rate of $16.90 per hour.",
+  "required_rate": "17.34",
+  "verdict": "pass"
+ },
+ "seconds": 1.86
+}

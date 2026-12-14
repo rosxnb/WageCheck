@@ -1,0 +1,9 @@
+{
+ "fingerprint": "df4b0dfb585f64e5",
+ "answer": {
+  "reasoning": "The worker is a server in Houston, Texas. Texas follows the federal minimum wage of $7.25 per hour. For tipped employees, the employer may take a tip credit against the minimum wage, provided the employee receives enough in tips to reach the minimum wage. However, Texas law does not have a specific state-level tipped minimum wage higher than the federal $2.13 per hour tip credit. The employer is paying $8.00 per hour, which is higher than the federal cash wage requirement of $2.13 per hour. Since the base pay of $8.00 plus tips is expected to exceed the federal minimum wage of $7.25 per hour, the pay meets the requirements.",
+  "required_rate": "$7.25 per hour (federal minimum wage)",
+  "verdict": "pass"
+ },
+ "seconds": 4.16
+}

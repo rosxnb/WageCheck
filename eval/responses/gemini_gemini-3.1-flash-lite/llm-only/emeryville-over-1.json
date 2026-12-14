@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b3e34e3b7f36ca81",
+ "answer": {
+  "reasoning": "The worker is employed in Emeryville, California, starting November 16, 2026. As of 2026, the Emeryville minimum wage is significantly higher than the federal minimum wage. While the exact 2026 Emeryville rate is subject to annual inflation adjustments, it is projected to be well above $20.50 per hour based on historical trends and the city's aggressive minimum wage schedule (which reached $19.36 in 2024). Because the specific 2026 rate is not yet finalized or published in the provided document, and the wage of $20.50 is close to the projected threshold, it is necessary to confirm the exact city-mandated rate for that year.",
+  "required_rate": "Emeryville, CA minimum wage for 2026",
+  "verdict": "needs_info"
+ },
+ "seconds": 2.34
+}

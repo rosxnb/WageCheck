@@ -1,0 +1,9 @@
+{
+ "fingerprint": "964f134bb1424462",
+ "answer": {
+  "reasoning": "The employee is non‑exempt and works in Los Angeles, CA. On the start date 11/16/2026 the applicable minimum wages are: federal $7.25/hr, California state $17.00/hr (for employers of any size), and Los Angeles city minimum wage which is at least $17.00/hr in 2026. No separate hotel‑industry minimum wage exceeds these levels. The employee’s base pay of $20.00/hr is above all of these rates, so the wage complies with every applicable minimum wage.",
+  "required_rate": "$17.00/hr (Los Angeles city minimum wage)",
+  "verdict": "pass"
+ },
+ "seconds": 2.43
+}

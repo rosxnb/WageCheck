@@ -1,0 +1,9 @@
+{
+ "fingerprint": "2489c0decbd7c981",
+ "answer": {
+  "reasoning": "The worker is employed in Fresno, California, starting November 16, 2026. The applicable California state minimum wage for 2026 is $16.90 per hour. The worker is a farm worker, but the document specifies the job is not under an H-2A or other out-of-state job order, so the higher agricultural rate does not apply. The offered pay is $17.10 per hour, which exceeds the state minimum wage of $16.90. There are no applicable city-specific minimum wage ordinances for Fresno in the provided data.",
+  "required_rate": "16.90",
+  "verdict": "pass"
+ },
+ "seconds": 2.08
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b50fd28166f34b5d",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Jose, California, starting November 16, 2026. As of January 1, 2026, the San Jose minimum wage is adjusted annually based on the Consumer Price Index. While the exact rate for November 2026 is not yet published, the current San Jose minimum wage is $17.85 (as of 2025). Given the historical trend of increases, $19.80 is highly likely to exceed the 2026 requirement, but because the official 2026 rate has not been set, it is technically impossible to confirm with absolute certainty.",
+  "required_rate": "To be determined by the City of San Jose for 2026",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.75
+}

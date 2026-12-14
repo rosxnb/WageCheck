@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1bb8bea2e0e975ea",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage in San Francisco as of July 1, 2026, is $19.61 per hour. The employer is offering $19.00 per hour. Bonuses are not guaranteed and cannot be used to meet the minimum wage requirement. Since $19.00 is less than the required $19.61, this is a violation.",
+  "required_rate": "19.61",
+  "verdict": "violation"
+ },
+ "seconds": 5.04
+}

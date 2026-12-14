@@ -1,0 +1,9 @@
+{
+ "fingerprint": "6ff667237359046f",
+ "answer": {
+  "reasoning": "Mei Tanaka works for a health care system with 41,000 employees in Los Angeles, California. As of 11/16/2026, the California health care minimum wage for facilities with 10,000 or more employees is $25.00 per hour. The Los Angeles city minimum wage as of 07/01/2026 is $18.42 per hour. The California state minimum wage as of 01/01/2026 is $16.90 per hour. The worker's pay of $26.00 per hour exceeds the highest applicable rate of $25.00 per hour.",
+  "required_rate": "$25.00",
+  "verdict": "pass"
+ },
+ "seconds": 3.51
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9a74b7fc0487dac9",
+ "answer": {
+  "reasoning": "The work starts on 16 November 2026 in Oakland, California. The applicable minimum wages are: Federal $7.25, California state $16.90 (effective 2026‑01‑01), and Oakland city $17.34 (effective 2026‑01‑01). The higher city rate applies because the employee works full‑time in Oakland (more than the two‑hour weekly test). No industry‑specific higher rates (fast‑food, health‑care, agriculture) apply. The offered hourly wage is $17.34, exactly matching the Oakland minimum, which is above both the state and federal floors. Therefore the wage meets all applicable minimums.",
+  "required_rate": "$17.34 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.97
+}

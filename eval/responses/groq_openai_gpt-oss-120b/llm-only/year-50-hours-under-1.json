@@ -1,0 +1,9 @@
+{
+ "fingerprint": "667e3ab6720236f7",
+ "answer": {
+  "reasoning": "The employee earns $40,000 annually and works 50 hours per week. Assuming 52 weeks per year, the annual hours are 50 × 52 = 2,600 hours. The hourly rate is $40,000 ÷ 2,600 ≈ $15.38 per hour.\n\nMinimum‑wage requirements on the work date (11/16/2026) are:\n- Federal: $7.25/hr – met.\n- California state: $17.00/hr for employers with 26+ employees (or $16.50/hr for smaller employers). Either way the rate is above $15.38.\n- San Francisco city: $18.07/hr (2026 schedule, $0.50 increase each year). This is the highest applicable floor.\n\nBecause the employee’s hourly pay ($15.38) is below the San Francisco minimum wage (and also below the California state minimum), the pay does not satisfy the applicable minimum‑wage laws.\n",
+  "required_rate": "$18.07 per hour (San Francisco 2026 minimum wage)",
+  "verdict": "violation"
+ },
+ "seconds": 2.63
+}

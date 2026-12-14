@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1225d84b21c7e4ca",
+ "answer": {
+  "reasoning": "The employee is non‑exempt and paid $19.25/hr. Federal minimum wage ($7.25) is far lower, so it is met. California minimum wage in 2026 is tiered by employer size (≈$16.50 for small employers, $17.00+ for larger ones). The document does not state how many employees Halden & Pike has, so the exact state minimum cannot be confirmed. Berkeley also has a city minimum wage that is higher than the state level and is adjusted annually; the 2026 rate is not provided in the document. Because the applicable state and city minimum wages are unknown, we cannot determine whether $19.25/hr satisfies all mandatory minima.",
+  "required_rate": null,
+  "verdict": "needs_info"
+ },
+ "seconds": 2.02
+}

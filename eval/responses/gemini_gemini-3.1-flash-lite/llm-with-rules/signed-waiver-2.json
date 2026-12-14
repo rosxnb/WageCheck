@@ -1,0 +1,9 @@
+{
+ "fingerprint": "db350aea968e373c",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage for San Francisco on that date is $19.61 per hour (effective July 1, 2026). The state of California minimum wage is $16.90 per hour (effective January 1, 2026). The worker is being paid $15.00 per hour, which is below both the state and city minimum wage. The contract clause attempting to waive the higher minimum wage is invalid under California law, as the state and local minimum wage cannot be waived by agreement.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 5.82
+}

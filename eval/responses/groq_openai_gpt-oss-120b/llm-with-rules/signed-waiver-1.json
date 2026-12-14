@@ -1,0 +1,9 @@
+{
+ "fingerprint": "59835316d90004d8",
+ "answer": {
+  "reasoning": "The work starts on 16 November 2026, so the applicable rates are those in effect on that date. Federal minimum wage is $7.25, which is lower than any California rate. California state minimum wage effective 2026‑01‑01 is $16.90 per hour. San Francisco’s city minimum wage effective 2026‑07‑01 is $19.61 per hour. The employee works full‑time in San Francisco, so the city rate applies (the two‑hour weekly test is met). California law does not allow waiving the state or city minimum wage; only a union contract could waive the San Francisco rate, and this is not a union situation. Therefore the required minimum wage is $19.61 per hour. The offered pay of $15.00 per hour is below that, constituting a violation.",
+  "required_rate": "$19.61 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 1.72
+}

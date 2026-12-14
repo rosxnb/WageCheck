@@ -1,0 +1,9 @@
+{
+ "fingerprint": "30cc97d4ec39ff81",
+ "answer": {
+  "reasoning": "The worker is employed at a hotel in Los Angeles, California, starting November 16, 2026. The pay is $20.00 per hour. The applicable California state minimum wage for 2026 is $16.90. The Los Angeles city minimum wage for 2026 is $18.42. However, the document indicates the worker is employed at a 320-room hotel. Los Angeles has specific, higher minimum wage requirements for hotel workers that are not included in the provided rate table. Because the applicable rate for hotel workers in Los Angeles is not provided, the case must be escalated.",
+  "required_rate": "escalate",
+  "verdict": "escalate"
+ },
+ "seconds": 2.12
+}

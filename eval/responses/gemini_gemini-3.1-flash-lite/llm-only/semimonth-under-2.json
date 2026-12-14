@@ -1,0 +1,9 @@
+{
+ "fingerprint": "5259ee162533ebf5",
+ "answer": {
+  "reasoning": "The worker is paid $1,690 twice a month, which equals $3,380 per month. Based on a 40-hour work week (173.33 hours per month), the hourly rate is approximately $19.50. As of November 2026, the San Francisco minimum wage is significantly higher than the federal minimum wage. While the exact San Francisco minimum wage for November 2026 is subject to annual inflation adjustments, it is projected to be well above $19.50 per hour (the 2024 rate was $18.67). Given the high cost of living adjustments in San Francisco, the pay rate of $19.50 is likely below the required city minimum wage for 2026.",
+  "required_rate": "San Francisco minimum wage (projected >$19.50/hr for 2026)",
+  "verdict": "violation"
+ },
+ "seconds": 4.0
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "bc728b66f191de5b",
+ "answer": {
+  "reasoning": "Mei Tanaka works in San Francisco, California. As of November 16, 2026, the applicable minimum wage for San Francisco is $19.61 per hour. California law does not allow tips to count toward the minimum wage. The employer's base pay of $17.00 per hour is below the required San Francisco rate of $19.61 per hour.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 6.1
+}

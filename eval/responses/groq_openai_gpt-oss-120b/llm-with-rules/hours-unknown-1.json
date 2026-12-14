@@ -1,0 +1,9 @@
+{
+ "fingerprint": "7579481d89d2bedf",
+ "answer": {
+  "reasoning": "The employee starts on 16 Nov 2026 in San Francisco, CA. The applicable minimum wages are: Federal $7.25, California state $16.90 (effective 2026‑01‑01), and San Francisco $19.61 (effective 2026‑07‑01). The highest required rate is $19.61 per hour. A $45,000 annual salary converts to weekly pay of $45,000 × 12 ÷ 52 ≈ $10,384.62. For a non‑exempt employee this must be divided by 40 hours per week, giving an hourly rate of $10,384.62 ÷ 40 ≈ $259.62, which is far above $19.61. Therefore the wage meets all applicable minimums.",
+  "required_rate": "$19.61 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.51
+}

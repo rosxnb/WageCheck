@@ -1,0 +1,9 @@
+{
+ "fingerprint": "f7f404bc1879b27e",
+ "answer": {
+  "reasoning": "The employee is non‑exempt and will work in Oakland, California starting 16 Nov 2026 at $17.34/hr. To determine compliance we must compare this rate to the federal minimum wage ($7.25/hr), California state minimum wage (currently $15.50‑$16.00/hr in 2024 and scheduled to increase each year), and Oakland’s city minimum wage (currently $16.90/hr and also scheduled to rise). Because the work date is in 2026, the exact statutory minimum wages for California and Oakland on that future date are not provided in the document and are not known to us. Without the 2026 rates we cannot definitively say the pay meets or violates the applicable minimum wage. Therefore we need additional information about the minimum wage levels in effect on 16 Nov 2026 in California and Oakland.",
+  "required_rate": null,
+  "verdict": "needs_info"
+ },
+ "seconds": 2.08
+}

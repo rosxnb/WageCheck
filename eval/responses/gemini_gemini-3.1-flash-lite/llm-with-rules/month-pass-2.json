@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d623e9bde781cf54",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The salary is $3,420 per month. To calculate the hourly rate for a non-exempt employee in California, we convert the monthly salary to a weekly rate: ($3,420 * 12) / 52 = $789.23 per week. Dividing by 40 hours per week gives an hourly rate of $19.73. The applicable minimum wage in San Francisco as of July 1, 2026, is $19.61 per hour. Since $19.73 is greater than $19.61, the pay meets the minimum wage requirement.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 3.3
+}

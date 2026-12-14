@@ -1,0 +1,9 @@
+{
+ "fingerprint": "60a7fce3d0dbca07",
+ "answer": {
+  "reasoning": "The worker is employed at a fast food restaurant in San Jose, California, with more than 60 locations nationally, making them subject to the California fast food minimum wage of $20.00 per hour. Additionally, the San Jose city minimum wage for 2026 is $18.45 per hour. Since the California fast food rate of $20.00 is higher than the San Jose city rate and the state general rate, it is the applicable minimum wage. The worker is paid $19.80 per hour, which is below the required $20.00 per hour.",
+  "required_rate": "$20.00",
+  "verdict": "violation"
+ },
+ "seconds": 2.11
+}

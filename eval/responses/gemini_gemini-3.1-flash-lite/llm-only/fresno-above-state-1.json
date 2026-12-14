@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c75abd1dc08ac204",
+ "answer": {
+  "reasoning": "The employee works in Fresno, California. As of January 1, 2026, the California state minimum wage is $16.50 per hour. Fresno does not have a local minimum wage ordinance that exceeds the state rate. The employee's base pay is $17.25 per hour, which exceeds the applicable state minimum wage.",
+  "required_rate": "$16.50/hr",
+  "verdict": "pass"
+ },
+ "seconds": 1.21
+}

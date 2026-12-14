@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c0c8b5f3eb68a31c",
+ "answer": {
+  "reasoning": "The employee works in Springfield. The document does not specify which state Springfield is located in (e.g., Illinois, Massachusetts, Missouri, etc.). Minimum wage laws vary significantly by state and city. Without knowing the state, it is impossible to determine the applicable minimum wage rate to compare against the $12.00/hr base pay.",
+  "required_rate": null,
+  "verdict": "needs_info"
+ },
+ "seconds": 1.66
+}

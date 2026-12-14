@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0352f096a5602cea",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Francisco, California, working 40 hours per week for an annual salary of $40,500. This equates to an hourly rate of approximately $19.47 ($40,500 / 2,080 hours). As of November 16, 2026, the San Francisco minimum wage is significantly higher than the federal minimum wage. While the exact 2026 San Francisco minimum wage rate is subject to annual inflation adjustments, it is projected to be well above $19.47 per hour, as it was already $18.67 in 2024 and continues to rise. Therefore, the offered salary is below the required minimum wage for San Francisco.",
+  "required_rate": "San Francisco minimum wage (projected > $19.47/hr for 2026)",
+  "verdict": "violation"
+ },
+ "seconds": 1.5
+}

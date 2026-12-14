@@ -1,0 +1,9 @@
+{
+ "fingerprint": "f41d680399e82ea5",
+ "answer": {
+  "reasoning": "The work starts on 2026-12-30 in San Diego, California. The employee is non‑exempt, works 40 hours per week, and is paid $720 per week, which equals $18.00 per hour. The applicable minimum wages on that date are: Federal $7.25, California state $16.90 (effective 2026‑01‑01), and San Diego city $17.75 (effective 2026‑01‑01). The highest applicable rate is the San Diego city minimum of $17.75 per hour. Since $18.00 ≥ $17.75, the wage meets all applicable minimums.",
+  "required_rate": "$17.75 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.72
+}

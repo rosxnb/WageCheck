@@ -1,0 +1,52 @@
+{
+ "fingerprint": "bb8a1a048daec1fa",
+ "answer": {
+  "agricultural_job_order": null,
+  "chain_locations": null,
+  "city": {
+   "value": "Los Angeles",
+   "quote": "Los Angeles"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "Nonexempt"
+  },
+  "days_per_week": null,
+  "health_facility": null,
+  "hours": {
+   "value": "40 per week",
+   "quote": "40 per week"
+  },
+  "hours_in_city": {
+   "value": "40 per week",
+   "quote": "40 per week"
+  },
+  "hours_unit": {
+   "value": "week",
+   "quote": "per week"
+  },
+  "industry": {
+   "value": "hospitality",
+   "quote": "hotel"
+  },
+  "pay_amount": {
+   "value": "$20.00/hr",
+   "quote": "$20.00/hr"
+  },
+  "pay_unit": {
+   "value": "hour",
+   "quote": "$20.00/hr"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "Los Angeles, CA"
+  },
+  "tipped": null,
+  "work_date": null,
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "(on site only, no other locations)"
+  }
+ },
+ "seconds": 3.43
+}

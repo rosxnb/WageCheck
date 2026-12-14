@@ -1,0 +1,9 @@
+{
+ "fingerprint": "99b8aeab07ea1533",
+ "answer": {
+  "reasoning": "The worker is paid $1,750 semimonthly. To calculate the hourly rate: ($1,750 * 24) / 52 weeks = $807.69 per week. Divided by 40 hours, this is $20.19 per hour. The worker is in San Francisco, where the minimum wage as of July 1, 2026, is $19.61 per hour. Since $20.19 is greater than $19.61, the pay meets the requirement.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 1.65
+}

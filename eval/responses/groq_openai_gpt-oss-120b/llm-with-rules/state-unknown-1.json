@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d55c959608b1bff9",
+ "answer": {
+  "reasoning": "The employee works in \"Springfield\" with no state or city specified. The only guaranteed applicable minimum wage is the federal rate of $7.25/hr, which the $12/hr pay exceeds. However, if the work is in a state or city with a higher minimum wage (e.g., California, San Francisco, etc.), the $12/hr may be insufficient. Because the document does not provide the state or city, we cannot determine whether a higher local minimum applies. Therefore additional location information is required to reach a definitive conclusion.",
+  "required_rate": "$7.25 (federal)",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.51
+}

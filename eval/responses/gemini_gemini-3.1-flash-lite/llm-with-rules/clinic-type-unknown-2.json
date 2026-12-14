@@ -1,0 +1,9 @@
+{
+ "fingerprint": "129bf41ffa4e8ae8",
+ "answer": {
+  "reasoning": "The worker is employed by Mesa Health in San Diego, California, starting November 16, 2026. The worker is non-exempt and paid $21.00 per hour. In California, the worker is entitled to the highest of the applicable federal, state, or local rates. The California state minimum wage for 2026 is $16.90. The San Diego minimum wage for 2026 is $17.75. The document does not specify the type of health care facility or the number of employees, which is necessary to determine if a higher California health care industry rate applies (e.g., $23.00 for other covered facilities or higher for specific types). Since the provided rate of $21.00 is higher than the general state and city rates but potentially lower than specific health care industry rates, more information is needed to determine if the pay meets the applicable minimum wage.",
+  "required_rate": "needs_info",
+  "verdict": "needs_info"
+ },
+ "seconds": 3.58
+}

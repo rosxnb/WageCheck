@@ -1,0 +1,58 @@
+{
+ "fingerprint": "73af9561ee8f1b45",
+ "answer": {
+  "work_date": {
+   "value": "2026-11-16",
+   "quote": "First day of work: 11/16/2026"
+  },
+  "state": {
+   "value": "TX",
+   "quote": "Work location: El Paso, TX (on site only, no other locations)."
+  },
+  "city": {
+   "value": "El Paso",
+   "quote": "Work location: El Paso, TX (on site only, no other locations)."
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "Work location: El Paso, TX (on site only, no other locations)."
+  },
+  "hours_in_city": {
+   "value": "45 per week",
+   "quote": "Hours: 45 per week."
+  },
+  "hours": {
+   "value": "45 per week",
+   "quote": "Hours: 45 per week."
+  },
+  "hours_unit": {
+   "value": "week",
+   "quote": "Hours: 45 per week."
+  },
+  "days_per_week": null,
+  "pay_amount": {
+   "value": "$300 weekly salary",
+   "quote": "Base pay: $300 weekly salary"
+  },
+  "pay_unit": {
+   "value": "week",
+   "quote": "Base pay: $300 weekly salary"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "FLSA status: Nonexempt"
+  },
+  "tipped": {
+   "value": "no",
+   "quote": "The position does not receive tips."
+  },
+  "industry": {
+   "value": "other",
+   "quote": "Employer: Halden & Pike, a law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 4.84
+}

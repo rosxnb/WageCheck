@@ -1,0 +1,9 @@
+{
+ "fingerprint": "43e8f2782b2dd4b9",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The pay is $1,690 semimonthly. To calculate the hourly rate: ($1,690 * 24) / 52 = $780 per week. $780 / 40 hours = $19.50 per hour. The San Francisco minimum wage effective July 1, 2026, is $19.61 per hour. Since $19.50 is less than $19.61, the pay is below the required minimum wage.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 3.43
+}

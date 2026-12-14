@@ -1,0 +1,55 @@
+{
+ "fingerprint": "73af9561ee8f1b45",
+ "answer": {
+  "work_date": {
+   "value": "2026-11-16",
+   "quote": "11/16/2026"
+  },
+  "state": {
+   "value": "TX",
+   "quote": "TX"
+  },
+  "city": {
+   "value": "El Paso",
+   "quote": "El Paso"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "on site only, no other locations"
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "45",
+   "quote": "45"
+  },
+  "hours_unit": {
+   "value": "week",
+   "quote": "per week"
+  },
+  "days_per_week": null,
+  "pay_amount": {
+   "value": "300",
+   "quote": "$300"
+  },
+  "pay_unit": {
+   "value": "week",
+   "quote": "weekly"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "Nonexempt"
+  },
+  "tipped": {
+   "value": "no",
+   "quote": "The position does not receive tips."
+  },
+  "industry": {
+   "value": "other",
+   "quote": "a law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 1.8
+}

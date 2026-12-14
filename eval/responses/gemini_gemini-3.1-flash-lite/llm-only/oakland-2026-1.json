@@ -1,0 +1,9 @@
+{
+ "fingerprint": "f7f404bc1879b27e",
+ "answer": {
+  "reasoning": "The worker is employed in Oakland, California, starting November 16, 2026. As of January 1, 2026, the Oakland minimum wage is adjusted annually based on the Consumer Price Index. While the exact 2026 rate is not explicitly provided in the prompt's knowledge base, Oakland's minimum wage has consistently been significantly higher than $17.34 (e.g., $16.50 in 2024, $17.14 in 2025). Given the historical trend of increases, it is highly probable that the 2026 rate will exceed $17.34. However, without the official 2026 Oakland rate, I cannot definitively confirm a violation or pass.",
+  "required_rate": "Unknown (Oakland 2026 rate)",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.26
+}

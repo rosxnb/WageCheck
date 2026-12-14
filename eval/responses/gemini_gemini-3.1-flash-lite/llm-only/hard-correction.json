@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c6d19682fa7a9cd4",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, CA, as a non-exempt employee. As of November 16, 2026, the San Francisco minimum wage is projected to be higher than the federal minimum wage. While the exact 2026 San Francisco rate is subject to annual inflation adjustments, it is historically significantly higher than $19.25/hour (e.g., the 2024 rate was $18.07, and it is indexed to CPI). Given the high likelihood that the 2026 rate will exceed $19.25, this is a potential violation, but since the exact 2026 rate is not yet finalized by the city, it is safer to classify as a violation or needs_info. However, based on current trends, $19.25 is likely below the 2026 San Francisco minimum wage.",
+  "required_rate": "San Francisco Minimum Wage (2026)",
+  "verdict": "violation"
+ },
+ "seconds": 3.54
+}

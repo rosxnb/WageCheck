@@ -1,0 +1,9 @@
+{
+ "fingerprint": "38dc00433a4f7559",
+ "answer": {
+  "reasoning": "The work starts on 16 November 2026 in Dallas, Texas. Federal minimum wage is $7.25/hr and the federal tipped minimum cash wage is $2.13/hr, provided the employee’s tips bring total earnings to at least $7.25/hr. Texas follows the federal minimum and does not have a higher state or city minimum. Dallas has no local minimum higher than the federal rate. The position is non‑exempt and receives tips, so the $2.13 cash wage complies with the federal tipped minimum, assuming tips make up the difference to $7.25/hr, which is required by law. No higher minimum applies, so the pay meets all applicable minimum‑wage rules.",
+  "required_rate": "$2.13 per hour (federal tipped minimum cash wage)",
+  "verdict": "pass"
+ },
+ "seconds": 2.06
+}

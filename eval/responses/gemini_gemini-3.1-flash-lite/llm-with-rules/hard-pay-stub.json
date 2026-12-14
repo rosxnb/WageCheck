@@ -1,0 +1,9 @@
+{
+ "fingerprint": "e4d292688f54ee5b",
+ "answer": {
+  "reasoning": "Mei Tanaka works in San Francisco, CA. As of November 2026, the San Francisco minimum wage is $19.61 per hour. The employee is paid $19.25 per hour. Since the employer is paying less than the applicable city minimum wage, this is a violation.",
+  "required_rate": "19.61",
+  "verdict": "violation"
+ },
+ "seconds": 4.36
+}

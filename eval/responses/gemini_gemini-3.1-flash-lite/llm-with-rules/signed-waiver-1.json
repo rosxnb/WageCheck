@@ -1,0 +1,9 @@
+{
+ "fingerprint": "59835316d90004d8",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage for San Francisco on that date is $19.61 per hour. The offered pay is $15.00 per hour. California law does not allow a worker to waive their right to the state or local minimum wage, regardless of any agreement signed. Therefore, the offered pay is a violation of the applicable minimum wage.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 3.75
+}

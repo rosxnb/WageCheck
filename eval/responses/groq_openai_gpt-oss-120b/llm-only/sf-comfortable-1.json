@@ -1,0 +1,9 @@
+{
+ "fingerprint": "e2324b6a32808d76",
+ "answer": {
+  "reasoning": "The work starts on 16 November 2026 in San Francisco, California. The federal minimum wage is $7.25/hr, which is far below the offered $22.00/hr. California’s state minimum wage for 2026 will be at least $17.00/hr for larger employers (or $16.50/hr for smaller ones), also below $22.00/hr. San Francisco has its own minimum wage that is higher than the state level; based on the city’s annual CPI‑adjusted increases, the 2026 rate is expected to be around $19.50‑$20.00/hr. The offered $22.00/hr exceeds this amount as well. The position is non‑exempt, so overtime rules do not affect the base‑rate analysis. Therefore the pay meets every applicable minimum‑wage requirement.",
+  "required_rate": "approximately $19.60 per hour (San Francisco 2026 minimum wage)",
+  "verdict": "pass"
+ },
+ "seconds": 2.16
+}

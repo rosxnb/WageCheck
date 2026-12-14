@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b18127f94f201c68",
+ "answer": {
+  "reasoning": "Luis Ortega works in San Francisco for a fast-food chain with 340 locations, which exceeds the 60-location threshold for the California fast-food minimum wage of $20.00. However, San Francisco's city minimum wage as of July 1, 2026, is $19.61. Since the California fast-food rate ($20.00) is higher than the San Francisco city rate ($19.61) and the California state rate ($16.90), the applicable minimum wage is $20.00. Luis is paid $20.50 per hour, which exceeds the required $20.00 rate.",
+  "required_rate": "20.00",
+  "verdict": "pass"
+ },
+ "seconds": 3.3
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "ea85e284b910cd05",
+ "answer": {
+  "reasoning": "The worker is employed at a farm in California under an approved H-2A job order. The applicable California farm work rate for 2027 is $20.40 per hour. The offered pay is $19.00 per hour, which is below the required rate.",
+  "required_rate": "$20.40",
+  "verdict": "violation"
+ },
+ "seconds": 1.6
+}

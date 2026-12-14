@@ -1,0 +1,9 @@
+{
+ "fingerprint": "3f1cc50652d99b6c",
+ "answer": {
+  "reasoning": "Luis Ortega is a nonexempt employee in San Francisco, California, starting 11/16/2026. The California state minimum wage for 2026 is $16.90. The San Francisco minimum wage for the period starting 07/01/2026 is $19.61. Under California law, the worker is entitled to the highest applicable rate. Since the worker is based in San Francisco and works there, the San Francisco rate of $19.61 applies to hours worked in the city. The employee's base pay is $18.50/hr, which is below the $19.61 San Francisco rate. Because the document states the work location split changes from week to week, it is possible that in some weeks he works entirely outside of San Francisco, but he is entitled to at least the California state rate of $16.90. However, for any hours worked in San Francisco, the pay is a violation of the city ordinance.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 2.05
+}

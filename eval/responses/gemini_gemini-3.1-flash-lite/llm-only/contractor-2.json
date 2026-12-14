@@ -1,0 +1,9 @@
+{
+ "fingerprint": "42030371d6634292",
+ "answer": {
+  "reasoning": "The worker is classified as an independent contractor (1099). Minimum wage laws generally apply to employees, not independent contractors. Because the worker's status as an independent contractor is explicitly stated, the determination of whether they are correctly classified or if they are entitled to minimum wage protections requires a legal assessment of the working relationship, which falls under the 'escalate' category.",
+  "required_rate": null,
+  "verdict": "escalate"
+ },
+ "seconds": 0.99
+}

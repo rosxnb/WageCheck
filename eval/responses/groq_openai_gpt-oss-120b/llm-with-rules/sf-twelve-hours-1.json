@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1ef4676e21a3232d",
+ "answer": {
+  "reasoning": "The job starts on 16 November 2026, so the applicable rates are those in effect on that date. Federal minimum is $7.25 (floor). California state minimum is $16.90 per hour starting 2026‑01‑01. The employee works 12 hours per week in San Francisco; San Francisco’s minimum wage is $19.61 per hour starting 2026‑07‑01. Because California applies the highest of federal, state, and local rates, the employee must be paid at least $19.61 for any hours worked in San Francisco. The offered wage is $18.00 per hour for all hours, which is below the San Francisco rate for the 12 SF hours, thus a violation of the minimum wage law.",
+  "required_rate": "$19.61 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 1.51
+}

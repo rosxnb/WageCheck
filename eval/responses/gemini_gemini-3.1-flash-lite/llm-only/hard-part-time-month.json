@@ -1,0 +1,9 @@
+{
+ "fingerprint": "a6fb4800f0e10e27",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, at 20 hours per week (80 hours per month). The offered pay is $1,700 per month, which equates to $21.25 per hour. As of November 2026, the San Francisco minimum wage is $18.67 per hour (adjusted annually for inflation). Since $21.25 is greater than $18.67, the pay meets the minimum wage requirement.",
+  "required_rate": "$18.67 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.4
+}

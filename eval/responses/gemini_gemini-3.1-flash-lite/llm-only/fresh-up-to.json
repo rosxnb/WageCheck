@@ -1,0 +1,9 @@
+{
+ "fingerprint": "3749709ceed0957c",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, as of November 16, 2026. San Francisco has a local minimum wage that is adjusted annually based on the Consumer Price Index. While the current rate is known, the specific rate for November 2026 is not yet established by the city, and the job posting only states 'up to $24.00', which does not guarantee that the actual pay will meet the future mandated rate.",
+  "required_rate": "Unknown (San Francisco minimum wage for 2026)",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.2
+}

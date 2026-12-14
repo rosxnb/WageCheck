@@ -1,0 +1,9 @@
+{
+ "fingerprint": "74f18d95038726da",
+ "answer": {
+  "reasoning": "The worker is employed in San Jose, California, starting December 7, 2026. As of January 1, 2026, the San Jose minimum wage is $18.55 per hour. Since the worker's pay of $18.20 per hour is below the San Jose city minimum wage, this constitutes a violation.",
+  "required_rate": "$18.55 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 0.85
+}

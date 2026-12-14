@@ -1,0 +1,9 @@
+{
+ "fingerprint": "caa8e8d3b8b79556",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Francisco, California. The salary is $41,000 per year. For a 40-hour work week (4 days x 10 hours), the weekly pay is $41,000 / 52 = $788.46. The hourly rate is $788.46 / 40 = $19.71. As of 11/16/2026, the San Francisco minimum wage is $19.61 per hour. Since $19.71 is greater than $19.61, the pay meets the requirement.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 1.94
+}

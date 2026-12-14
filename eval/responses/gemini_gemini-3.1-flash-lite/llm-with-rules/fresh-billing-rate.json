@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0663b2d2ee76aee7",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage is the higher of the California state rate and the San Francisco city rate. As of November 16, 2026, the California state rate is $16.90 (effective 2026-01-01) and the San Francisco city rate is $19.61 (effective 2026-07-01). The required rate is therefore $19.61 per hour. The offered pay is $20.25 per hour, which exceeds the required rate.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 2.03
+}

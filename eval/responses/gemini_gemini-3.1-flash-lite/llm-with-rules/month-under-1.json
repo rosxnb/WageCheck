@@ -1,0 +1,9 @@
+{
+ "fingerprint": "62a27080022b2052",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Francisco, California. The salary is $3,380 per month. To calculate the hourly rate for a 40-hour work week: ($3,380 * 12 months) / 52 weeks = $780 per week. $780 / 40 hours = $19.50 per hour. The San Francisco minimum wage effective July 1, 2026, is $19.61 per hour. Since $19.50 is less than $19.61, the pay is a violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 4.58
+}

@@ -1,0 +1,46 @@
+{
+ "fingerprint": "df75472c2e6b020f",
+ "answer": {
+  "work_date": {
+   "value": "2026-11-16",
+   "quote": "start on 16 November 2026"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "San Francisco, California"
+  },
+  "city": {
+   "value": "San Francisco",
+   "quote": "San Francisco"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "You'd be at our San Francisco, California place the whole time."
+  },
+  "hours_in_city": null,
+  "hours": null,
+  "hours_unit": null,
+  "days_per_week": null,
+  "pay_amount": {
+   "value": "$45,000 a year",
+   "quote": "$45,000 a year"
+  },
+  "pay_unit": {
+   "value": "year",
+   "quote": "$45,000 a year"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 6.83
+}

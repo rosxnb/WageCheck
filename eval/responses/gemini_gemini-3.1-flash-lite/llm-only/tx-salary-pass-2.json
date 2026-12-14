@@ -1,0 +1,9 @@
+{
+ "fingerprint": "5f9090656d4677f3",
+ "answer": {
+  "reasoning": "The worker is employed in Austin, Texas, at a salary of $31,200 per year for 40 hours per week. This equates to $15.00 per hour ($31,200 / 2080 hours). As of November 2026, the federal minimum wage is $7.25 per hour. Texas does not have a state minimum wage higher than the federal rate, and Austin does not have a local minimum wage ordinance that applies to private sector employees. Since $15.00 per hour exceeds the applicable federal minimum wage, the pay meets the requirement.",
+  "required_rate": "$7.25 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.13
+}

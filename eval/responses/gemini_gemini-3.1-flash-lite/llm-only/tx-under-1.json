@@ -1,0 +1,9 @@
+{
+ "fingerprint": "99fffcc4c06d4c59",
+ "answer": {
+  "reasoning": "The employee works in Austin, Texas. As of November 2026, the federal minimum wage is $7.25/hr. Texas does not have a higher state minimum wage, and Austin does not have a local minimum wage ordinance that overrides the federal rate for private employers. The employee's base pay of $7.00/hr is below the federal minimum wage of $7.25/hr.",
+  "required_rate": "$7.25/hr",
+  "verdict": "violation"
+ },
+ "seconds": 2.14
+}

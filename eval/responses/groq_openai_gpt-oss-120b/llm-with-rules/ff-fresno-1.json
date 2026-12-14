@@ -1,0 +1,9 @@
+{
+ "fingerprint": "dc88f221b9d12f43",
+ "answer": {
+  "reasoning": "The job starts on 16 November 2026 in Fresno, CA. Federal minimum ($7.25) is lower than state and city rates. California state minimum on that date is $16.90 per hour (effective 2026‑01‑01). Fresno has no specific city minimum in our data. The employer is a counter‑service burger restaurant that is part of a chain with 340 locations nationwide, which exceeds the >60 location threshold for the California fast‑food minimum wage of $20.00 per hour (effective 2024‑04‑01 and verified through 2026‑12‑15). No exemptions (e.g., bakery, grocery, airport) apply. Therefore the highest applicable minimum wage is $20.00/hr. The offered wage of $18.00/hr is below this, constituting a violation.",
+  "required_rate": "$20.00 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 1.03
+}

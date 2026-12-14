@@ -1,0 +1,9 @@
+{
+ "fingerprint": "5f7e78d3fdcd14d8",
+ "answer": {
+  "reasoning": "The worker is employed in Los Angeles, California, starting November 16, 2026. The applicable minimum wage is the highest of the federal, state, and city rates. As of November 2026, the California state minimum wage is $16.90 per hour. The Los Angeles city minimum wage as of July 1, 2026, is $18.42 per hour. Since $18.42 is higher than the state rate of $16.90 and the federal rate of $7.25, the required minimum wage is $18.42 per hour. The offered pay is $18.50 per hour, which meets the requirement.",
+  "required_rate": "18.42",
+  "verdict": "pass"
+ },
+ "seconds": 1.26
+}

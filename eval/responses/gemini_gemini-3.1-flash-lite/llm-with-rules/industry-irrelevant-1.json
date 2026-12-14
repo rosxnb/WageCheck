@@ -1,0 +1,9 @@
+{
+ "fingerprint": "8ebb8c96898ff3f0",
+ "answer": {
+  "reasoning": "Mei Tanaka works in San Francisco, CA, starting 11/16/2026. The applicable minimum wage for San Francisco on that date is $19.18 (effective 2025-07-01). Her base pay is $26.00/hr, which exceeds the required rate of $19.18/hr.",
+  "required_rate": "$19.18",
+  "verdict": "pass"
+ },
+ "seconds": 3.78
+}

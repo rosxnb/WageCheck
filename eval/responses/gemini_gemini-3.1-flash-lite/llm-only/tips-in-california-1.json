@@ -1,0 +1,9 @@
+{
+ "fingerprint": "6eb93bce6260de56",
+ "answer": {
+  "reasoning": "As of November 16, 2026, the San Francisco minimum wage is $18.67 per hour (based on the annual inflation adjustment schedule). The employee's base pay is $17.00 per hour. While the employer notes that tips bring total earnings higher, San Francisco law requires the base hourly rate to meet the minimum wage regardless of tips. Therefore, the base pay of $17.00 is below the required $18.67.",
+  "required_rate": "$18.67/hr",
+  "verdict": "violation"
+ },
+ "seconds": 3.14
+}

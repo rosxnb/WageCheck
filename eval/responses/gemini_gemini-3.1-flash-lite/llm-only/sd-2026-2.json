@@ -1,0 +1,9 @@
+{
+ "fingerprint": "64f3f6fdb80bcacd",
+ "answer": {
+  "reasoning": "The worker is employed in San Diego, California, starting November 16, 2026. As of January 1, 2026, the San Diego city minimum wage is $18.00 per hour. The offered pay of $17.75 per hour is below the applicable San Diego city minimum wage.",
+  "required_rate": "$18.00",
+  "verdict": "violation"
+ },
+ "seconds": 2.15
+}

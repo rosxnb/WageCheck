@@ -1,0 +1,9 @@
+{
+ "fingerprint": "4cb8926fde8f7fb4",
+ "answer": {
+  "reasoning": "The work date is 16 November 2026. Federal minimum is $7.25. California state minimum is $16.90 effective 2026‑01‑01. San Francisco city minimum is $19.61 effective 2026‑07‑01. The higher of these rates applies, so the required minimum wage is $19.61 per hour. The offered pay is $21.00 per hour, which exceeds the required $19.61. Therefore the wage complies with all applicable minimum‑wage laws.",
+  "required_rate": "$19.61",
+  "verdict": "pass"
+ },
+ "seconds": 0.84
+}

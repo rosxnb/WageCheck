@@ -1,0 +1,9 @@
+{
+ "fingerprint": "67599b91c814a7ea",
+ "answer": {
+  "reasoning": "The employee works in San Francisco, CA on 11/16/2026, nonexempt, 40 hours/week with an annual salary of $42,000. Converting salary to hourly: $42,000 × 12 ÷ 52 ≈ $9,692.31 weekly; $9,692.31 ÷ 40 ≈ $242.31 per hour. Applicable minimum wages on that date are: Federal $7.25, California state $16.90 (effective 2026‑01‑01), San Francisco $19.61 (effective 2026‑07‑01). The highest applicable rate is $19.61/hr. The employee’s hourly rate far exceeds this, so the wage complies with all applicable minimums.",
+  "required_rate": "$19.61 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 1.85
+}

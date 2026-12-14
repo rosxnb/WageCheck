@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9911e3966f99df9c",
+ "answer": {
+  "reasoning": "The worker is employed in Los Angeles, California, starting November 16, 2026. As of July 1, 2024, the Los Angeles city minimum wage for all employers is $17.28 per hour. The worker's pay of $18.50 per hour exceeds this rate. Since the rate is adjusted annually on July 1, and the worker starts in November 2026, the rate will be at least $17.28 (or higher if adjusted in 2025/2026). Given the current trajectory and the fact that $18.50 is significantly above the current mandate, the pay meets the requirement.",
+  "required_rate": "17.28",
+  "verdict": "pass"
+ },
+ "seconds": 2.72
+}

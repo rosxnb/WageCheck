@@ -1,0 +1,55 @@
+{
+ "fingerprint": "9536cbf22225e03a",
+ "answer": {
+  "work_date": {
+   "value": "2026-11-16",
+   "quote": "start on 16 November 2026"
+  },
+  "state": {
+   "value": "TX",
+   "quote": "Texas"
+  },
+  "city": {
+   "value": "El Paso",
+   "quote": "El Paso"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "You'd be at our El Paso, Texas place the whole time."
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "45",
+   "quote": "45 hours"
+  },
+  "hours_unit": {
+   "value": "week",
+   "quote": "per week"
+  },
+  "days_per_week": null,
+  "pay_amount": {
+   "value": "300",
+   "quote": "$300"
+  },
+  "pay_unit": {
+   "value": "week",
+   "quote": "a week"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "non-exempt"
+  },
+  "tipped": {
+   "value": "no",
+   "quote": "The position does not receive tips."
+  },
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 4.98
+}

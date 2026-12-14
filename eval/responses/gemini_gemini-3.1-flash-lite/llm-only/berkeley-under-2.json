@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d309b4d3adcec418",
+ "answer": {
+  "reasoning": "The worker is employed in Berkeley, California, as a non-exempt support associate. As of November 16, 2026, the Berkeley minimum wage is $19.25 per hour (adjusted annually for inflation). Since the offered pay is $19.25 per hour, it meets the local requirement.",
+  "required_rate": "19.25",
+  "verdict": "pass"
+ },
+ "seconds": 3.75
+}

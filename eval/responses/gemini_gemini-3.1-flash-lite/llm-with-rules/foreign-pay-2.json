@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b82159e0dc28cbc7",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage for San Francisco on that date is $19.61 per hour. The offered pay is CAD 25.00 per hour. Assuming the currency is intended to be USD (as the location is California and the context is a US-based law office), $25.00 exceeds the $19.61 requirement. If the pay is actually in Canadian Dollars, the conversion rate to USD is not provided, making it impossible to determine if it meets the $19.61 USD requirement. Given the ambiguity of the currency, the status is needs_info.",
+  "required_rate": "$19.61",
+  "verdict": "needs_info"
+ },
+ "seconds": 4.23
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0f8385fc8008e4c8",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. As of July 1, 2026, the San Francisco minimum wage is $19.07 per hour. The employer is offering $16.50 per hour. While the employer mentions tips, California law (and San Francisco ordinance) does not allow tip credits to count toward the minimum wage; the base hourly rate must meet the minimum wage requirement. Since $16.50 is below the $19.07 mandate, this is a violation.",
+  "required_rate": "$19.07",
+  "verdict": "violation"
+ },
+ "seconds": 1.17
+}

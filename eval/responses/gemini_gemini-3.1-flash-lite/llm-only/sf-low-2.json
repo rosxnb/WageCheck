@@ -1,0 +1,9 @@
+{
+ "fingerprint": "e5af474847c1e197",
+ "answer": {
+  "reasoning": "The employee works in San Francisco, CA. As of 2026, the San Francisco minimum wage is adjusted annually based on the Consumer Price Index. While the exact 2026 rate is not explicitly provided in the prompt, the San Francisco minimum wage has been significantly higher than $17.50/hr for several years (e.g., $18.67/hr in 2025). Therefore, $17.50/hr is below the likely applicable San Francisco minimum wage for 2026.",
+  "required_rate": "San Francisco minimum wage (2026)",
+  "verdict": "violation"
+ },
+ "seconds": 1.49
+}

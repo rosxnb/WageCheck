@@ -1,0 +1,9 @@
+{
+ "fingerprint": "47c2ac095514bb02",
+ "answer": {
+  "reasoning": "The worker is based in San Francisco, California, and works 40 hours per week. As of November 16, 2026, the California state minimum wage is $16.90 per hour. The San Francisco city minimum wage as of July 1, 2026, is $19.61 per hour. Since the worker is based in San Francisco, the city rate applies to hours worked in the city. The offer of $18.50 per hour is below the San Francisco minimum wage of $19.61. While the document states the worker visits other towns, the San Francisco rate applies to any work performed within the city, and the offered rate is insufficient for work performed in San Francisco.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 1.41
+}

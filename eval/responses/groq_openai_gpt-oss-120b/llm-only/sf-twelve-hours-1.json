@@ -1,0 +1,9 @@
+{
+ "fingerprint": "5e3e9ed5ccc4b4f7",
+ "answer": {
+  "reasoning": "The employee is paid $18.00/hour. Federal minimum ($7.25) and California state minimum (≈$16.50 in 2026) are both lower, so the pay meets those. The employee works 12 hours per week in San Francisco, where the city minimum wage in 2026 depends on employer size: $17.07 for 1‑25 employees, $17.57 for 26‑50, $18.07 for 51‑99, and $18.57 for 100+ employees. The document does not state the number of employees at Halden & Pike, so we cannot determine which city minimum applies. Without that fact we cannot decide if $18.00 meets the San Francisco minimum. Therefore additional information is required.",
+  "required_rate": null,
+  "verdict": "needs_info"
+ },
+ "seconds": 6.33
+}

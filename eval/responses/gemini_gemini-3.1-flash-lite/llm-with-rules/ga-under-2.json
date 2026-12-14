@@ -1,0 +1,9 @@
+{
+ "fingerprint": "65cd22d2c656692f",
+ "answer": {
+  "reasoning": "The worker is employed in Atlanta, Georgia. Georgia does not have a state minimum wage, so the federal minimum wage of $7.25 per hour applies. The offered pay is $6.00 per hour, which is below the federal minimum wage.",
+  "required_rate": "7.25",
+  "verdict": "violation"
+ },
+ "seconds": 1.85
+}

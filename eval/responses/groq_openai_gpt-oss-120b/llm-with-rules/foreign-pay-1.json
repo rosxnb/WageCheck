@@ -1,0 +1,9 @@
+{
+ "fingerprint": "da0292b47992d9cc",
+ "answer": {
+  "reasoning": "The work date is 11/16/2026, so the applicable rates are: Federal minimum wage $7.25/hr (always a floor); California state minimum wage $16.90/hr (effective 2026-01-01); San Francisco city minimum wage $19.61/hr (effective 2026-07-01). In California the employee must be paid the highest of these, i.e., $19.61 per hour. The employee’s base pay is listed as CAD 25.00 per hour. All minimum‑wage rates we have are expressed in US dollars, and no exchange rate or indication that the CAD amount is equivalent to a specific USD amount is provided. Without knowing the USD value of the CAD 25.00 hourly wage, we cannot determine whether it meets or exceeds the $19.61 required rate. Therefore a factual piece of information (the conversion or the currency of the wage) is missing.",
+  "required_rate": "$19.61 per hour",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.52
+}

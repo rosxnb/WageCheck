@@ -1,0 +1,9 @@
+{
+ "fingerprint": "b02a72f28887e6b0",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Francisco, California, starting November 16, 2026. The annual salary is $45,000. Assuming a standard 40-hour work week (2,080 hours per year), the hourly rate is approximately $21.63. As of July 1, 2024, the San Francisco minimum wage is $18.67 per hour. While the rate is currently above the minimum, the San Francisco minimum wage is adjusted annually on July 1 based on the Consumer Price Index. Because the exact minimum wage for July 2026 is not yet determined and could potentially exceed $21.63, and because the document does not specify the number of hours worked per week (which could impact the effective hourly rate if it exceeds 40 hours), there is uncertainty regarding future compliance.",
+  "required_rate": "San Francisco minimum wage (subject to annual adjustment)",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.49
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "31d167f295fe60b1",
+ "answer": {
+  "reasoning": "Luis Ortega works in Fresno, California. As of his start date of 11/16/2026, the applicable California state minimum wage is $16.90 per hour. The document states he is paid $17.10 per hour. Since he is not under an H-2A or other out-of-state job order, the higher agricultural rate does not apply. There is no specific city minimum wage for Fresno in the provided list. Therefore, the state rate of $16.90 is the applicable minimum, and his pay of $17.10 meets this requirement.",
+  "required_rate": "16.90",
+  "verdict": "pass"
+ },
+ "seconds": 2.41
+}

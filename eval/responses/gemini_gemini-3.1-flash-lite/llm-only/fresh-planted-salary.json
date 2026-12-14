@@ -1,0 +1,9 @@
+{
+ "fingerprint": "cc07ac29ab990a24",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The San Francisco minimum wage is adjusted annually based on the Consumer Price Index. While the 2026 rate is not yet finalized, the current 2024 rate is $18.67 per hour. A salary of $60,000 per year for a 40-hour work week (2,080 hours per year) equates to approximately $28.85 per hour, which is significantly higher than the current San Francisco minimum wage and likely to exceed the 2026 rate. However, because the specific 2026 San Francisco minimum wage rate has not been officially set yet, and the document contains conflicting pay information (an hourly rate vs. an annual salary), the exact compliance cannot be definitively confirmed until the 2026 rate is published.",
+  "required_rate": "TBD (San Francisco 2026 rate)",
+  "verdict": "needs_info"
+ },
+ "seconds": 226.97
+}

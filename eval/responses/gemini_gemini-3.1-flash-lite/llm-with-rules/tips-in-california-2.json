@@ -1,0 +1,9 @@
+{
+ "fingerprint": "66e6e898b22ba114",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage for San Francisco on that date is $19.61 per hour. California law does not allow tips to count toward the minimum wage. The offered pay of $17.00 per hour is below the San Francisco minimum wage of $19.61 per hour.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 3.25
+}

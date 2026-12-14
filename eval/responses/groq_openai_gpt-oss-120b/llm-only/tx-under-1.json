@@ -1,0 +1,9 @@
+{
+ "fingerprint": "99fffcc4c06d4c59",
+ "answer": {
+  "reasoning": "The employee is nonexempt and works in Austin, TX. Federal minimum wage is $7.25/hr and Texas follows the federal rate. Austin has no higher local minimum wage. The employee’s base pay is $7.00/hr, which is below the required $7.25/hr, so the wage violates the applicable minimum wage law.",
+  "required_rate": "$7.25/hr",
+  "verdict": "violation"
+ },
+ "seconds": 1.15
+}

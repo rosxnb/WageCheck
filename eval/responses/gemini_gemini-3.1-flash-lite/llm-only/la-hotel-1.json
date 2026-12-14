@@ -1,0 +1,9 @@
+{
+ "fingerprint": "964f134bb1424462",
+ "answer": {
+  "reasoning": "The employee works in Los Angeles, CA. As of 11/16/2026, the Los Angeles city minimum wage for employers with 26 or more employees is $17.28 per hour (effective July 1, 2024, with subsequent annual adjustments based on CPI). The Larkspur Grand is a 320-room hotel, which qualifies as a large employer. The employee's base pay of $20.00/hr exceeds the applicable Los Angeles city minimum wage.",
+  "required_rate": "$17.28/hr",
+  "verdict": "pass"
+ },
+ "seconds": 1.9
+}

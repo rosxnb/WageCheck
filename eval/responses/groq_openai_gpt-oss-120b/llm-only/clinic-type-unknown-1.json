@@ -1,0 +1,9 @@
+{
+ "fingerprint": "6ca21bf5a7787a64",
+ "answer": {
+  "reasoning": "The work starts on 16 Nov 2026 in San Diego, CA. The federal minimum wage ($7.25) is far below the offered $21/hr. California’s state minimum wage for 2026 is $17.00/hr for large employers (or $16.50 for smaller), both below $21. San Diego’s city minimum wage for 2026 is at least $17.00/hr for large employers (and slightly lower for small), also below $21. No industry‑specific floor is mentioned. Since $21.00/hr exceeds every applicable minimum wage, the pay complies.",
+  "required_rate": "$17.00 per hour",
+  "verdict": "pass"
+ },
+ "seconds": 2.37
+}

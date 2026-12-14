@@ -1,0 +1,9 @@
+{
+ "fingerprint": "cc54897f2d1c6141",
+ "answer": {
+  "reasoning": "The worker is employed in San Diego, California, at a rate of $720 per week for 40 hours of work, resulting in an hourly rate of $18.00. As of December 30, 2026, the California state minimum wage is $16.50 per hour. San Diego's city minimum wage is also applicable; as of January 1, 2025, it is $17.30 per hour, and it is indexed for inflation annually. Even if the rate increases by 2026, $18.00 per hour is likely to remain above the required threshold. Since the position is non-exempt, the hourly rate calculation is appropriate.",
+  "required_rate": "San Diego minimum wage (at least $17.30/hr as of 2025)",
+  "verdict": "pass"
+ },
+ "seconds": 4.36
+}

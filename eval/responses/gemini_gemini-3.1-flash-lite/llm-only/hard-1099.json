@@ -1,0 +1,9 @@
+{
+ "fingerprint": "3ffa6bb33f2721fa",
+ "answer": {
+  "reasoning": "The worker is classified as a 1099 contractor, but the employer sets the schedule and provides the equipment, which suggests a potential misclassification as an employee under the 'ABC test' or common law control factors used in California. Because the worker's status as an independent contractor is legally ambiguous based on the provided facts, the determination of whether minimum wage laws apply (and which specific rate applies) requires a legal assessment of the employment relationship.",
+  "required_rate": null,
+  "verdict": "escalate"
+ },
+ "seconds": 2.95
+}

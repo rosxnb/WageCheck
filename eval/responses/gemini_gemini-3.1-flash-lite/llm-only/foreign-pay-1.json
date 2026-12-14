@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9473f5333cb38c08",
+ "answer": {
+  "reasoning": "The employee is working in San Francisco, CA, where the minimum wage is set by the city. As of 2026, the San Francisco minimum wage is significantly higher than the federal minimum wage. The employee's pay is listed in CAD (Canadian Dollars), but they are working in the US. Assuming the pay is intended to be 25.00 USD, the San Francisco minimum wage for 2026 is projected to be higher than 25.00 USD based on current inflation-adjusted trends, or at the very least, the currency mismatch creates a critical ambiguity. Furthermore, if the pay is literally 25.00 CAD, the exchange rate would place the hourly wage well below the San Francisco minimum wage. Because the currency is specified as CAD for a US-based job, it is impossible to confirm if the pay meets the local requirement.",
+  "required_rate": "San Francisco Minimum Wage (2026)",
+  "verdict": "needs_info"
+ },
+ "seconds": 3.38
+}

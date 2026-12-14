@@ -1,0 +1,9 @@
+{
+ "fingerprint": "2eef7af9dd108786",
+ "answer": {
+  "reasoning": "The employee works in San Antonio, Texas. Texas does not have a state minimum wage and adopts the federal minimum wage of $7.25 per hour. The employee's base pay is $6.50 per hour, which is below the federal minimum wage of $7.25 per hour. Therefore, the pay is a violation of federal law.",
+  "required_rate": "$7.25",
+  "verdict": "violation"
+ },
+ "seconds": 5.31
+}

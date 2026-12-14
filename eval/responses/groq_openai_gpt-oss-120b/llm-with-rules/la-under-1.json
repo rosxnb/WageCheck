@@ -1,0 +1,9 @@
+{
+ "fingerprint": "68472b8cd352779c",
+ "answer": {
+  "reasoning": "The employee works in Los Angeles, CA starting 11/16/2026. The applicable minimum wages are: Federal $7.25 (floor), California state $16.90 (effective 2026‑01‑01), and Los Angeles city $18.42 (effective 2026‑07‑01). The highest applicable rate is the Los Angeles city minimum of $18.42 per hour. The employee’s base pay is $18.00 per hour, which is below $18.42, so the wage violates the minimum‑wage laws.",
+  "required_rate": "$18.42 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 1.52
+}

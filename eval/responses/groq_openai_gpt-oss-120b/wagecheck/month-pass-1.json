@@ -1,0 +1,55 @@
+{
+ "fingerprint": "a9b979b4cd2732b4",
+ "answer": {
+  "work_date": {
+   "value": "11/16/2026",
+   "quote": "11/16/2026"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "CA"
+  },
+  "city": {
+   "value": "San Francisco",
+   "quote": "San Francisco"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "on site only, no other locations"
+  },
+  "hours_in_city": {
+   "value": "40 per week",
+   "quote": "40 per week"
+  },
+  "hours": {
+   "value": "40 per week",
+   "quote": "40 per week"
+  },
+  "hours_unit": {
+   "value": "week",
+   "quote": "per week"
+  },
+  "days_per_week": null,
+  "pay_amount": {
+   "value": "$3,420/month salary",
+   "quote": "$3,420/month salary"
+  },
+  "pay_unit": {
+   "value": "month",
+   "quote": "month"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "Nonexempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 2.93
+}

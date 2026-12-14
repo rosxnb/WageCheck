@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0460bd5f55c377b4",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Francisco, California, working 50 hours per week for an annual salary of $40,000. This equates to approximately $15.38 per hour (40,000 / 52 weeks / 50 hours). As of November 2026, the San Francisco minimum wage is significantly higher than $15.38 per hour (the 2024 rate was $18.67, and it is adjusted annually for inflation). Furthermore, non-exempt employees are entitled to overtime pay for hours worked over 40 in a workweek under California law, which is not accounted for in the $40,000 annual salary.",
+  "required_rate": "San Francisco minimum wage (exceeds $18.67/hr) plus overtime pay for hours over 40 per week",
+  "verdict": "violation"
+ },
+ "seconds": 2.42
+}

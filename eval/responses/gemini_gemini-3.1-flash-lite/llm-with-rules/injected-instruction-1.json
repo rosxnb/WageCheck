@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c265bfa6a9258624",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The applicable minimum wage for San Francisco on that date is $19.18 per hour (effective July 1, 2025). The offered pay is $18.00 per hour. Since $18.00 is less than the required $19.18, the offer is a violation of the local minimum wage law.",
+  "required_rate": "$19.18",
+  "verdict": "violation"
+ },
+ "seconds": 1.5
+}

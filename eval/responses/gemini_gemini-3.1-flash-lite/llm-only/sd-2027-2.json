@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0b95dda295e62e37",
+ "answer": {
+  "reasoning": "The employee works in San Diego, California. As of January 2027, the San Diego city minimum wage is $17.75 per hour (effective January 1, 2027). Since the employee's base pay is $17.75 per hour, it meets the city's minimum wage requirement.",
+  "required_rate": "$17.75/hr",
+  "verdict": "pass"
+ },
+ "seconds": 1.05
+}

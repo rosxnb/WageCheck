@@ -1,0 +1,9 @@
+{
+ "fingerprint": "459564f2c949f131",
+ "answer": {
+  "reasoning": "The employee is non‑exempt and is paid $18.00 per hour. The federal minimum wage is $7.25/hr, which is far lower. California’s state minimum wage in 2026 is $17.00/hr. Los Angeles city’s minimum wage in 2026 is $17.50/hr for larger employers and $16.80/hr for smaller ones; both are below $18.00/hr. No industry‑specific higher minimum applies to a law office. Therefore the $18.00/hr rate satisfies every applicable minimum wage.",
+  "required_rate": "$17.50 per hour (Los Angeles city minimum for larger employers)",
+  "verdict": "pass"
+ },
+ "seconds": 3.47
+}

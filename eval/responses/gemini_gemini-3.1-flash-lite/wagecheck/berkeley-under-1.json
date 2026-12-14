@@ -1,0 +1,52 @@
+{
+ "fingerprint": "e5624e34684756c6",
+ "answer": {
+  "work_date": {
+   "value": "2026-11-16",
+   "quote": "11/16/2026"
+  },
+  "state": {
+   "value": "CA",
+   "quote": "CA"
+  },
+  "city": {
+   "value": "Berkeley",
+   "quote": "Berkeley"
+  },
+  "works_only_in_city": {
+   "value": "yes",
+   "quote": "on site only, no other locations"
+  },
+  "hours_in_city": null,
+  "hours": {
+   "value": "40",
+   "quote": "40"
+  },
+  "hours_unit": {
+   "value": "week",
+   "quote": "week"
+  },
+  "days_per_week": null,
+  "pay_amount": {
+   "value": "19.25",
+   "quote": "$19.25"
+  },
+  "pay_unit": {
+   "value": "hour",
+   "quote": "/hr"
+  },
+  "classification": {
+   "value": "nonexempt",
+   "quote": "Nonexempt"
+  },
+  "tipped": null,
+  "industry": {
+   "value": "other",
+   "quote": "law office"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 3.75
+}

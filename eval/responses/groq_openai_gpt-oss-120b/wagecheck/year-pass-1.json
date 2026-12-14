@@ -1,0 +1,52 @@
+{
+ "fingerprint": "bbc6ff9263afca6f",
+ "answer": {
+  "work_date": {
+   "quote": "First day of work: 11/16/2026",
+   "value": "11/16/2026"
+  },
+  "state": {
+   "quote": "Work location: San Francisco, CA (on site only, no other locations).",
+   "value": "CA"
+  },
+  "city": {
+   "quote": "Work location: San Francisco, CA (on site only, no other locations).",
+   "value": "San Francisco"
+  },
+  "works_only_in_city": {
+   "quote": "Work location: San Francisco, CA (on site only, no other locations).",
+   "value": "yes"
+  },
+  "hours_in_city": null,
+  "hours": {
+   "quote": "Hours: 40 per week.",
+   "value": "40 per week"
+  },
+  "hours_unit": {
+   "quote": "Hours: 40 per week.",
+   "value": "week"
+  },
+  "days_per_week": null,
+  "pay_amount": {
+   "quote": "Base pay: $42,000 per year",
+   "value": "$42,000 per year"
+  },
+  "pay_unit": {
+   "quote": "Base pay: $42,000 per year",
+   "value": "year"
+  },
+  "classification": {
+   "quote": "FLSA status: Nonexempt",
+   "value": "nonexempt"
+  },
+  "tipped": null,
+  "industry": {
+   "quote": "Employer: Halden & Pike, a law office",
+   "value": "not_stated"
+  },
+  "chain_locations": null,
+  "health_facility": null,
+  "agricultural_job_order": null
+ },
+ "seconds": 2.85
+}

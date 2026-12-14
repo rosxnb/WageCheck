@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9779902c437f296c",
+ "answer": {
+  "reasoning": "Mei Tanaka works at a dialysis clinic in San Francisco. As of 11/16/2026, the California health care rate for dialysis clinics is $25.00/hr. The San Francisco city minimum wage as of 11/16/2026 is $19.61/hr. California law requires the worker to receive the highest of the applicable rates. Since $25.00/hr is higher than the San Francisco rate and the state general rate, the required rate is $25.00/hr. The employee's base pay is $24.00/hr, which is below the required $25.00/hr.",
+  "required_rate": "$25.00",
+  "verdict": "violation"
+ },
+ "seconds": 3.6
+}

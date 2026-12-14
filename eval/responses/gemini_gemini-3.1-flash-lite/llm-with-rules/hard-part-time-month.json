@@ -1,0 +1,9 @@
+{
+ "fingerprint": "14c21a0f0569ca4b",
+ "answer": {
+  "reasoning": "The worker is non-exempt and works in San Francisco. The salary is $1,700 per month. To find the hourly rate, we convert the monthly salary to a weekly salary: ($1,700 * 12) / 52 = $392.31 per week. Since the worker works 20 hours per week, the hourly rate is $392.31 / 20 = $19.62 per hour. As of November 16, 2026, the San Francisco minimum wage is $19.61 per hour. The pay of $19.62 meets the San Francisco rate of $19.61 and the California state rate of $16.90.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 1.87
+}

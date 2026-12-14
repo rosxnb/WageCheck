@@ -1,0 +1,9 @@
+{
+ "fingerprint": "2dc95bee0e74c53d",
+ "answer": {
+  "reasoning": "Luis Ortega works in California. As of 11/16/2026, the California state minimum wage is $16.90 per hour. He also works 1 hour per week in San Francisco. San Francisco's minimum wage as of 11/16/2026 is $19.61 per hour (effective 07/01/2026). Under San Francisco law, the city rate applies to hours worked within the city. For the 1 hour worked in San Francisco, he must be paid at least $19.61. His base pay is $18.00 per hour, which is below the San Francisco rate for that hour. Therefore, his pay is a violation of the San Francisco minimum wage requirement.",
+  "required_rate": "$19.61 for hours worked in San Francisco; $16.90 for other hours in California",
+  "verdict": "violation"
+ },
+ "seconds": 1.72
+}

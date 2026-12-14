@@ -1,0 +1,9 @@
+{
+ "fingerprint": "dd154bc0069de5bb",
+ "answer": {
+  "reasoning": "The employee works in San Jose, CA starting 01/11/2027 and is non‑exempt. Federal minimum wage is $7.25/hr. California’s state minimum wage for 2027 is $17.50/hr (scheduled increase). San Jose’s city minimum wage for 2027 is $18.50/hr, which is higher than both federal and state rates. No industry‑specific higher wage applies to a law office. The employee’s base pay is $18.60/hr, which exceeds the applicable $18.50/hr city minimum. Therefore the wage meets all applicable minimums.",
+  "required_rate": "$18.50/hr",
+  "verdict": "pass"
+ },
+ "seconds": 4.94
+}

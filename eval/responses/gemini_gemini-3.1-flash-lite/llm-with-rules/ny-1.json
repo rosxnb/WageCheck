@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0298aba8aa6be0c8",
+ "answer": {
+  "reasoning": "The worker is employed in Albany, New York. The provided rate list only contains federal, California, and specific California city rates. Since the worker is in New York, and the provided data does not include New York state or local minimum wage rates, it is impossible to determine if the $15.00 per hour pay meets the applicable minimum wage requirements.",
+  "required_rate": null,
+  "verdict": "needs_info"
+ },
+ "seconds": 4.41
+}

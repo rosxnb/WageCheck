@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9577ce797985b7fc",
+ "answer": {
+  "reasoning": "The worker is employed in Austin, Texas. Texas does not have a state minimum wage and adopts the federal minimum wage of $7.25 per hour. The offered pay is $7.00 per hour, which is below the federal minimum wage of $7.25 per hour.",
+  "required_rate": "$7.25",
+  "verdict": "violation"
+ },
+ "seconds": 7.54
+}

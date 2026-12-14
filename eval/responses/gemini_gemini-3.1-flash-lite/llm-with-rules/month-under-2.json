@@ -1,0 +1,9 @@
+{
+ "fingerprint": "4c68626006130d6f",
+ "answer": {
+  "reasoning": "Luis Ortega is a nonexempt employee in San Francisco, CA. His monthly salary of $3,380 is converted to a weekly rate by multiplying by 12 and dividing by 52, resulting in $780 per week. For a 40-hour work week, this equals $19.50 per hour. As of 11/16/2026, the San Francisco minimum wage is $19.61 per hour (effective 07/01/2026). Since $19.50 is less than $19.61, the pay is a violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 2.16
+}

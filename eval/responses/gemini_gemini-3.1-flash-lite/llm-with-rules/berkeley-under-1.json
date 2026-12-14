@@ -1,0 +1,9 @@
+{
+ "fingerprint": "0ced2ad79f24208f",
+ "answer": {
+  "reasoning": "Mei Tanaka works in Berkeley, CA, starting 11/16/2026. The applicable minimum wage for Berkeley as of 11/16/2026 is $19.61 per hour. Her base pay is $19.25 per hour. Since $19.25 is less than $19.61, her pay is below the required minimum wage.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 7.18
+}

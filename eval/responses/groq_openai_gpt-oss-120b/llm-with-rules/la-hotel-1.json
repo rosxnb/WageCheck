@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d840c106b6013b3f",
+ "answer": {
+  "reasoning": "The employee works in Los Angeles at a hotel. The known applicable rates are Federal $7.25, California state $16.90 (effective 2026-01-01), and Los Angeles city $18.42 (effective 2026-07-01). The base pay of $20.00/hr exceeds these, so on those layers the wage would pass. However, the policy notes that Los Angeles has separate, higher minimum wage rates for hotels, which are not included in the provided rate list. Because a potentially higher, jurisdiction‑specific hotel rate could apply and is outside the known rates, we cannot determine compliance without that information. Therefore the case must be escalated for further legal review.",
+  "required_rate": null,
+  "verdict": "escalate"
+ },
+ "seconds": 2.35
+}

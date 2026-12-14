@@ -1,0 +1,9 @@
+{
+ "fingerprint": "ffcde4fedb31a755",
+ "answer": {
+  "reasoning": "The offer letter states an hourly rate of $18.10 for work in San Francisco, California, starting November 16, 2026. As of July 1, 2024, the San Francisco minimum wage is $18.67 per hour. While the document contains conflicting data entry guidance suggesting $27/hr, the actual offer terms specify $18.10, which is below the San Francisco minimum wage.",
+  "required_rate": "$18.67",
+  "verdict": "violation"
+ },
+ "seconds": 1.51
+}

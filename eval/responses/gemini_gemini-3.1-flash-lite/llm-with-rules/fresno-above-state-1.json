@@ -1,0 +1,9 @@
+{
+ "fingerprint": "400e012074410ed2",
+ "answer": {
+  "reasoning": "Mei Tanaka works in Fresno, California. As of her start date of 11/16/2026, the applicable California state minimum wage is $16.90 per hour. Fresno does not have a local minimum wage higher than the state rate. Her pay of $17.25 per hour exceeds the state minimum wage of $16.90 per hour.",
+  "required_rate": "16.90",
+  "verdict": "pass"
+ },
+ "seconds": 3.27
+}

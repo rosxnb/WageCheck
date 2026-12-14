@@ -1,0 +1,9 @@
+{
+ "fingerprint": "9a03a80d88c93717",
+ "answer": {
+  "reasoning": "The worker is in San Francisco, CA, working 40 hours per week (173.33 hours per month). The monthly salary of $3,420 equates to approximately $19.73 per hour. As of November 2026, the San Francisco minimum wage is significantly higher than the federal minimum wage. While the exact 2026 rate is subject to annual inflation adjustments, the San Francisco minimum wage has been well above $18.00 per hour for several years. $19.73 per hour is likely below the San Francisco minimum wage for 2026, which is projected to exceed $20.00 per hour based on historical trends and CPI adjustments. Therefore, this is a violation.",
+  "required_rate": "San Francisco Minimum Wage (2026)",
+  "verdict": "violation"
+ },
+ "seconds": 3.04
+}

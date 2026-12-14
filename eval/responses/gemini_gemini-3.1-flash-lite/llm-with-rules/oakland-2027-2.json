@@ -1,0 +1,9 @@
+{
+ "fingerprint": "e455cf9006acbe04",
+ "answer": {
+  "reasoning": "Luis Ortega works in Oakland, CA, starting 02/01/2027. The applicable minimum wage rates for Oakland in 2027 are not provided in the provided list (the list only covers Oakland through 2026-12-31). However, the California state minimum wage for 2027 is $17.40. Since the worker is paid $17.45 per hour, he is above the state minimum. Because the Oakland rate for 2027 is not provided, and the worker is in a city with its own minimum wage ordinance, I cannot confirm if the pay meets the local requirement for 2027.",
+  "required_rate": "needs_info",
+  "verdict": "needs_info"
+ },
+ "seconds": 1.81
+}

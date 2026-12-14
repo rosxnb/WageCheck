@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1ef4676e21a3232d",
+ "answer": {
+  "reasoning": "The worker is employed in California. For the 12 hours worked in San Francisco, the applicable rate as of November 2026 is the San Francisco minimum wage of $19.61 per hour. For the remaining 28 hours worked elsewhere in California, the applicable rate is the California state minimum wage of $16.90 per hour. The employer is paying $18.00 per hour for all hours. Since $18.00 is less than the $19.61 required for the hours worked in San Francisco, the pay is a violation of the local minimum wage.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 6.0
+}

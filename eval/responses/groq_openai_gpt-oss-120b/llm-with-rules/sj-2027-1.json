@@ -1,0 +1,9 @@
+{
+ "fingerprint": "d6a0e5eb7c619e16",
+ "answer": {
+  "reasoning": "The employee works in San José, CA on 01/11/2027. The applicable minimum wages are: Federal $7.25 (floor), California state $17.40 (effective 2027‑01‑01), and San José city $19.00 (effective 2027‑01‑01). The highest required rate is the city rate of $19.00 per hour. The employee’s base pay is $18.60/hr, which is below $19.00, so the wage violates the minimum‑wage law.",
+  "required_rate": "$19.00 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 1.29
+}

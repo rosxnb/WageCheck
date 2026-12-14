@@ -1,0 +1,9 @@
+{
+ "fingerprint": "e931050723638086",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. As of July 1, 2026, the San Francisco minimum wage is $19.07 per hour. The offered pay of $15.00 per hour is below this rate. The contract clause attempting to waive the minimum wage is legally unenforceable under California and federal labor law.",
+  "required_rate": "$19.07",
+  "verdict": "violation"
+ },
+ "seconds": 6.3
+}

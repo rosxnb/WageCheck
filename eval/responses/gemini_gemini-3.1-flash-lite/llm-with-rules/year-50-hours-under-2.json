@@ -1,0 +1,9 @@
+{
+ "fingerprint": "fbe807655535f73d",
+ "answer": {
+  "reasoning": "The worker is a non-exempt employee in San Francisco, California, working 50 hours per week for an annual salary of $40,000. In California, a non-exempt salary only covers non-overtime hours (up to 40 hours per week). Therefore, the $40,000 salary must be evaluated against the 40-hour work week. $40,000 divided by 52 weeks equals $769.23 per week. $769.23 divided by 40 hours equals $19.23 per hour. The applicable minimum wage in San Francisco as of November 2026 is $19.61 per hour. Since $19.23 is less than $19.61, the pay is a violation.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 15.52
+}

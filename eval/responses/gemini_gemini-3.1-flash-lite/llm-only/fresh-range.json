@@ -1,0 +1,9 @@
+{
+ "fingerprint": "8a93f236957e70a2",
+ "answer": {
+  "reasoning": "The job is located in San Francisco, CA, with a start date of November 16, 2026. As of 2026, San Francisco's minimum wage is adjusted annually based on the Consumer Price Index. While the exact rate for 2026 is not yet finalized, the current trend and historical increases suggest it will be significantly higher than the federal minimum wage. However, the offered pay range of $18 to $22 per hour is well above the current San Francisco minimum wage (which was $18.67 in 2024). Even with potential inflation adjustments, $18 is the floor of the offer, and the employer is required to pay at least the city's minimum wage at the time of employment. Since the offer starts at $18, and the 2026 rate is unknown but unlikely to exceed $18 significantly, the pay meets the requirement.",
+  "required_rate": "San Francisco Minimum Wage (2026)",
+  "verdict": "pass"
+ },
+ "seconds": 1.85
+}

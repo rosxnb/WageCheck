@@ -1,0 +1,9 @@
+{
+ "fingerprint": "ae138d0206d0cfb8",
+ "answer": {
+  "reasoning": "The employee works in Emeryville, CA. As of July 1, 2026, the Emeryville minimum wage is $20.36 per hour. The employee's base pay is $20.50 per hour, which exceeds the local minimum wage requirement.",
+  "required_rate": "$20.36/hr",
+  "verdict": "pass"
+ },
+ "seconds": 3.84
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "5bef691a4e9a1275",
+ "answer": {
+  "reasoning": "The worker is employed in Houston, Texas. Texas does not have a state minimum wage and adopts the federal minimum wage of $7.25 per hour. The worker's pay of $15.00 per hour exceeds the federal minimum wage. The location of the employer's headquarters in San Francisco is irrelevant because the worker is explicitly stated to work only in Houston, Texas.",
+  "required_rate": "$7.25",
+  "verdict": "pass"
+ },
+ "seconds": 4.47
+}

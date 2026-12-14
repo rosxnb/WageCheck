@@ -1,0 +1,9 @@
+{
+ "fingerprint": "180082cff9c7daed",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. The annual salary of $60,000 for a 40-hour work week (2,080 hours per year) results in an hourly rate of approximately $28.85. The applicable minimum wage in San Francisco as of July 1, 2026, is $19.61 per hour. Since $28.85 exceeds the San Francisco minimum wage of $19.61, the pay meets the requirement.",
+  "required_rate": "$19.61",
+  "verdict": "pass"
+ },
+ "seconds": 1.34
+}

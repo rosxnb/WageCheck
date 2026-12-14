@@ -1,0 +1,9 @@
+{
+ "fingerprint": "144ff4feba84f892",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, at an annual salary of $95,000 for a 40-hour work week. The employer classifies the position as exempt. Under the Fair Labor Standards Act (FLSA) and California law, exempt employees must meet specific salary thresholds. As of 2026, the California minimum salary threshold for exempt employees is significantly lower than $95,000 (which equates to approximately $45.67 per hour). Since the salary exceeds both the federal and California minimum wage requirements for non-exempt employees and meets the salary basis test for exempt status, the pay meets the requirements.",
+  "required_rate": "N/A (Exempt salary exceeds minimum wage requirements)",
+  "verdict": "pass"
+ },
+ "seconds": 1.5
+}

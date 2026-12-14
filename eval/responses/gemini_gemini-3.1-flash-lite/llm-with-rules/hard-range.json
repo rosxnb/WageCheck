@@ -1,0 +1,9 @@
+{
+ "fingerprint": "4ae2616f09645998",
+ "answer": {
+  "reasoning": "The worker is based in San Francisco, CA. As of November 16, 2026, the San Francisco minimum wage is $19.61 per hour. The job posting offers a range starting at $19.00 per hour. Since $19.00 is below the applicable San Francisco city rate of $19.61, the offer violates the local minimum wage requirement.",
+  "required_rate": "19.61",
+  "verdict": "violation"
+ },
+ "seconds": 1.69
+}

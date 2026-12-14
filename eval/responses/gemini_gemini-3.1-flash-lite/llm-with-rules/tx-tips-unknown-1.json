@@ -1,0 +1,9 @@
+{
+ "fingerprint": "fed09f917c782f0a",
+ "answer": {
+  "reasoning": "The worker is employed in San Antonio, Texas. Texas does not have a state minimum wage and adopts the federal minimum wage of $7.25 per hour. The offered pay of $6.50 per hour is below the federal minimum wage of $7.25 per hour.",
+  "required_rate": "7.25",
+  "verdict": "violation"
+ },
+ "seconds": 1.79
+}

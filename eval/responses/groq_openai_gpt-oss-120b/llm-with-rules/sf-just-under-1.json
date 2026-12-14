@@ -1,0 +1,9 @@
+{
+ "fingerprint": "2aa8cb54fa8cb024",
+ "answer": {
+  "reasoning": "The employee works in San Francisco, CA on 11/16/2026. The applicable minimum wages are: Federal $7.25 (floor), California state $16.90 (effective 2026‑01‑01), and San Francisco $19.61 (effective 2026‑07‑01). The highest applicable rate is the San Francisco rate of $19.61 per hour. The employee’s base pay is $19.50/hr, which is below $19.61, and there is no indication of a union contract waiving the city rate. Therefore the pay violates the minimum wage requirements.",
+  "required_rate": "$19.61",
+  "verdict": "violation"
+ },
+ "seconds": 1.43
+}

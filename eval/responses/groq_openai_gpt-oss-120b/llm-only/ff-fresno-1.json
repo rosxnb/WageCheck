@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1866f71dd80909cb",
+ "answer": {
+  "reasoning": "The job is in Fresno, California, starting 16 November 2026 with a non‑exempt hourly rate of $18.00. Federal minimum wage ($7.25) is far lower. California’s state minimum wage in 2026 is $17.00 for employers with 26+ employees and $16.50 for smaller employers; both are below $18.00. Fresno’s city minimum wage is below the state level (approximately $15.00‑$15.50), also below $18.00. No industry‑specific higher floor applies to a counter‑service restaurant. Therefore the $18.00 rate satisfies every applicable minimum wage.",
+  "required_rate": "$17.00",
+  "verdict": "pass"
+ },
+ "seconds": 2.0
+}

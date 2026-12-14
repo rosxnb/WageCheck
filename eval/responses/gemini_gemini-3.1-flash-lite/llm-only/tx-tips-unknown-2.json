@@ -1,0 +1,9 @@
+{
+ "fingerprint": "6f5bd2764e5ee977",
+ "answer": {
+  "reasoning": "The employee works in San Antonio, Texas. Texas follows the federal minimum wage of $7.25 per hour. San Antonio does not have a local minimum wage ordinance that exceeds the federal rate. The employee's base pay is $6.50 per hour, which is below the federal minimum wage of $7.25 per hour.",
+  "required_rate": "$7.25/hr",
+  "verdict": "violation"
+ },
+ "seconds": 5.25
+}

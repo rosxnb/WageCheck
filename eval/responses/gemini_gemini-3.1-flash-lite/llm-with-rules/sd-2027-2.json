@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1f4892ae54a5aaee",
+ "answer": {
+  "reasoning": "Luis Ortega works in San Diego, California. As of January 11, 2027, the applicable minimum wage for San Diego is $18.35 per hour. The employer is paying $17.75 per hour, which is below the required city minimum wage.",
+  "required_rate": "$18.35",
+  "verdict": "violation"
+ },
+ "seconds": 6.6
+}

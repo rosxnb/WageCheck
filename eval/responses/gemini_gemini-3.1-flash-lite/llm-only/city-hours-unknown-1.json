@@ -1,0 +1,9 @@
+{
+ "fingerprint": "7a0adc424ada33a5",
+ "answer": {
+  "reasoning": "The worker is based in San Francisco, California, starting November 16, 2026. As of 2026, the San Francisco minimum wage is significantly higher than the federal minimum wage. While the exact 2026 San Francisco rate is subject to annual inflation adjustments, it is historically well above $18.50 per hour (e.g., the 2024 rate was $18.07, and it is indexed to CPI). However, because the specific 2026 rate has not yet been finalized or published by the city, and the worker travels to other towns with potentially different rates, it is impossible to confirm if $18.50 meets the specific legal requirement for that future date.",
+  "required_rate": "San Francisco minimum wage for 2026",
+  "verdict": "needs_info"
+ },
+ "seconds": 2.83
+}

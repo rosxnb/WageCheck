@@ -1,0 +1,9 @@
+{
+ "fingerprint": "31dce5a946593767",
+ "answer": {
+  "reasoning": "The worker is employed in San Francisco, California, starting November 16, 2026. As of July 1, 2024, the San Francisco minimum wage is $18.67 per hour. The worker's starting pay is $18.00 per hour, which is below the San Francisco minimum wage. While the rate increases to $20.00 after 60 days, the initial rate is a violation of the city's minimum wage ordinance.",
+  "required_rate": "$18.67 per hour",
+  "verdict": "violation"
+ },
+ "seconds": 0.9
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "c75abd1dc08ac204",
+ "answer": {
+  "reasoning": "The work date is 11/16/2026 in Fresno, CA. Federal minimum wage ($7.25) is far lower. California’s state minimum wage in 2026 is $17.00 per hour for all employers. Fresno’s city minimum is not higher than the state level, and there is no industry‑specific floor for law offices. The employee’s stated base pay is $17.25/hr, which exceeds the $17.00 required rate. However, the document also notes a health‑plan employee share of $85.00, but does not specify whether this amount is deducted per pay period, per month, or otherwise. Under California law, any mandatory deductions cannot bring the employee’s net hourly earnings below the minimum wage. Because the frequency and impact of the $85 deduction on the hourly rate are unclear, we cannot determine definitively whether the employee’s take‑home pay stays above $17.00/hr. Therefore, additional information about the deduction schedule is needed.",
+  "required_rate": "$17.00",
+  "verdict": "needs_info"
+ },
+ "seconds": 2.52
+}

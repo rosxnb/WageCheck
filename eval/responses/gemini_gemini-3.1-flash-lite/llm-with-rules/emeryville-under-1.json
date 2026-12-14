@@ -1,0 +1,9 @@
+{
+ "fingerprint": "4686b7990204cecd",
+ "answer": {
+  "reasoning": "The worker is employed in Emeryville, California, starting November 16, 2026. The applicable minimum wage for Emeryville on that date is $20.34 per hour. The offered pay is $20.00 per hour. Since $20.00 is less than the required $20.34, the pay is a violation.",
+  "required_rate": "$20.34",
+  "verdict": "violation"
+ },
+ "seconds": 2.52
+}

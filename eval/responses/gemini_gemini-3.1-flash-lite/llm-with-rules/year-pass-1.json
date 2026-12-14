@@ -1,0 +1,9 @@
+{
+ "fingerprint": "67599b91c814a7ea",
+ "answer": {
+  "reasoning": "Mei Tanaka is a nonexempt employee in San Francisco, CA. Her annual salary of $42,000, working 40 hours per week, equates to an hourly rate of $20.19 ($42,000 / 52 weeks / 40 hours). As of 11/16/2026, the San Francisco minimum wage is $19.61 per hour (effective 07/01/2026 through 06/30/2027). Since $20.19 is greater than the San Francisco rate of $19.61 and the California state rate of $16.90, her pay meets the minimum wage requirements.",
+  "required_rate": "19.61",
+  "verdict": "pass"
+ },
+ "seconds": 1.62
+}

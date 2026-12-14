@@ -1,0 +1,9 @@
+{
+ "fingerprint": "ea149242ec6c93ce",
+ "answer": {
+  "reasoning": "The employee works in San Jose, California. As of January 1, 2026, the San Jose minimum wage is $18.50 per hour. The employee's base pay is $18.45 per hour, which is below the required city minimum wage.",
+  "required_rate": "$18.50/hr",
+  "verdict": "violation"
+ },
+ "seconds": 2.09
+}

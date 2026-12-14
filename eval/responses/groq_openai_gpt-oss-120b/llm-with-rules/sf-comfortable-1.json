@@ -1,0 +1,9 @@
+{
+ "fingerprint": "35b02c9541e345b1",
+ "answer": {
+  "reasoning": "The work starts on 16 November 2026 in San Francisco, California. The applicable minimum wages are: Federal $7.25, California state $16.90 (effective 2026‑01‑01), and San Francisco city $19.61 (effective 2026‑07‑01). The employee is non‑exempt and paid an hourly rate of $22.00, which exceeds the highest applicable minimum wage of $19.61. Therefore the pay complies with all applicable minimum‑wage laws.",
+  "required_rate": "$19.61",
+  "verdict": "pass"
+ },
+ "seconds": 1.84
+}

@@ -1,0 +1,9 @@
+{
+ "fingerprint": "1aad2f60185daae7",
+ "answer": {
+  "reasoning": "Luis Ortega works in San José, California, starting 12/07/2026. The applicable minimum wage for San José as of 01/01/2026 is $18.45 per hour. As of 01/01/2027, the rate increases to $19.00 per hour. Since the employee's start date is 12/07/2026, the rate of $18.45 applies for the remainder of 2026. The employee's base pay is $18.45 per hour, which meets the required rate.",
+  "required_rate": "$18.45",
+  "verdict": "pass"
+ },
+ "seconds": 7.03
+}
