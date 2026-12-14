@@ -1,0 +1,13 @@
+services:
+  wagecheck:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000" # reachable from this machine only, because there is no login
+    env_file:
+      - path: .env
+        required: false # without a key, the samples and the form still work
+    volumes:
+      - decisions:/data
+
+volumes:
+  decisions:
