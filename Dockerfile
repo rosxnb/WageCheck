@@ -22,6 +22,7 @@ USER app
 VOLUME /data
 ENV WAGECHECK_DB=/data/decisions.db WAGECHECK_WEB=/app/web PATH="/app/.venv/bin:$PATH"
 EXPOSE 8000
-HEALTHCHECK --interval=30s --timeout=3s --start-period=5s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s CMD ["python", "-c", "import os, urllib.request; urllib.request.urlopen(f'http://127.0.0.1:{os.environ.get(\"PORT\", \"8000\")}/api/health')"]
 # 0.0.0.0 is inside the container only. compose.yaml publishes the port on this machine alone.
+# The port is 8000 unless the host sets PORT, as Render does.
 CMD ["wagecheck", "serve", "--host", "0.0.0.0"]

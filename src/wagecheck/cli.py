@@ -99,7 +99,8 @@ def main(argv: list[str] | None = None) -> int:
 
     serving = commands.add_parser("serve", help="run the API and web app")
     serving.add_argument("--host", default="127.0.0.1")
-    serving.add_argument("--port", type=int, default=8000)
+    # Hosts such as Render choose the port and pass it in PORT.
+    serving.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8000")))
     serving.set_defaults(run=serve)
 
     args = parser.parse_args(argv)

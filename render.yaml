@@ -1,0 +1,23 @@
+# Render Blueprint for the public demo. Create it in the Render dashboard:
+# New > Blueprint, pick this repository, then paste the API keys when asked.
+services:
+  - type: web
+    name: wagecheck
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      # Limits model reads, keeps decisions in memory and shows each visitor only their own.
+      - key: WAGECHECK_PUBLIC
+        value: "1"
+      - key: WAGECHECK_LLM
+        value: groq
+      - key: GROQ_API_KEY
+        sync: false # entered in the dashboard, never stored in the repository
+      - key: GEMINI_API_KEY
+        sync: false
+      # Render's proxy is the only thing that reaches the app, so trust its X-Forwarded-For
+      # header for the visitor's address. A visitor can still fake it, which is why the
+      # daily total, not the per-visitor share, is what protects the quota.
+      - key: FORWARDED_ALLOW_IPS
+        value: "*"
