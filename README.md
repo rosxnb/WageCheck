@@ -2,6 +2,8 @@
 
 Checks whether a US worker's pay meets the minimum wage, shows the law behind the answer, and says so when it cannot tell.
 
+**Try it: [wagecheck-vvg8.onrender.com](https://wagecheck-vvg8.onrender.com/)** (free hosting, so the first visit can take a minute to wake up)
+
 In compliance, a confident wrong answer is worse than no answer. So a language model only reads the document and copies out facts, each with the words it relied on. Plain, tested code makes the decision.
 
 ![An offer letter with its facts highlighted, the same facts in a form, and the verdict](docs/images/check.png)
@@ -69,7 +71,7 @@ Then open http://localhost:8000. The samples, the form and the payroll audit nee
 
 ## Public demo
 
-`render.yaml` deploys it to [Render](https://render.com)'s free plan: in the dashboard choose **New > Blueprint**, pick the repository, and paste a Groq or Gemini key when asked. The free service sleeps when idle, so the first visit takes about a minute.
+The [live demo](https://wagecheck-vvg8.onrender.com/) runs this way. `render.yaml` deploys it to [Render](https://render.com)'s free plan: in the dashboard choose **New > Blueprint**, pick the repository, and paste a Groq or Gemini key when asked. The free service sleeps when idle, so the first visit takes about a minute.
 
 `WAGECHECK_PUBLIC=1` turns on the public demo, since there is no login:
 
