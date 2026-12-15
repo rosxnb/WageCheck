@@ -213,6 +213,9 @@ ul.notice {
 .notice.good {
   background: var(--pass-field);
 }
+.notice.demo {
+  font-size: 14px;
+}
 
 .samples {
   display: grid;

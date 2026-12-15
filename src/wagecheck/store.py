@@ -72,16 +72,27 @@ class Replay(BaseModel):
 
 
 class DecisionStore:
-    def __init__(self, path: Path) -> None:
-        self._path = path
-        path.parent.mkdir(parents=True, exist_ok=True)
+    """Kept in a SQLite file, or in memory when no path is given.
+
+    The public demo uses memory, so nothing a visitor enters is written to disk.
+    """
+
+    def __init__(self, path: Path | None = None) -> None:
+        if path is None:
+            # A shared-cache memory database lasts while one connection to it is open,
+            # so this one stays open for the store's whole life.
+            self._target, self._uri = f"file:{uuid.uuid4().hex}?mode=memory&cache=shared", True
+            self._keep_alive = sqlite3.connect(self._target, uri=True, check_same_thread=False)
+        else:
+            self._target, self._uri = str(path), False
+            path.parent.mkdir(parents=True, exist_ok=True)
         with self._connect() as db:
             db.executescript(SCHEMA)
 
     @contextmanager
     def _connect(self) -> Iterator[sqlite3.Connection]:
         # One short connection per call: simple, and safe across the API's worker threads.
-        with closing(sqlite3.connect(self._path, timeout=10)) as db, db:
+        with closing(sqlite3.connect(self._target, timeout=10, uri=self._uri)) as db, db:
             db.row_factory = sqlite3.Row
             yield db
 
@@ -121,6 +132,15 @@ class DecisionStore:
         with self._connect() as db:
             rows = db.execute(
                 "SELECT * FROM decisions ORDER BY position DESC LIMIT ?", (limit,)
+            ).fetchall()
+        return [_to_record(row) for row in rows]
+
+    def chosen(self, ids: list[str]) -> list[DecisionRecord]:
+        """Only these decisions, newest first. The public demo shows visitors their own only."""
+        marks = ", ".join("?" * len(ids))
+        with self._connect() as db:
+            rows = db.execute(
+                f"SELECT * FROM decisions WHERE id IN ({marks}) ORDER BY position DESC", ids
             ).fetchall()
         return [_to_record(row) for row in rows]
 

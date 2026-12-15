@@ -29,10 +29,23 @@ def test_latest_comes_first(store):
 
 
 @pytest.mark.parametrize("change", ["UPDATE decisions SET facts = '{}'", "DELETE FROM decisions"])
-def test_the_log_is_append_only(store, change):
-    store.record(FACTS)
-    with sqlite3.connect(store._path) as db, pytest.raises(sqlite3.IntegrityError, match="append"):
+def test_the_log_is_append_only(tmp_path, change):
+    path = tmp_path / "decisions.db"
+    DecisionStore(path).record(FACTS)
+    with sqlite3.connect(path) as db, pytest.raises(sqlite3.IntegrityError, match="append"):
         db.execute(change)
+
+
+def test_a_memory_store_keeps_decisions_between_calls_and_apart_from_others():
+    memory = DecisionStore()
+    saved = memory.record(FACTS)
+    assert memory.get(saved.id) == saved
+    assert DecisionStore().get(saved.id) is None
+
+
+def test_chosen_returns_only_the_named_decisions_newest_first(store):
+    ids = [store.record(FACTS).id for _ in range(3)]
+    assert [r.id for r in store.chosen([ids[0], ids[2], "missing"])] == [ids[2], ids[0]]
 
 
 def test_replay_reports_what_changed(store):

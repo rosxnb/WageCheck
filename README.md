@@ -67,6 +67,16 @@ uv run wagecheck serve
 
 Then open http://localhost:8000. The samples, the form and the payroll audit need no key. To read your own documents, copy `.env.example` to `.env` and add a free Groq or Gemini key. **The text is sent to that provider, so do not use real personal documents.**
 
+## Public demo
+
+`render.yaml` deploys it to [Render](https://render.com)'s free plan: in the dashboard choose **New > Blueprint**, pick the repository, and paste a Groq or Gemini key when asked. The free service sleeps when idle, so the first visit takes about a minute.
+
+`WAGECHECK_PUBLIC=1` turns on the public demo, since there is no login:
+
+- Reading documents with the model is limited per visitor and per day, so strangers cannot use up the free quota. The samples are not limited. `WAGECHECK_READS_PER_VISITOR`, `WAGECHECK_READS_PER_DAY`, `WAGECHECK_CHECKS_PER_VISITOR` and `WAGECHECK_CHECKS_PER_DAY` change the limits.
+- Decisions are kept in memory, never on disk, and lost on restart.
+- Each visitor sees only the decisions made in their own browser.
+
 ## Check it
 
 ```sh

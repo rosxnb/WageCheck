@@ -3,8 +3,9 @@ from pathlib import Path
 import pytest
 from fastapi.testclient import TestClient
 
-from wagecheck.api import app, get_llm, get_store
+from wagecheck.api import Deployment, Limits, app, get_deployment, get_limits, get_llm, get_store
 from wagecheck.extraction.llm import LLMError, LLMNotConfigured, LLMQuotaExceeded
+from wagecheck.limits import DailyLimit
 from wagecheck.store import DecisionStore
 
 FACTS = {
@@ -122,3 +123,47 @@ def test_other_host_names_are_refused(client):
 def test_rates_are_public_with_their_review_state(client):
     body = client.get("/api/rates").json()
     assert {"title", "quote", "url", "reviewed_by"} <= set(body["rates"][0])
+
+
+@pytest.fixture
+def demo():
+    """The public demo with small limits, and a store kept in memory."""
+    store = DecisionStore()
+    app.dependency_overrides[get_store] = lambda: store
+    app.dependency_overrides[get_deployment] = lambda: Deployment(public=True)
+    limits = Limits(reads=DailyLimit("document reads", 2, 3), checks=DailyLimit("checks", 3, 10))
+    app.dependency_overrides[get_limits] = lambda: limits
+    yield TestClient(app)
+    app.dependency_overrides.clear()
+
+
+def test_the_demo_limits_document_reads(demo):
+    use_llm(FakeLLM({}))
+    assert demo.get("/api/deployment").json()["public"] is True
+    for _ in range(2):
+        assert demo.post("/api/extract", json={"text": "Pay"}).status_code == 200
+    refused = demo.post("/api/extract", json={"text": "Pay"})
+    assert refused.status_code == 429
+    assert "your 2 document reads" in refused.json()["detail"]
+
+
+def test_the_demo_limits_checks(demo):
+    for _ in range(3):
+        assert demo.post("/api/check", json={"facts": FACTS}).status_code == 200
+    assert demo.post("/api/check", json={"facts": FACTS}).status_code == 429
+
+
+def test_the_demo_shows_visitors_only_the_decisions_they_name(demo):
+    mine = demo.post("/api/check", json={"facts": FACTS}).json()["record"]["id"]
+    demo.post("/api/check", json={"facts": FACTS})  # someone else's
+    assert demo.get("/api/decisions").status_code == 403
+    listed = demo.get("/api/decisions", params={"ids": [mine, "f" * 32]}).json()
+    assert [r["id"] for r in listed] == [mine]
+    assert demo.get(f"/api/decisions/{mine}").status_code == 200
+
+
+def test_local_use_is_not_limited(client):
+    use_llm(FakeLLM({}))
+    assert client.get("/api/deployment").json()["public"] is False
+    for _ in range(12):
+        assert client.post("/api/extract", json={"text": "Pay"}).status_code == 200

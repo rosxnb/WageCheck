@@ -326,6 +326,42 @@
         "title": "DecisionRecord",
         "type": "object"
       },
+      "Deployment": {
+        "description": "How this server runs. `public` is the hosted demo: anyone can reach it and there is no\nlogin, so model reads are limited and decisions are kept in memory, shown only to the\nbrowser that made them.",
+        "properties": {
+          "checks_per_day": {
+            "default": 5000,
+            "minimum": 1.0,
+            "title": "Checks Per Day",
+            "type": "integer"
+          },
+          "checks_per_visitor": {
+            "default": 200,
+            "minimum": 1.0,
+            "title": "Checks Per Visitor",
+            "type": "integer"
+          },
+          "public": {
+            "default": false,
+            "title": "Public",
+            "type": "boolean"
+          },
+          "reads_per_day": {
+            "default": 200,
+            "minimum": 1.0,
+            "title": "Reads Per Day",
+            "type": "integer"
+          },
+          "reads_per_visitor": {
+            "default": 10,
+            "minimum": 1.0,
+            "title": "Reads Per Visitor",
+            "type": "integer"
+          }
+        },
+        "title": "Deployment",
+        "type": "object"
+      },
       "DocumentText": {
         "additionalProperties": false,
         "properties": {
@@ -1252,6 +1288,16 @@
               }
             },
             "description": "Validation Error"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            },
+            "description": "Too Many Requests"
           }
         },
         "summary": "Check Pay"
@@ -1259,6 +1305,7 @@
     },
     "/api/decisions": {
       "get": {
+        "description": "The latest decisions, or only those named in `ids`.\n\nThe public demo answers only with `ids`, so a visitor sees the decisions their own browser\nmade and never anyone else's facts.",
         "operationId": "decisions_api_decisions_get",
         "parameters": [
           {
@@ -1271,6 +1318,26 @@
               "minimum": 1,
               "title": "Limit",
               "type": "integer"
+            }
+          },
+          {
+            "in": "query",
+            "name": "ids",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 200,
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Ids"
             }
           }
         ],
@@ -1288,6 +1355,16 @@
               }
             },
             "description": "Successful Response"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            },
+            "description": "Forbidden"
           },
           "422": {
             "content": {
@@ -1351,6 +1428,25 @@
           }
         },
         "summary": "Decision"
+      }
+    },
+    "/api/deployment": {
+      "get": {
+        "description": "Lets the web app tell visitors about the demo's limits.",
+        "operationId": "deployment_api_deployment_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Deployment"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Deployment"
       }
     },
     "/api/extract": {

@@ -65,7 +65,13 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** Decisions */
+        /**
+         * Decisions
+         * @description The latest decisions, or only those named in `ids`.
+         *
+         *     The public demo answers only with `ids`, so a visitor sees the decisions their own browser
+         *     made and never anyone else's facts.
+         */
         get: operations["decisions_api_decisions_get"];
         put?: never;
         post?: never;
@@ -87,6 +93,26 @@ export interface paths {
          * @description The recorded decision, and what today's engine and rules say about the same facts.
          */
         get: operations["decision_api_decisions__decision_id__get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/deployment": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Deployment
+         * @description Lets the web app tell visitors about the demo's limits.
+         */
+        get: operations["deployment_api_deployment_get"];
         put?: never;
         post?: never;
         delete?: never;
@@ -318,6 +344,39 @@ export interface components {
             id: string;
             /** Rules Sha256 */
             rules_sha256: string;
+        };
+        /**
+         * Deployment
+         * @description How this server runs. `public` is the hosted demo: anyone can reach it and there is no
+         *     login, so model reads are limited and decisions are kept in memory, shown only to the
+         *     browser that made them.
+         */
+        Deployment: {
+            /**
+             * Checks Per Day
+             * @default 5000
+             */
+            checks_per_day: number;
+            /**
+             * Checks Per Visitor
+             * @default 200
+             */
+            checks_per_visitor: number;
+            /**
+             * Public
+             * @default false
+             */
+            public: boolean;
+            /**
+             * Reads Per Day
+             * @default 200
+             */
+            reads_per_day: number;
+            /**
+             * Reads Per Visitor
+             * @default 10
+             */
+            reads_per_visitor: number;
         };
         /** DocumentText */
         DocumentText: {
@@ -680,12 +739,22 @@ export interface operations {
                     "application/json": components["schemas"]["HTTPValidationError"];
                 };
             };
+            /** @description Too Many Requests */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Problem"];
+                };
+            };
         };
     };
     decisions_api_decisions_get: {
         parameters: {
             query?: {
                 limit?: number;
+                ids?: string[] | null;
             };
             header?: never;
             path?: never;
@@ -700,6 +769,15 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["DecisionRecord"][];
+                };
+            };
+            /** @description Forbidden */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Problem"];
                 };
             };
             /** @description Validation Error */
@@ -749,6 +827,26 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    deployment_api_deployment_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Deployment"];
                 };
             };
         };

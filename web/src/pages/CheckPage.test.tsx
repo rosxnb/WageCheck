@@ -2,6 +2,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
 import { EMPTY_FACTS } from "../facts";
+import { ownDecisions } from "../history";
 import { CheckPage } from "./CheckPage";
 
 const TEXT = "Pay: $19.75 per hour";
@@ -54,6 +55,7 @@ beforeEach(() => {
 });
 afterEach(() => {
   cleanup();
+  localStorage.clear();
   vi.unstubAllGlobals();
 });
 
@@ -69,6 +71,7 @@ it("opens on a sample, checks it, and clears the verdict when a fact changes", a
     facts: { pay_amount: "19.75", state: "CA" },
     document_sha256: "a".repeat(64),
   });
+  expect(ownDecisions()).toEqual(["1"]); // so the public demo can list it for this browser
 
   await user.click(screen.getByRole("button", { name: "Add: Employer's industry" }));
   expect(document.activeElement).toBe(screen.getByLabelText("Employer's industry"));

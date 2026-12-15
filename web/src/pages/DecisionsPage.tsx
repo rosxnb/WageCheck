@@ -1,6 +1,7 @@
 import { api, type Decision, type Facts } from "../api/client";
 import { VERDICTS, VerdictPanel, VerdictTag } from "../components/VerdictPanel";
 import { FIELDS, readValue } from "../facts";
+import { ownDecisions } from "../history";
 import { useLoad } from "../hooks";
 
 const when = (iso: string) =>
@@ -13,8 +14,12 @@ function summary(facts: Facts): string {
   return `${pay}${unit}${place && `, ${place}`}`;
 }
 
-export function DecisionsPage() {
-  const { data, error } = useLoad(api.decisions);
+export function DecisionsPage({ demo }: { demo: boolean }) {
+  // The public demo lists only this browser's decisions, never another visitor's.
+  const { data, error } = useLoad(
+    () => api.decisions(demo ? ownDecisions() : undefined),
+    `${demo}`,
+  );
   return (
     <>
       <section className="intro">
@@ -22,6 +27,7 @@ export function DecisionsPage() {
         <p>
           Every check is recorded with its facts and the rules it used. Nothing here can be edited
           or deleted, and the documents themselves are never stored.
+          {demo && " In this public demo you see only the checks made in this browser."}
         </p>
       </section>
       {error && <p className="notice bad">{error}</p>}

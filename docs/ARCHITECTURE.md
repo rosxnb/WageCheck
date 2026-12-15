@@ -82,7 +82,12 @@ The web app's types are generated from the API description, and CI fails if they
 
 ## Security
 
-- **There is no login,** so the app listens on this machine only. Docker publishes the port on 127.0.0.1. The API also refuses requests for other host names, which blocks a website from reaching it through DNS rebinding. It needs accounts before it can be deployed.
+- **There is no login,** so by default the app listens on this machine only. Docker publishes the port on 127.0.0.1. The API also refuses requests for other host names, which blocks a website from reaching it through DNS rebinding.
+- **The public demo** (`WAGECHECK_PUBLIC=1`) is the one exception, and it is built for strangers rather than for real use:
+  - **Quota.** Model reads are limited per visitor and per day. Visitors are told apart by IP address, which can be faked, so the daily total is what protects the free quota. The per-visitor share only keeps one person from using it all.
+  - **Privacy.** Decisions are kept in a memory database. The full list is refused: a browser remembers the IDs of its own decisions and asks only for those, so no visitor sees another's facts. Decision IDs carry 122 random bits, so they cannot be guessed.
+  - **Host name.** The host's own name is allowed through `RENDER_EXTERNAL_HOSTNAME` or `WAGECHECK_ALLOWED_HOSTS`.
+  - **Not for real use.** Real use needs accounts, and a log kept per organisation.
 - **Documents are data.** They go to the model inside a marked section, with an instruction to ignore instructions. That helps but is not a defence. The defence is that the model cannot give a verdict and its facts are checked.
 - **Documents leave the machine** when a model reads them, and free tiers may keep them. The app says so beside the text box. The samples, the form and the payroll audit send nothing.
 - **CSV exports** escape cells that a spreadsheet would run as formulas.

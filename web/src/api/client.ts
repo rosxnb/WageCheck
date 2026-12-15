@@ -13,6 +13,7 @@ export type Evidence = Schemas["Evidence"];
 export type Sample = Schemas["Sample"];
 export type Audit = Schemas["Audit"];
 export type Verdict = Schemas["Verdict"];
+export type Deployment = Schemas["Deployment"];
 
 const http = createClient<paths>({
   baseUrl: globalThis.location?.origin,
@@ -74,7 +75,9 @@ export const api = {
         },
       }),
     ),
-  decisions: () => unwrap(http.GET("/api/decisions")),
+  deployment: () => unwrap(http.GET("/api/deployment")),
+  decisions: (ids?: string[]) =>
+    unwrap(http.GET("/api/decisions", { params: { query: ids ? { ids } : {} } })),
   decision: (decision_id: string) =>
     unwrap(http.GET("/api/decisions/{decision_id}", { params: { path: { decision_id } } })),
   audit: (file: File) =>

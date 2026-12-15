@@ -4,6 +4,7 @@ import { DocumentView } from "../components/DocumentView";
 import { FactsForm } from "../components/FactsForm";
 import { VerdictPanel } from "../components/VerdictPanel";
 import { EMPTY_FACTS, type FactName, readableWarning, toSubmit } from "../facts";
+import { rememberDecision } from "../history";
 import { useLoad, useTask } from "../hooks";
 
 const focusFact = (name: string) => document.getElementById(`fact-${name}`)?.focus();
@@ -45,7 +46,9 @@ export function CheckPage() {
   async function submit() {
     const extraction = reading.data?.extraction;
     const result = await checking.run(() => api.check(toSubmit(facts), extraction));
-    if (result) verdict.current?.scrollIntoView?.({ block: "nearest", behavior: "smooth" });
+    if (!result) return;
+    rememberDecision(result.record.id);
+    verdict.current?.scrollIntoView?.({ block: "nearest", behavior: "smooth" });
   }
 
   const extraction = reading.data?.extraction;
